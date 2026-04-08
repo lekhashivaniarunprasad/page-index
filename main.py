@@ -9,8 +9,10 @@ def main():
     
     sebi_guidlines = PageIndex()
     sebi_guidlines.load_pdf()
-    # sebi_guidlines.index_page()
-    sebi_guidlines.get_document_structure()
+    doc_id = sebi_guidlines.check_if_doc_exists()
+    if not doc_id:
+        sebi_guidlines.index_page()
+    sebi_guidlines.get_document_structure(doc_id)
 
 
 
