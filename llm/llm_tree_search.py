@@ -64,6 +64,7 @@ class PageRetreival:
             compressed_tree.append(entry)
 
         # print(compressed_tree)
+        # print(self.tree)
 
         prompt = f"""You are given a query and a document's tree structure (like a Table of Contents).
                     Your task: identify which node IDs most likely contain the answer to the query.
