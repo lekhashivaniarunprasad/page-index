@@ -2,13 +2,14 @@ import gradio as gr
 import fitz  
 from services.indexing_docs import process_docs
 from services.comparator import comparator
+from services.citation import prepare_table
 
 # Gradio UI
 
 with gr.Blocks(title="Policy Document Comparison") as app:
 
     gr.Markdown("""
-    # 📄 Policy Upload Section
+    # 📄⬆️ Policy Upload Section
     Compare your company's policy document against a reference policy document,
     identifying matches, gaps and contradictions.
     """)
@@ -21,34 +22,15 @@ with gr.Blocks(title="Policy Document Comparison") as app:
         )
 
         comp_file = gr.File(
-            label="📗 Company Document",
+            label="📗 Target Document",
             file_types=[".pdf"]
         )
-
-    # process_btn = gr.Button("Upload and show Document Tree")
-
-    # # Output Section
-    # with gr.Row():
-    #     ref_output = gr.Textbox(
-    #         label="Reference Document Text",
-    #         lines=20
-    #     )
-
-    #     comp_output = gr.Textbox(
-    #         label="Company Document Text",
-    #         lines=20
-    #     )
-
-    # # Action
-    # process_btn.click(
-    #     fn=process_docs,
-    #     inputs=[ref_file, comp_file],
-    #     outputs=[ref_output, comp_output]
-    # )
+        
+    compare_btn = gr.Button("Upload and Run Comparison")
 
     # Comparison Section
 
-    gr.Markdown("# 📄 Document Comparison Section")
+    gr.Markdown("# 📄↔️📄 Document Comparison Section")
 
     # Sections using Tabs
     with gr.Tabs():
@@ -57,7 +39,7 @@ with gr.Blocks(title="Policy Document Comparison") as app:
             with gr.Row():
                 ref_summary = gr.Textbox(lines=10, label="Reference Document Summary")
 
-                comp_summary = gr.Textbox(lines=10, label="Company's Document Summary")
+                comp_summary = gr.Textbox(lines=10, label="Target Document Summary")
 
         with gr.Tab("✅ Matches"):
             matches_box = gr.Textbox(lines=10, label="Matching Clauses")
@@ -74,8 +56,6 @@ with gr.Blocks(title="Policy Document Comparison") as app:
 
                 comp_output = gr.Textbox(lines=10, label="Company's Document Summary")
 
-    compare_btn = gr.Button("Run Comparison")
-
     compare_btn.click(
         fn=comparator,
         inputs=[ref_file, comp_file],
@@ -89,5 +69,5 @@ with gr.Blocks(title="Policy Document Comparison") as app:
             comp_output,
         ]
     )
-
+    
 

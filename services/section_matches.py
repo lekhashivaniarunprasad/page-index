@@ -2,6 +2,7 @@ from openai import OpenAI
 from dotenv import load_dotenv
 import os
 import json, glob
+from openai import OpenAI
 
 load_dotenv()
 
@@ -41,7 +42,9 @@ def matching_tree(ref_doc_tree, comp_doc_tree):
     
     nodes_comp = comp_doc_tree.get("result", []) if isinstance(comp_doc_tree, dict) else tree
     
-    compressed_tree_comp = compress_node(nodes_comp)       
+    compressed_tree_comp = compress_node(nodes_comp)      
+    
+    # print(compressed_tree_comp) 
 
     prompt = f"""
             You are an expert compliance and document comparison analyst.
@@ -85,9 +88,26 @@ def matching_tree(ref_doc_tree, comp_doc_tree):
 
             OUTPUT FORMAT :
             
-            [Ref: <title> | <node_id>] ↔ [Target: <title> | <node_id>]
-            Reason: <short explanation>
+            [
+            {{
+                "node_id": "<target_node_id>",
+                "title": "<target_title>",
+                "page": <page_number>,
+                "summary": "<clean summary>",
+                "has_children": true/false,
+                "short_conclusion": "[Ref: <ref_title> | <ref_node_id>] ↔ [Target: <target_title> | <target_node_id>] Reason: <short explanation>",
+                "children": [],
+                "list_of_matching_nodes": "[ <ref_node_id>, <target_node_id> ]"
+            }}
+            ]
+            
+            -----------------------
+            
+            RULES:
 
+            - "has_children" must be boolean (true/false, NOT string)
+            - "children" must always be a JSON array (use [] if none)
+            - Summary must be cleaned (remove markdown like #, ##)
             -----------------------
 
             NOTES:
@@ -97,12 +117,30 @@ def matching_tree(ref_doc_tree, comp_doc_tree):
             - Ensure traceability via node_id and title
             - If no items exist in a category, return empty list []
 
-            GIVE ANSWER IN POINT NUMBER FOR BETTER READIABILTY  
+            GIVE ANSWER SRTICTLY IN JSON 
             """
     response = client.responses.create(
         input=prompt,
         model="openai/gpt-oss-20b",
     )
     print(response.output_text)
-
+    
     return response.output_text
+
+    # client = OpenAI(
+    #     base_url="http://localhost:11434/v1",
+    #     api_key="ollama"
+    # )
+
+    # response = client.chat.completions.create(
+    #     model="gemma4",  
+    #     messages=[
+    #         {"role": "user", "content": prompt}
+    #     ],
+    #     stream=False   
+    # )
+
+    # print(response.choices[0].message.content)
+
+    
+    # return response.choices[0].message.content

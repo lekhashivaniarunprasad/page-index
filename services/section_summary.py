@@ -69,5 +69,21 @@ def summary_tree(tree) :
         model="openai/gpt-oss-20b",
     )
     print(response.output_text)
-
     return response.output_text
+    # client = OpenAI(
+    #     base_url="http://localhost:11434/v1",
+    #     api_key="ollama"
+    # )
+
+    # response = client.chat.completions.create(
+    #     model="gemma4",  
+    #     messages=[
+    #         {"role": "user", "content": prompt}
+    #     ],
+    #     stream=False   
+    # )
+
+    # print(response.choices[0].message.content)
+
+    
+    # return response.choices[0].message.content

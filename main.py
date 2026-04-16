@@ -1,7 +1,15 @@
 from ui.layout import app
+from ui.cite import citation
+import gradio as gr
 
-def main():
-    app.launch()
+with gr.Blocks() as main_app:
+    with gr.Tabs():
+        with gr.Tab("Main App"):
+            app.render()       
+        with gr.Tab("Citation"):
+            citation.render()  
+        # with gr.Tab("Citation HTML"):
+        #     citation_html.render()  
 
 if __name__ == "__main__":
-    main()
+    main_app.launch()
