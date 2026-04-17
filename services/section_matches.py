@@ -97,7 +97,7 @@ def matching_tree(ref_doc_tree, comp_doc_tree):
                 "has_children": true/false,
                 "short_conclusion": "[Ref: <ref_title> | <ref_node_id>] ↔ [Target: <target_title> | <target_node_id>] Reason: <short explanation>",
                 "children": [],
-                "list_of_matching_nodes": "[ <ref_node_id>, <target_node_id> ]"
+                "list_of_matching_nodes": "[ "<ref_node_id>", "<target_node_id>" ]"
             }}
             ]
             

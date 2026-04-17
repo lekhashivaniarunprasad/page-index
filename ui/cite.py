@@ -5,51 +5,7 @@ from services.citation import prepare_table
 
 gr.Markdown("# 🔍 Cite Matching Section")
 
-with gr.Blocks(css="""
-    #fixed-table {
-        height: 400px;
-        overflow-y: auto;
-        border: 1px solid #ddd;
-    }
-
-    /* 🔥 Kill horizontal scroll from ALL inner wrappers */
-    #fixed-table * {
-        max-width: 100% !important;
-    }
-
-    #fixed-table .wrap,
-    #fixed-table > div,
-    #fixed-table .table-container {
-        overflow-x: hidden !important;
-    }
-
-    /* 🔥 Force table to stay inside */
-    #fixed-table table {
-        table-layout: fixed !important;
-        width: 100% !important;
-    }
-
-    /* 🔥 Fix column widths */
-    #fixed-table th:first-child,
-    #fixed-table td:first-child {
-        width: 80px !important;
-        max-width: 80px !important;
-    }
-
-    /* 🔥 Aggressive text wrapping (THIS is the real fix) */
-    #fixed-table td,
-    #fixed-table th {
-        white-space: normal !important;
-        word-break: break-all !important;
-        overflow-wrap: anywhere !important;
-        line-height: 1.4;
-    }
-
-    /* 🔥 Prevent expansion */
-    #fixed-table td {
-        max-width: 0 !important;
-    }
-    """) as citation:
+with gr.Blocks() as citation:
 
     gr.Markdown("# 🔍 Cite Matching Section")
 

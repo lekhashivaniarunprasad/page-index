@@ -38,6 +38,6 @@ def process_docs_test(ref_doc, comp_doc):
     doc_index = PageIndex()
     
     ref_retreived_tree = doc_index.get_document_structure("pi-cmnzy0qzu11z501pe6cae8nmy")
-    comp_retreived_tree = doc_index.get_document_structure("pi-cmnzmxzff0rc101pe1p9gwqv5")
+    comp_retreived_tree = doc_index.get_document_structure("pi-cmo2fcdwv0h0h01r46ad7z0bc")
 
     return ref_retreived_tree, comp_retreived_tree

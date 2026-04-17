@@ -1,83 +1,71 @@
 import gradio as gr
 from services.citation import prepare_table
 
+custom_css = """
+/* Main container */
+#fixed-table {
+    max-width: 100%;
+    overflow-x: hidden !important;
+}
 
-def format_cards(rows):
-    html = ""
+/* Force dataframe to take full width */
+#fixed-table .gr-dataframe {
+    width: 100% !important;
+}
 
-    for i, row in enumerate(rows, 1):
-        html += f"""
-        <div style="
-            border:1px solid #ddd;
-            border-radius:10px;
-            padding:14px;
-            margin-bottom:12px;
-            background:#fafafa;
-        ">
+/* Table styling */
+#fixed-table table {
+    table-layout: fixed !important;
+    width: 100% !important;
+    border-collapse: collapse;
+}
 
-            <div style="
-                font-weight:bold;
-                margin-bottom:10px;
-                color:#333;
-            ">
-                {row["Type"]} {i}
-            </div>
+/* Cell styling */
+#fixed-table td {
+    white-space: normal !important;   /* allow wrapping */
+    word-wrap: break-word !important;
+    overflow-wrap: break-word !important;
+    vertical-align: top;
+    padding: 8px;
+}
 
-            <div style="
-                display:flex;
-                gap:12px;
-            ">
+/* Header styling */
+#fixed-table th {
+    white-space: normal !important;
+    text-align: left;
+    padding: 8px;
+}
 
-                <!-- Reference -->
-                <div style="
-                    flex:1;
-                    padding:10px;
-                    background:#e8f0fe;
-                    border-radius:6px;
-                ">
-                    <div style="font-weight:600; margin-bottom:6px;">
-                        Reference
-                    </div>
-                    <div style="
-                        font-size:13px;
-                        line-height:1.5;
-                        white-space:pre-wrap;
-                    ">
-                        {row["Reference"]}
-                    </div>
-                </div>
+/* Remove horizontal scrollbar */
+#fixed-table .wrap {
+    overflow-x: hidden !important;
+}
+"""
 
-                <!-- Target -->
-                <div style="
-                    flex:1;
-                    padding:10px;
-                    background:#fef3e8;
-                    border-radius:6px;
-                ">
-                    <div style="font-weight:600; margin-bottom:6px;">
-                        Target
-                    </div>
-                    <div style="
-                        font-size:13px;
-                        line-height:1.5;
-                        white-space:pre-wrap;
-                    ">
-                        {row["Target"]}
-                    </div>
-                </div>
-
-            </div>
-
-        </div>
-        """
-
-    return html
-
-
-with gr.Blocks() as app:
+with gr.Blocks(css=custom_css) as citation_html:
 
     gr.Markdown("# 🔍 Cite Matching Section")
 
-    btn = gr.Button("Load Matches")
+    selection = gr.Radio(
+        choices=["Matches", "Missing", "Contradictions"],
+        value="Matches",
+        label="Select Comparison Type",
+    )
 
-    output = gr.HTML(elem_id="scroll-box")
+    with gr.Column(elem_id="fixed-table"):
+        table = gr.Dataframe(
+            headers=["Type", "Reference", "Target"],
+            datatype=["str", "str", "str"],
+            interactive=False,
+            column_widths=[80, None, None]  # IMPORTANT: avoid % here
+        )
+
+    matches_state = gr.State([])
+    missing_state = gr.State("")
+    contradictions_state = gr.State("")
+
+    selection.change(
+        fn=prepare_table,
+        inputs=[selection, matches_state, missing_state, contradictions_state],
+        outputs=table,
+    )

@@ -10,6 +10,10 @@ from datetime import datetime
 import uuid
 import re
 
+def clean_llm_output(text):
+    # remove ```json or ```
+    text = re.sub(r"```json|```", "", text).strip()
+    return text
 
 def save_all_results(data):
     os.makedirs("data_json", exist_ok=True)
@@ -42,31 +46,69 @@ def extract_short_conclusions(matching_in_docs):
     
     return "\n\n".join(short_conclusions)
 
-def print_ref_target_text(json_path="data_json/comparison.json"):
+def normalize_pairs(nodes):
+    import json
+
+    if isinstance(nodes, str):
+        try:
+            nodes = json.loads(nodes)
+        except:
+            return []
+
+    normalized_pairs = []
+
+    if isinstance(nodes, list):
+        if len(nodes) == 2 and all(isinstance(x, str) for x in nodes):
+            normalized_pairs.append(nodes)
+        else:
+            for item in nodes:
+                if isinstance(item, (list, tuple)) and len(item) >= 2:
+                    normalized_pairs.append([item[0], item[1]])
+
+    return normalized_pairs
+
+def print_ref_target_text_matching(json_path="data_json/comparison.json"):
     
     rows = []
     with open(json_path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
-    # ✅ STEP 1: Parse matches (string → JSON)
     matches = json.loads(data["results"]["matches"])
 
-    # ✅ STEP 2: Build reference lookup
     ref_map = {
         node["node_id"]: node.get("text", "")
         for node in data["reference_document"]["result"]
     }
-
-    # ✅ STEP 3: Build target lookup (nested structure)
-    target_map = {}
-    for item in data["target_document"]["result"]:
-        for node in item.get("nodes", []):
-            target_map[node["node_id"]] = node.get("text", "")
-
-    # ✅ STEP 4: Print matched texts
+    
+    target_map = {
+        item["node_id"]: item.get("text", "")
+        for item in data["target_document"]["result"]
+    }
+    
     for match in matches:
-        for ref_id, target_id in match.get("list_of_matching_nodes", []):
+        nodes = match.get("list_of_matching_nodes", [])
 
+        # 🔥 STEP 1: Handle string case (very important)
+        if isinstance(nodes, str):
+            try:
+                nodes = json.loads(nodes)
+            except:
+                nodes = []
+
+        # 🔥 STEP 2: Normalize into list of pairs
+        normalized_pairs = []
+
+        if isinstance(nodes, list):
+            if len(nodes) == 2 and all(isinstance(x, str) for x in nodes):
+                normalized_pairs.append(nodes)
+
+            else:
+                for item in nodes:
+                    if isinstance(item, (list, tuple)) and len(item) >= 2:
+                        normalized_pairs.append([item[0], item[1]])
+
+        # 🔥 STEP 3: Build rows safely
+        for ref_id, target_id in normalized_pairs:
             ref_text = ref_map.get(ref_id, "NOT FOUND")
             target_text = target_map.get(target_id, "NOT FOUND")
 
@@ -75,7 +117,39 @@ def print_ref_target_text(json_path="data_json/comparison.json"):
                 "Reference": ref_text,
                 "Target": target_text
             })
+    # print("\nMatching Nodes\n", rows)
+    return rows
 
+def print_ref_target_text_missing(json_path="data_json/comparison.json"):
+    rows = []
+
+    with open(json_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    missing = json.loads(data["results"]["missing"])
+
+    ref_map = {
+        node["node_id"]: node.get("text", "")
+        for node in data["reference_document"]["result"]
+    }
+
+    target_map = {
+        item["node_id"]: item.get("text", "")
+        for item in data["target_document"]["result"]
+    }
+
+    for miss in missing:
+        nodes = miss.get("list_of_missing_nodes", [])  
+
+        normalized_pairs = normalize_pairs(nodes)
+
+        for ref_id, target_id in normalized_pairs:
+            rows.append({
+                "Type": "Missing",
+                "Reference": ref_map.get(ref_id, "NOT FOUND"),
+                "Target": target_map.get(target_id, "NOT FOUND")
+            })
+    # print("\nMissing Nodes\n", rows)
     return rows
 
 

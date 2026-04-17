@@ -1,7 +1,7 @@
 import gradio as gr
 import pandas as pd
 import json, os
-from services.helper import print_ref_target_text
+from services.helper import print_ref_target_text_matching, print_ref_target_text_missing
 
 
 # ---------- DATA PREP FUNCTION ----------
@@ -20,19 +20,10 @@ def prepare_table(selection, matches, missing, contradictions):
         target_tree = comparison_data["target_document"]["result"]
 
         if selection == "Matches":
-            rows = print_ref_target_text()
+            rows = print_ref_target_text_matching()
 
         elif selection == "Missing":
-            # Missing is text → split properly
-            print_ref_target_text()
-            parts = missing.split("\n\n")
-            for p in parts:
-                if p.strip():
-                    rows.append({
-                        "Type": "Missing",
-                        "Reference": p,
-                        "Target": "—"
-                    })
+            rows =  print_ref_target_text_missing()
 
         elif selection == "Contradictions":
             parts = contradictions.split("\n\n")

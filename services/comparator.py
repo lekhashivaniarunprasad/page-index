@@ -3,8 +3,8 @@ from services.indexing_docs import process_docs, process_docs_test
 from services.section_matches import matching_tree
 from services.section_missing import missing_tree
 from services.section_contradiction import contradictions_tree
-from services.helper import save_all_results, extract_short_conclusions
-import json, os
+from services.helper import save_all_results, extract_short_conclusions, clean_llm_output
+import json, os, ast
 from datetime import datetime
 import uuid
 
@@ -42,9 +42,9 @@ def comparator(ref_doc, comp_doc):
             },
 
             "results": {
-                "matches": matching_in_docs,
-                "missing": missing_in_docs,
-                "contradictions": contradictions_in_docs
+                "matches": clean_llm_output(matching_in_docs),
+                "missing": clean_llm_output(missing_in_docs),
+                "contradictions": clean_llm_output(contradictions_in_docs)
             }
         }
 
@@ -65,7 +65,7 @@ def comparator(ref_doc, comp_doc):
 
 
     # 2. Results  
-    missing_in_docs = comparison_data["results"]["missing"]              
+                 
     contradictions_in_docs = comparison_data["results"]["contradictions"]  
 
 
@@ -73,25 +73,34 @@ def comparator(ref_doc, comp_doc):
     ref_doc_tree = comparison_data["reference_document"]["result"]
     comp_doc_tree = comparison_data["target_document"]["result"]
 
-    # Formating matching section
+    # 4. Formating matching section
     matching_in_docs = comparison_data["results"]["matches"] 
     if isinstance(matching_in_docs, str):
-        matching_in_docs = json.loads(matching_in_docs) 
+        try:
+            matching_in_docs = json.loads(matching_in_docs)
+        except json.JSONDecodeError:
+            matching_in_docs = ast.literal_eval(matching_in_docs)
+        
+    # 5. Formating Missing section
+    missing_in_docs = comparison_data["results"]["missing"] 
+    if isinstance(missing_in_docs, str):
+        try:
+            missing_in_docs = json.loads(missing_in_docs)
+        except json.JSONDecodeError:
+            missing_in_docs = ast.literal_eval(missing_in_docs)
     
-    missing_json = json.dumps(missing_in_docs, indent=4)
     contradictions_json = json.dumps(contradictions_in_docs, indent=4)
 
     ref_tree_json = json.dumps(ref_doc_tree, indent=4)
     comp_tree_json = json.dumps(comp_doc_tree, indent=4)
 
     
-
     # Step 6: Return for UI 
     return (
         ref_doc_summary,
         comp_doc_summary,
         extract_short_conclusions(matching_in_docs),  
-        missing_in_docs,
+        extract_short_conclusions(missing_in_docs),
         contradictions_in_docs,
         ref_tree_json,
         comp_tree_json
