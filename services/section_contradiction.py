@@ -97,11 +97,18 @@ def contradictions_tree(ref_doc_tree, comp_doc_tree):
 
             OUTPUT FORMAT :
 
-            1. [Ref: <title> | <node_id>] vs [Target: <title> | <node_id>]
-            Issue: <clear explanation of contradiction>
-
-            2. [Ref: <title> | <node_id>] vs [Target: <title> | <node_id>]
-            Issue: <clear explanation>
+            [
+            {{
+                "node_id": "<target_node_id>",
+                "title": "<target_title>",
+                "page": <page_number>,
+                "summary": "<clean summary>",
+                "has_children": true/false,
+                "short_conclusion": "[Ref: <ref_title> | <ref_node_id>] ↔ [Target: <target_title> | <target_node_id>] Reason: <short explanation>",
+                "children": [],
+                "llist_of_contradicting_nodes": "[ "<ref_node_id>", "<target_node_id>" ]"
+            }}
+            ]
 
             -----------------------
 

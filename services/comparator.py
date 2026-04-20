@@ -92,7 +92,7 @@ def comparator(ref_doc, comp_doc):
         comp_doc_summary,
         extract_short_conclusions(matching_in_docs),
         extract_short_conclusions(missing_in_docs),
-        contradictions_in_docs,
+        extract_short_conclusions(contradictions_in_docs),
         ref_tree_json,
         comp_tree_json
     )

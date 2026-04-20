@@ -11,22 +11,61 @@ import uuid
 import re
 import tempfile
 
+def extract_node_content(node):
+    return (
+        node.get("text")
+        or node.get("summary")
+        or node.get("prefix_summary")
+        or node.get("title")
+        or ""
+    )
+    
+def flatten_nodes(nodes, visited=None):
+    if visited is None:
+        visited = set()
+
+    result = {}
+
+    for node in nodes:
+        node_id = node.get("node_id")
+
+        if not node_id or node_id in visited:
+            continue
+
+        visited.add(node_id)
+
+        result[node_id] = {
+            "title": node.get("title"),
+            "text": extract_node_content(node),
+            "page": node.get("page_index"),
+        }
+
+        # 🔁 recurse into children
+        children = node.get("nodes", [])
+        if isinstance(children, list) and children:
+            result.update(flatten_nodes(children, visited))
+
+    return result
+
+def format_citation(node):
+    if not isinstance(node, dict):
+        return "NOT FOUND"
+
+    title = node.get("title", "")
+    text = node.get("text", "")
+
+    if text.startswith(title):
+        return text.strip()
+
+    return f"{title}\n{text}".strip()
+
+def clean_text(text):
+    return text.replace("\n\n", "\n").strip()
+
 def extract_valid_json_array(raw_data):
-    """
-    Handles:
-    - string (possibly truncated JSON)
-    - already parsed list
-    """
-
-    # ✅ Case 1: Already parsed → just return
-    if isinstance(raw_data, list):
-        return raw_data
-
-    # ❌ Case 2: Not a string → invalid
     if not isinstance(raw_data, str):
         return []
 
-    # ✅ Case 3: String → extract valid JSON objects
     start = raw_data.find("[")
     if start == -1:
         return []
@@ -51,7 +90,7 @@ def extract_valid_json_array(raw_data):
                 try:
                     obj = json.loads(current_obj)
                     objects.append(obj)
-                except json.JSONDecodeError:
+                except:
                     pass
 
                 current_obj = ""
@@ -60,26 +99,15 @@ def extract_valid_json_array(raw_data):
     return objects
 
 def safe_json_load(data):
-    """
-    Safely handle:
-    - string JSON
-    - already parsed list/dict
-    - broken/truncated JSON
-    """
-    
-    # ✅ Already parsed
     if isinstance(data, (list, dict)):
         return data
 
-    # ❌ Not string → invalid
     if not isinstance(data, str):
         return []
 
-    # ✅ Try normal parsing
     try:
         return json.loads(data)
-    except json.JSONDecodeError:
-        # fallback to partial extraction
+    except:
         return extract_valid_json_array(data)
     
 def save_uploaded_file(uploaded_file):
@@ -137,94 +165,134 @@ def extract_short_conclusions(matching_in_docs):
 
 def normalize_pairs(nodes):
     nodes = safe_json_load(nodes)
-
     normalized_pairs = []
 
-    # ✅ Case 1: ['0003', '0001']
-    if isinstance(nodes, list) and len(nodes) == 2 and all(isinstance(x, str) for x in nodes):
-        normalized_pairs.append([nodes[0], nodes[1]])
-        return normalized_pairs
+    # ✅ Case: ['0001', None]
+    if isinstance(nodes, list) and len(nodes) == 2:
+        ref_id = nodes[0]
+        target_id = nodes[1] if nodes[1] is not None else "MISSING"
+        return [[ref_id, target_id]]
 
-    # ✅ Case 2: [['0003','0001'], ...]
     if isinstance(nodes, list):
         for item in nodes:
             if isinstance(item, (list, tuple)) and len(item) >= 2:
-                normalized_pairs.append([item[0], item[1]])
+                ref_id = item[0]
+                target_id = item[1] if item[1] is not None else "MISSING"
+                normalized_pairs.append([ref_id, target_id])
 
-            # ✅ Case 3: '"0003","0001"'
             elif isinstance(item, str):
                 parts = item.replace('"', '').split(',')
                 if len(parts) >= 2:
-                    normalized_pairs.append([parts[0], parts[1]])
+                    ref_id = parts[0]
+                    target_id = parts[1] if parts[1] != "None" else "MISSING"
+                    normalized_pairs.append([ref_id, target_id])
 
     return normalized_pairs
 
+# Function for macthing clauses in document
 def print_ref_target_text_matching(json_path="data_json/comparison.json"):
-    
     rows = []
+
     with open(json_path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
-    # ✅ FIX
     matches = safe_json_load(data["results"]["matches"])
 
-    ref_map = {
-        node["node_id"]: node.get("text", "")
-        for node in data["reference_document"]["result"]
-    }
-    
-    target_map = {
-        item["node_id"]: item.get("text", "")
-        for item in data["target_document"]["result"]
-    }
-    print(matches)
+    ref_map = flatten_nodes(data["reference_document"]["result"])
+    target_map = flatten_nodes(data["target_document"]["result"])
+
     for match in matches:
         nodes = match.get("list_of_matching_nodes", [])
-
-        # ✅ normalize safely
         normalized_pairs = normalize_pairs(nodes)
-        print(normalized_pairs)
+
         for ref_id, target_id in normalized_pairs:
+            ref_node = ref_map.get(ref_id)
+            target_node = target_map.get(target_id)
+
             rows.append({
                 "Type": "Match",
-                "Reference": ref_map.get(ref_id, "NOT FOUND"),
-                "Target": target_map.get(target_id, "NOT FOUND")
+                "Reference": clean_text(format_citation(ref_node)),
+                "Target": clean_text(format_citation(target_node))
             })
-    # print(rows)
+
     return rows
 
+# Function for missing clauses in document
 def print_ref_target_text_missing(json_path="data_json/comparison.json"):
-    
     rows = []
 
     with open(json_path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
-    # ✅ FIX
     missing = safe_json_load(data["results"]["missing"])
-
-    ref_map = {
-        node["node_id"]: node.get("text", "")
-        for node in data["reference_document"]["result"]
-    }
-
-    target_map = {
-        item["node_id"]: item.get("text", "")
-        for item in data["target_document"]["result"]
-    }
+    print("\n\nMissing Nodes: \n\n", missing)
+    # ✅ FIXED: recursive flatten
+    ref_map = flatten_nodes(data["reference_document"]["result"])
+    print("\n\nReference Map:\n\n", ref_map)
+    
+    target_map = flatten_nodes(data["target_document"]["result"])
+    print("\n\nTarget Map:\n\n", target_map)
 
     for miss in missing:
-        nodes = miss.get("list_of_missing_nodes", [])  
-
+        nodes = miss.get("list_of_missing_nodes", [])
         normalized_pairs = normalize_pairs(nodes)
 
         for ref_id, target_id in normalized_pairs:
+            ref_node = ref_map.get(ref_id)
+            target_node = target_map.get(target_id)
+
             rows.append({
                 "Type": "Missing",
-                "Reference": ref_map.get(ref_id, "NOT FOUND"),
-                "Target": target_map.get(target_id, "NOT FOUND")
+                "Reference": clean_text(format_citation(ref_node)),
+                "Target": clean_text(format_citation(target_node))
             })
-
+    print("\n\nMissing rows:\n\n", rows)
     return rows
 
+# Function for Contradicting clauses in document
+
+def print_ref_target_text_contradictions(json_path="data_json/comparison.json"):
+    rows = []
+
+    with open(json_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    # ✅ load contradictions safely
+    contradictions = safe_json_load(data["results"].get("contradictions", []))
+    print("\n\nContradicting :\n\n", contradictions)
+    
+    # ✅ use same flatten logic
+    ref_map = flatten_nodes(data["reference_document"]["result"])
+    target_map = flatten_nodes(data["target_document"]["result"])
+
+    for item in contradictions:
+        # 🔁 handle possible key variations
+        nodes = (
+            item.get("list_of_contradicting_nodes")
+            or item.get("list_of_matching_nodes")   # fallback if LLM used wrong key
+            or []
+        )
+
+        normalized_pairs = normalize_pairs(nodes)
+
+        # 🔍 fallback: sometimes LLM gives only node_id
+        if not normalized_pairs and item.get("node_id"):
+            ref_id = item.get("node_id")
+            normalized_pairs = [[ref_id, None]]
+
+        for ref_id, target_id in normalized_pairs:
+            ref_node = ref_map.get(ref_id)
+            target_node = target_map.get(target_id) if target_id else None
+
+            rows.append({
+                "Type": "Contradiction",
+                "Reference": clean_text(format_citation(ref_node)),
+                "Target": (
+                    clean_text(format_citation(target_node))
+                    if target_node else "❌ Not Found / Contradicting"
+                ),
+                "Conclusion": item.get("short_conclusion", "")
+            })
+    print("\n\nContradicting rows:\n\n", rows)
+    return rows
     

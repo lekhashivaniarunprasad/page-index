@@ -4,6 +4,7 @@ import pandas as pd
 from services.helper import (
     print_ref_target_text_matching,
     print_ref_target_text_missing,
+    print_ref_target_text_contradictions,
     safe_json_load
 )
 
@@ -33,24 +34,6 @@ def prepare_table(selection, matches, missing, contradictions):
 
     # ✅ CONTRADICTIONS (FIXED)
     elif selection == "Contradictions":
-
-        contradictions = safe_json_load(
-            comparison_data["results"]["contradictions"]
-        )
-
-        for item in contradictions:
-            if isinstance(item, dict):
-                rows.append({
-                    "Type": "Contradiction",
-                    "Reference": item.get("reference_text", ""),
-                    "Target": item.get("target_text", "")
-                })
-            else:
-                # fallback (in case of bad structure)
-                rows.append({
-                    "Type": "Contradiction",
-                    "Reference": str(item),
-                    "Target": ""
-                })
+        rows = print_ref_target_text_contradictions()
 
     return rows

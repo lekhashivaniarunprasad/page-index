@@ -1,0 +1,277 @@
+{
+  "reference_document": {
+    "doc_id": "pi-cmnshv9qq0aox01qy3wj9g0qj",
+    "status": "completed",
+    "retrieval_ready": true,
+    "result": [
+      {
+        "title": "PANKAI BHAGWAT",
+        "node_id": "0000",
+        "page_index": 1,
+        "prefix_summary": "PANKAI BHAGWAT",
+        "text": "PANKAI BHAGWAT",
+        "nodes": [
+          {
+            "title": "CONTACT DETAILS",
+            "node_id": "0001",
+            "page_index": 1,
+            "summary": "CONTACT DETAILS\n\n@ Pankaj.Bhagwat@hotmail.com\n+91-7775065807",
+            "text": "CONTACT DETAILS\n\n@ Pankaj.Bhagwat@hotmail.com\n+91-7775065807"
+          },
+          {
+            "title": "SKILLS",
+            "node_id": "0002",
+            "page_index": 1,
+            "summary": "SKILLS\n\n- Languages: Python\n- DevOps: CI/CD, Azure DevOps, IaC, Terraform, Github actions, Docker, Kubernetes, GitHub, Jenkins.\n- Framework: FastAPI, LangGraph\n- Knowledge: Azure Cloud, Azure DevOps, AWS, Machine Learning, Deep Learning, LangChain, LLM, Google Vertex, Azure OpenAI, API, Terraform, OOPs, RESTful APIs, Pandas, NumPy, SQLAlchemy, Ansible, Packer, Lambda, AWS SSM.\n- Databases: SQL, Postgres SQL, FAISS, Qdront, Chroma\n- Other Tools: Jira, Postman, Swagger documentation, MobaXterm",
+            "text": "SKILLS\n\n- Languages: Python\n- DevOps: CI/CD, Azure DevOps, IaC, Terraform, Github actions, Docker, Kubernetes, GitHub, Jenkins.\n- Framework: FastAPI, LangGraph\n- Knowledge: Azure Cloud, Azure DevOps, AWS, Machine Learning, Deep Learning, LangChain, LLM, Google Vertex, Azure OpenAI, API, Terraform, OOPs, RESTful APIs, Pandas, NumPy, SQLAlchemy, Ansible, Packer, Lambda, AWS SSM.\n- Databases: SQL, Postgres SQL, FAISS, Qdront, Chroma\n- Other Tools: Jira, Postman, Swagger documentation, MobaXterm"
+          },
+          {
+            "title": "EDUCATION",
+            "node_id": "0003",
+            "page_index": 1,
+            "summary": "EDUCATION\n\n- MASTER IN DIGITAL SYSTEMS, Govt. College of Engineering, Pune (COEP) 2018-2020 CGPA: 9.1\n- BACHELOR OF ENGINEERING IN ELECTRONICS AND TELECOMMUNICATION, Sinhpad College of Engineering, Pune 2014-2017 Percentage: 72.52",
+            "text": "EDUCATION\n\n- MASTER IN DIGITAL SYSTEMS, Govt. College of Engineering, Pune (COEP) 2018-2020 CGPA: 9.1\n- BACHELOR OF ENGINEERING IN ELECTRONICS AND TELECOMMUNICATION, Sinhpad College of Engineering, Pune 2014-2017 Percentage: 72.52"
+          },
+          {
+            "title": "PERSONAL INFORMATION",
+            "node_id": "0004",
+            "page_index": 1,
+            "summary": "PERSONAL INFORMATION\n\n- Family: Married\n- Languages: English, Hindi, Marathi",
+            "text": "PERSONAL INFORMATION\n\n- Family: Married\n- Languages: English, Hindi, Marathi"
+          },
+          {
+            "title": "HOBBIES",
+            "node_id": "0005",
+            "page_index": 1,
+            "summary": "HOBBIES\n\n- Touring\n- Drawing\n- Reading Manga",
+            "text": "HOBBIES\n\n- Touring\n- Drawing\n- Reading Manga"
+          },
+          {
+            "title": "PUBLICATION",
+            "node_id": "0006",
+            "page_index": 1,
+            "summary": "PUBLICATION\n\n- Increasing robustness of deep neural network models against adversarial attacks DOI: 10.1088/1742-6596/1797/1/012005",
+            "text": "PUBLICATION\n\n- Increasing robustness of deep neural network models against adversarial attacks DOI: 10.1088/1742-6596/1797/1/012005"
+          },
+          {
+            "title": "OBJECTIVE",
+            "node_id": "0007",
+            "page_index": 1,
+            "summary": "OBJECTIVE\n\nPankaj Bhagwat is an Senior Associate at PwC's Emerging Technologies competency, specializing in AI/ML with a focus on Agentic AI. Proficient in Python, he is actively working on GenAI use cases to address diverse business challenges. His expertise lies in leveraging Generative AI to build innovative, scalable solutions across domains. He is currently contributing to the development of an advanced agentic chatbot designed to deliver an enhanced and intelligent user experience. With strong analytical problem-solving skills and a continuous drive to advance in AI/ML, he plays a key role in delivering impactful AI and Data Science solutions.",
+            "text": "OBJECTIVE\n\nPankaj Bhagwat is an Senior Associate at PwC's Emerging Technologies competency, specializing in AI/ML with a focus on Agentic AI. Proficient in Python, he is actively working on GenAI use cases to address diverse business challenges. His expertise lies in leveraging Generative AI to build innovative, scalable solutions across domains. He is currently contributing to the development of an advanced agentic chatbot designed to deliver an enhanced and intelligent user experience. With strong analytical problem-solving skills and a continuous drive to advance in AI/ML, he plays a key role in delivering impactful AI and Data Science solutions."
+          },
+          {
+            "title": "CERTIFICATIONS",
+            "node_id": "0008",
+            "page_index": 1,
+            "summary": "CERTIFICATIONS\n\nMICROSOFT CERTIFIED: AZURE DEVELOPER ASSOCIATE (AZ-204)\nMICROSOFT CERTIFIED: AZURE FUNDAMENTALS (AZ-900)\nMICROSOFT CERTIFIED: AZURE AI FUNDAMENTALS (AI-900)",
+            "text": "CERTIFICATIONS\n\nMICROSOFT CERTIFIED: AZURE DEVELOPER ASSOCIATE (AZ-204)\nMICROSOFT CERTIFIED: AZURE FUNDAMENTALS (AZ-900)\nMICROSOFT CERTIFIED: AZURE AI FUNDAMENTALS (AI-900)"
+          },
+          {
+            "title": "EXPERIENCE",
+            "node_id": "0009",
+            "page_index": 1,
+            "prefix_summary": "EXPERIENCE",
+            "text": "EXPERIENCE",
+            "nodes": [
+              {
+                "title": "SENIOR ASSOCIATE - PYTHON DEVELOPER",
+                "node_id": "0010",
+                "page_index": 1,
+                "summary": "SENIOR ASSOCIATE - PYTHON DEVELOPER\nFeb 2026 - present\nPricewaterhouse Coopers LLP (PwC India)\n\n- Agentic Chatbot – Telecom Client: Designing and developing an AI-powered agentic chatbot using Python, LangGraph, and LangChain. Implementing LLM fine-tuning using QLoRA to optimize model performance, improve contextual understanding, and enable efficient domain adaptation.\n- Technologies: Python, LoRA, QLoRA, SFT, OpenAI, Gemini, Claude, LangChain, LangFuse, Cursor, LangGraph, pgvector, AWS, Git.",
+                "text": "SENIOR ASSOCIATE - PYTHON DEVELOPER\nFeb 2026 - present\nPricewaterhouse Coopers LLP (PwC India)\n\n- Agentic Chatbot – Telecom Client: Designing and developing an AI-powered agentic chatbot using Python, LangGraph, and LangChain. Implementing LLM fine-tuning using QLoRA to optimize model performance, improve contextual understanding, and enable efficient domain adaptation.\n- Technologies: Python, LoRA, QLoRA, SFT, OpenAI, Gemini, Claude, LangChain, LangFuse, Cursor, LangGraph, pgvector, AWS, Git."
+              },
+              {
+                "title": "PYTHON DEVELOPER",
+                "node_id": "0011",
+                "page_index": 1,
+                "summary": "This document details the experience of a Python Developer, highlighting projects at IBM India involving agentic chatbots for pharma clients (using LangGraph, LangChain, FastAPI, AWS) and data consumer applications for BFSI clients (using Python, FastAPI, IBM Cloud). It also outlines a broad range of technical skills including programming languages, DevOps tools, cloud platforms (AWS, Azure), machine learning, databases, and other development tools. The document includes educational background, personal information, hobbies, and a publication on adversarial attacks on deep neural networks. Additionally, it describes work on Golden Path Automation for a BFSI client, focusing on Python automation scripts, GitHub workflows, and integration with JSM forms.",
+                "text": "PYTHON DEVELOPER\nJan 2021 - Jan 2026\nIBM India pvt. Ltd.\n\n- Agentic Chatbot – Pharma Client: I developed a Python-based backend for an agentic chatbot designed for FAQ automation and intelligent document search, using LangGraph and LangChain, and integrated it with the existing service desk to deliver an intelligent and automated user experience. I performed prompt engineering for Supervisor and Worker agents to enable hierarchical coordination and multi-step reasoning. I also built an Immersive Prompt Library to store user queries for context-aware responses and session memory. Additionally, I created secure REST APIs using FastAPI for file handling with proper validation and error management, integrated AWS services via boto3 for S3-based storage, implemented IAM roles and Secrets Manager for secure configuration, and optimized performance using asynchronous programming and caching techniques.\n- Technologies: Python, OpenAI, Gemini, Claude, RAG, Vector databases, LangChain, LangGraph, FAISS, Chroma, AWS, Git.\n- Data Consumer - BFSI Client: Data Consumer is a Python-based web application deployed on IBM Cloud, designed to consume data from RabbitMQ, parse it, and store the relevant information in DB2 Warehouse. As part of the development team, we designed and built microservices using Python and FastAPI to handle data ingestion and persistence. We also implemented unit test cases, conducted code reviews to ensure quality, and managed deployments across DEV, UAT and PROD environments following user acceptance.\n- Technologies: Python, FastAPI, Pylint, IBM Cloud, Unit test, SQL\n\nPANKAJ BHAGWAT\n\nCONTACT DETAILS\n\n@ Pankaj.Bhagwat@hotmail.com\n+91-7775065807\n\nSKILLS\n\n- Languages: Python\n- DevOps: CI/CD, Azure DevOps, IaC, Terraform, Github actions, Docker, Kubernetes, GitHub, Jenkins.\n- Framework: FastAPI, LangGraph\n- Knowledge: Azure Cloud, Azure DevOps, AWS, Machine Learning, Deep Learning, LangChain, LLM, Google Vertex, Azure OpenAI, API, Terraform, OOPs, RESTful APIs, Pandas, NumPy, SQL4Chomy, Ansible, Packer, Lambda, AWS SSM.\n- Databases: SQL, Postgres SQL, PASS, Qdrant, Chroma\n- Other Tools: Jira, Postman, Swagger documentation, MobaXterm\n\nEDUCATION\n\n- MASTER IN DIGITAL SYSTEMS, Govt. College of Engineering, Pune (COEP) 2018-2020 CGPA: 9.1\n- BACHELOR OF ENGINEERING IN ELECTRONICS AND TELECOMMUNICATION, Sinhpad College of Engineering, Pune 2014-2017 Percentage: 72.52\n\nPERSONAL INFORMATION\n\n- Family: Married\n- Languages: English, Hindi, Marathi\n\nHOBBIES\n\n- Touring\n- Drawing\n- Reading Manga\n\nPUBLICATION\n\n- Increasing robustness of deep neural network models against adversarial attacks DOI: 10.1088/1742-6596/1797/1/012005\n\n$\\diamond$ Golden Path Automation - BFSI Client: Built and enhanced Python automation scripts and GitHub workflows to enforce organization-wide best practices across repositories. Automated injection of mandatory files (LICENSE, CODEOWNERS, README, metadata) and implemented logic to auto-create branches when required assets were missing. Integrated the process with JSM forms using Python-based handlers.\n\n$\\diamond$ Technologies: Python, Azure DevOps, GitHub, GitHub Actions, AWS System manager(SSM), EC2, Lambda.\n\nPAPER PUBLICATION\n\n$\\diamond$ Researched adversarial attacks on deep neural networks, focusing on how small, intentional image modifications can mislead object detection systems. Analyzed vulnerabilities in machine-learned models and their susceptibility to adversarial patterns, and explored mitigation strategies to enhance model reliability and robustness."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "target_document": {
+    "doc_id": "pi-cmnshvvab0arr01qyvwonkt8b",
+    "status": "completed",
+    "retrieval_ready": true,
+    "result": [
+      {
+        "title": "Overview",
+        "node_id": "0000",
+        "page_index": 1,
+        "summary": "Overview\n\nDynamic and dedicated Mathematics Teacher with 2 years of experience teaching students in Grades 6 to 9, and a **CTET-qualified** educator. Passionate about creating a stimulating and student-centered learning environment that fosters strong mathematical understanding and critical thinking skills. Committed to integrating innovative and interactive teaching methodologies to enhance student engagement, improve academic performance, and support holistic development.",
+        "text": "Overview\n\nDynamic and dedicated Mathematics Teacher with 2 years of experience teaching students in Grades 6 to 9, and a **CTET-qualified** educator. Passionate about creating a stimulating and student-centered learning environment that fosters strong mathematical understanding and critical thinking skills. Committed to integrating innovative and interactive teaching methodologies to enhance student engagement, improve academic performance, and support holistic development."
+      },
+      {
+        "title": "Education",
+        "node_id": "0001",
+        "page_index": 1,
+        "summary": "Education\n\n- Bachelor of Science (B.Sc.) in Mathematics (2016–2019)\n- Savitribai Phule Pune University\n- K.T.H.M. College, Nashik.\n- Master of Science (M.Sc.) in Mathematics (2019–2021)\n- Savitribai Phule Pune University\n- K.T.H.M. College, Nashik.\n- Bachelor of Education (B.Ed.) (2022–2024)\n- Dr. Babasaheb Ambedkar Marathwada University",
+        "text": "Education\n\n- Bachelor of Science (B.Sc.) in Mathematics (2016–2019)\n- Savitribai Phule Pune University\n- K.T.H.M. College, Nashik.\n- Master of Science (M.Sc.) in Mathematics (2019–2021)\n- Savitribai Phule Pune University\n- K.T.H.M. College, Nashik.\n- Bachelor of Education (B.Ed.) (2022–2024)\n- Dr. Babasaheb Ambedkar Marathwada University"
+      },
+      {
+        "title": "Professional Experience",
+        "node_id": "0002",
+        "page_index": 1,
+        "summary": "Professional Experience\n\nMathematics Teacher, Apple Public School, Pimpalgaon (Baswant). 2023-25\n\n- **CTET 2026** qualified teacher with professional experience in delivering CBSE curriculum.\n- Instructed Mathematics to students in classes 6 to 9, adhering to the convent school’s rigorous academic standards.\n- Utilized interactive teaching methods and technology to foster a deep understanding of mathematical concepts.\n- Fostered a positive and inclusive classroom atmosphere that encouraged student participation and collaboration.\n- Conducted after-school tutoring sessions to provide additional support and enrichment opportunities for students.",
+        "text": "Professional Experience\n\nMathematics Teacher, Apple Public School, Pimpalgaon (Baswant). 2023-25\n\n- **CTET 2026** qualified teacher with professional experience in delivering CBSE curriculum.\n- Instructed Mathematics to students in classes 6 to 9, adhering to the convent school’s rigorous academic standards.\n- Utilized interactive teaching methods and technology to foster a deep understanding of mathematical concepts.\n- Fostered a positive and inclusive classroom atmosphere that encouraged student participation and collaboration.\n- Conducted after-school tutoring sessions to provide additional support and enrichment opportunities for students."
+      },
+      {
+        "title": "Extracurriculars",
+        "node_id": "0003",
+        "page_index": 1,
+        "summary": "Extracurriculars\n\n- Basic programming knowledge across diverse languages, including C and C++ for procedural and object-oriented problem solving, Java for application development fundamentals, Python for scripting and HTML/CSS for foundational web design.\n- Supported lead teacher in delivering engaging math lessons to classes 6 to 9.\n- Assisted in the development of lesson plans, classroom activities, and student assessments.\n- Participated in professional development workshops, faculty meetings, and parent-teacher conferences to stay informed about best teaching practices.",
+        "text": "Extracurriculars\n\n- Basic programming knowledge across diverse languages, including C and C++ for procedural and object-oriented problem solving, Java for application development fundamentals, Python for scripting and HTML/CSS for foundational web design.\n- Supported lead teacher in delivering engaging math lessons to classes 6 to 9.\n- Assisted in the development of lesson plans, classroom activities, and student assessments.\n- Participated in professional development workshops, faculty meetings, and parent-teacher conferences to stay informed about best teaching practices."
+      }
+    ]
+  },
+  "summaries": {
+    "reference": "Pankaj Bhagwat is a Senior Associate at PwC’s Emerging Technologies competency, specializing in AI/ML and agentic AI with a focus on generative solutions; he currently develops an advanced agentic chatbot for a telecom client using Python, LangGraph, LangChain, and QLoRA fine‑tuning, integrating OpenAI, Gemini, Claude, and AWS services. A seasoned Python developer, he previously worked at IBM India (2021‑2026) on agentic chatbots for pharma clients and data‑consumer applications for BFSI clients, employing FastAPI, AWS, and vector databases (FAISS, Chroma) while performing prompt engineering and secure REST API development. His technical toolkit includes Python, CI/CD, Azure DevOps, IaC, Terraform, Docker, Kubernetes, GitHub Actions, Jenkins, and cloud platforms Azure and AWS, coupled with knowledge of ML frameworks, LLMs, and database systems. He holds a Master of Digital Systems (COEP, CGPA 9.1) and a Bachelor in Electronics & Telecommunication, is married, speaks English, Hindi, and Marathi, enjoys touring, drawing, and manga, and published work on improving the robustness of deep neural networks against adversarial attacks. Certifications include Microsoft Certified: Azure Developer Associate (AZ‑204), Azure Fundamentals (AZ‑900), and Azure AI Fundamentals (AI‑900).",
+    "target": "Dynamic and dedicated Mathematics Teacher with two years of classroom experience teaching grades six through nine, and a CTET qualification for 2026, this professional has built a student‑centered learning environment that promotes critical thinking and deep mathematical understanding. Holding a B.Sc. and M.Sc. in Mathematics from Savitribai Phule Pune University (K.T.H.M. College, Nashik) and a B.Ed. from Dr. Babasaheb Ambedkar Marathwada University, the educator blends rigorous CBSE curriculum delivery with interactive teaching methods and technology integration. While at Apple Public School in Pimpalgaon, responsibilities included curriculum‑aligned instruction, fostering inclusive classroom dynamics, and conducting after‑school tutoring to support enrichment. Additional skills extend to basic programming across languages such as C, C++, Java, and Python, as well as web design fundamentals in HTML/CSS. The teacher actively contributes to lesson‑plan development, professional development workshops, faculty meetings, and parent‑teacher conferences, continuously enhancing teaching practice and student outcomes."
+  },
+  "results": {
+    "matches": [
+      {
+        "node_id": "0001",
+        "title": "Education",
+        "page": 1,
+        "summary": "Education\n\n- Bachelor of Science (B.Sc.) in Mathematics (2016–2019)\n- Savitribai Phule Pune University\n- K.T.H.M. College, Nashik.\n- Master of Scien",
+        "has_children": false,
+        "short_conclusion": "[Ref: EDUCATION | 0003] ↔ [Target: Education | 0001] Reason: Both are education sections listing degrees and institutions",
+        "children": [],
+        "list_of_matching_nodes": "[ \"0003\", \"0001\" ]"
+      },
+      {
+        "node_id": "0002",
+        "title": "Professional Experience",
+        "page": 1,
+        "summary": "Professional Experience\n\nMathematics Teacher, Apple Public School, Pimpalgaon (Baswant). 2023-25\n\n- CTET 2026 qualified teacher with professiona",
+        "has_children": false,
+        "short_conclusion": "[Ref: EXPERIENCE | 0009] ↔ [Target: Professional Experience | 0002] Reason: Both describe professional work experience",
+        "children": [],
+        "list_of_matching_nodes": "[ \"0009\", \"0002\" ]"
+      },
+      {
+        "node_id": "0003",
+        "title": "Extracurriculars",
+        "page": 1,
+        "summary": "Extracurriculars\n\n- Basic programming knowledge across diverse languages, including C and C++ for procedural and object-oriented problem solving, Ja",
+        "has_children": false,
+        "short_conclusion": "[Ref: SKILLS | 0002] ↔ [Target: Extracurriculars | 0003] Reason: Both list programming languages and technical skills",
+        "children": [],
+        "list_of_matching_nodes": "[ \"0002\", \"0003\" ]"
+      }
+    ],
+    "missing": [
+      {
+        "node_id": "0001",
+        "title": "CONTACT DETAILS",
+        "page": 1,
+        "summary": "CONTACT DETAILS\n\nPankaj.Bhagwat@hotmail.com\n+91-7775065807",
+        "has_children": false,
+        "short_conclusion": "[Ref: CONTACT DETAILS | 0001] ↔ [Target: None] Reason: No contact information is present in the target document.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0001",
+          null
+        ]
+      },
+      {
+        "node_id": "0002",
+        "title": "SKILLS",
+        "page": 1,
+        "summary": "SKILLS\n\n- Languages: Python\n- DevOps: CI/CD, Azure DevOps, IaC, Terraform, Github actions, Docker, Kubernetes, GitHub, Jenkins.\n- Framework: FastAP",
+        "has_children": false,
+        "short_conclusion": "[Ref: SKILLS | 0002] ↔ [Target: None] Reason: Technical skill set is not addressed in the target document.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0002",
+          null
+        ]
+      },
+      {
+        "node_id": "0004",
+        "title": "PERSONAL INFORMATION",
+        "page": 1,
+        "summary": "PERSONAL INFORMATION\n\n- Family: Married\n- Languages: English, Hindi, Marathi",
+        "has_children": false,
+        "short_conclusion": "[Ref: PERSONAL INFORMATION | 0004] ↔ [Target: None] Reason: Personal data such as family status and language proficiency is absent in the target.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0004",
+          null
+        ]
+      },
+      {
+        "node_id": "0005",
+        "title": "HOBBIES",
+        "page": 1,
+        "summary": "HOBBIES\n\n- Touring\n- Drawing\n- Reading Manga",
+        "has_children": false,
+        "short_conclusion": "[Ref: HOBBIES | 0005] ↔ [Target: None] Reason: Hobbies are not mentioned in the target document.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0005",
+          null
+        ]
+      },
+      {
+        "node_id": "0006",
+        "title": "PUBLICATION",
+        "page": 1,
+        "summary": "PUBLICATION\n\n- Increasing robustness of deep neural network models against adversarial attacks DOI: 10.1088/1742-6596/1797/1/012005",
+        "has_children": false,
+        "short_conclusion": "[Ref: PUBLICATION | 0006] ↔ [Target: None] Reason: No publications or research references appear in the target document.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0006",
+          null
+        ]
+      },
+      {
+        "node_id": "0007",
+        "title": "OBJECTIVE",
+        "page": 1,
+        "summary": "OBJECTIVE\n\nPankaj Bhagwat is an Senior Associate at PwC's Emerging Technologies competency, specializing in AI/ML with a focus on Agentic AI. Profi",
+        "has_children": false,
+        "short_conclusion": "[Ref: OBJECTIVE | 0007] ↔ [Target: None] Reason: Career objective and specialization are not covered in the target.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0007",
+          null
+        ]
+      },
+      {
+        "node_id": "0008",
+        "title": "CERTIFICATIONS",
+        "page": 1,
+        "summary": "CERTIFICATIONS\n\nMICROSOFT CERTIFIED: AZURE DEVELOPER ASSOCIATE (AZ-204)\nMICROSOFT CERTIFIED: AZURE FUNDAMENTALS (AZ-900)\nMICROSOFT CERTIFIED: AZURE",
+        "has_children": false,
+        "short_conclusion": "[Ref: CERTIFICATIONS | 0008] ↔ [Target: None] Reason: No certifications or qualifications are listed in the target document.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0008",
+          null
+        ]
+      },
+      {
+        "node_id": "0010",
+        "title": "SENIOR ASSOCIATE - PYTHON DEVELOPER",
+        "page": 1,
+        "summary": "SENIOR ASSOCIATE - PYTHON DEVELOPER\nFeb 2026 - present\nPricewaterhouse Coopers LLP (PwC India)\n\n- Agentic Chatbot – Telecom Client: Designing and ",
+        "has_children": false,
+        "short_conclusion": "[Ref: SENIOR ASSOCIATE - PYTHON DEVELOPER | 0010] ↔ [Target: None] Reason: No equivalent professional role or project details are present in the target.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0010",
+          null
+        ]
+      }
+    ],
+    "contradictions": []
+  }
+}
