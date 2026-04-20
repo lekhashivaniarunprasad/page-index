@@ -1,0 +1,98 @@
+from services.section_summary import summary_tree
+from services.indexing_docs import process_docs_test
+from services.section_matches import matching_tree
+from services.section_missing import missing_tree
+from services.section_contradiction import contradictions_tree
+from services.helper import (
+    save_all_results,
+    extract_short_conclusions,
+    clean_llm_output,
+    save_uploaded_file,
+    safe_json_load
+)
+
+import json, os
+
+
+def comparator(ref_doc, comp_doc):
+
+    # ✅ 0. Validate inputs
+    if ref_doc is None or comp_doc is None:
+        return None
+
+    # ✅ 1. Convert Streamlit file → path
+    if not isinstance(ref_doc, str):
+        ref_doc = save_uploaded_file(ref_doc)
+
+    if not isinstance(comp_doc, str):
+        comp_doc = save_uploaded_file(comp_doc)
+
+    file_path = "data_json/comparison.json"
+
+    # ✅ 2. Generate data if not exists
+    if not os.path.exists(file_path):
+
+        # Step 1: Trees
+        ref_doc_tree, comp_doc_tree = process_docs_test(ref_doc, comp_doc)
+
+        # Step 2: Summaries
+        ref_doc_summary = summary_tree(ref_doc_tree)
+        comp_doc_summary = summary_tree(comp_doc_tree)
+
+        # Step 3: Comparison (LLM calls)
+        matching_in_docs = matching_tree(ref_doc_tree, comp_doc_tree)
+        missing_in_docs = missing_tree(ref_doc_tree, comp_doc_tree)
+        contradictions_in_docs = contradictions_tree(ref_doc_tree, comp_doc_tree)
+
+        # ✅ Step 4: Clean + Normalize ONCE
+        save_payload = {
+            "reference_document": clean_llm_output(ref_doc_tree),
+            "target_document": clean_llm_output(comp_doc_tree),
+
+            "summaries": {
+                "reference": clean_llm_output(ref_doc_summary),
+                "target": clean_llm_output(comp_doc_summary)
+            },
+
+            "results": {
+                "matches": safe_json_load(clean_llm_output(matching_in_docs)),
+                "missing": safe_json_load(clean_llm_output(missing_in_docs)),
+                "contradictions": safe_json_load(clean_llm_output(contradictions_in_docs))
+            }
+        }
+
+        save_all_results(save_payload)
+        comparison_data = save_payload
+
+    else:
+        print("✅ Using cached comparison data")
+        with open(file_path, "r", encoding="utf-8") as f:
+            comparison_data = json.load(f)
+
+    # ✅ 3. Extract safely (NO json.loads anywhere below)
+
+    ref_doc_summary = comparison_data["summaries"]["reference"]
+    comp_doc_summary = comparison_data["summaries"]["target"]
+
+    ref_doc_tree = comparison_data["reference_document"]["result"]
+    comp_doc_tree = comparison_data["target_document"]["result"]
+
+    # ✅ Always normalized (list guaranteed)
+    matching_in_docs = safe_json_load(comparison_data["results"]["matches"])
+    missing_in_docs = safe_json_load(comparison_data["results"]["missing"])
+    contradictions_in_docs = safe_json_load(comparison_data["results"]["contradictions"])
+
+    # ✅ Convert trees for UI
+    ref_tree_json = json.dumps(ref_doc_tree, indent=4)
+    comp_tree_json = json.dumps(comp_doc_tree, indent=4)
+
+    # ✅ Final return
+    return (
+        ref_doc_summary,
+        comp_doc_summary,
+        extract_short_conclusions(matching_in_docs),
+        extract_short_conclusions(missing_in_docs),
+        extract_short_conclusions(contradictions_in_docs),
+        ref_tree_json,
+        comp_tree_json
+    )
