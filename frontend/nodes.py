@@ -71,10 +71,10 @@ def clean_text(text, limit=300):
 # -----------------------------
 # Main Results UI
 # -----------------------------
-def list_nodes():
+def list_nodes(file_path):
     st.title("📊 Document Comparison Results")
 
-    json_path = "data_json/comparison.json"
+    json_path = file_path
 
     try:
         with open(json_path, "r", encoding="utf-8") as f:
