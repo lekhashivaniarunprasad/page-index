@@ -167,25 +167,45 @@ def normalize_pairs(nodes):
     nodes = safe_json_load(nodes)
     normalized_pairs = []
 
-    # ✅ Case: ['0001', None]
-    if isinstance(nodes, list) and len(nodes) == 2:
+    if not nodes:
+        return normalized_pairs
+
+    # ✅ Case 1: ["0001"] → missing target
+    if isinstance(nodes, list) and len(nodes) == 1:
+        return [[nodes[0], "MISSING"]]
+
+    # ✅ Case 2: ["0000", "0001"]
+    if isinstance(nodes, list) and len(nodes) == 2 and not isinstance(nodes[0], (list, tuple)):
         ref_id = nodes[0]
         target_id = nodes[1] if nodes[1] is not None else "MISSING"
         return [[ref_id, target_id]]
 
+    # ✅ Case 3: list of pairs OR mixed values
     if isinstance(nodes, list):
         for item in nodes:
+
+            # Case: ["0000", "0001"]
             if isinstance(item, (list, tuple)) and len(item) >= 2:
                 ref_id = item[0]
                 target_id = item[1] if item[1] is not None else "MISSING"
                 normalized_pairs.append([ref_id, target_id])
 
+            # Case: "0000,0001"
             elif isinstance(item, str):
                 parts = item.replace('"', '').split(',')
-                if len(parts) >= 2:
-                    ref_id = parts[0]
-                    target_id = parts[1] if parts[1] != "None" else "MISSING"
+
+                if len(parts) == 1:
+                    normalized_pairs.append([parts[0].strip(), "MISSING"])
+
+                elif len(parts) >= 2:
+                    ref_id = parts[0].strip()
+                    target_id = parts[1].strip()
+                    target_id = target_id if target_id != "None" else "MISSING"
                     normalized_pairs.append([ref_id, target_id])
+
+    # ✅ Case 4: single string "0001"
+    elif isinstance(nodes, str):
+        return [[nodes.strip(), "MISSING"]]
 
     return normalized_pairs
 

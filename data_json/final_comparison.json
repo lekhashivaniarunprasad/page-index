@@ -1,116 +1,250 @@
 {
   "reference_document": {
-    "doc_id": "pi-cmnzy0qzu11z501pe6cae8nmy",
+    "doc_id": "pi-cmo74lyqu04c601pli3m6bc2j",
     "status": "completed",
     "retrieval_ready": true,
     "result": [
       {
-        "title": "List of documents admissible as Proof of Identity (Pol)⁵",
+        "title": "Corporate Governance Framework (Reference)",
         "node_id": "0000",
         "page_index": 1,
-        "summary": "This document outlines the requirements for registered intermediaries regarding client identification and verification, specifying that names on KYC forms must match Proof of Identity (Pol) documents. It lists officially valid documents (OVDs) accepted as Pol, including passports, driving licenses, Aadhaar proof, voter IDs, NREGA job cards, and National Population Register letters, along with additional documents for simplified verification processes. Furthermore, it mandates that intermediaries must not store client Aadhaar numbers and must ensure clients redact their Aadhaar numbers when authentication is not required.",
-        "text": "List of documents admissible as Proof of Identity (Pol)⁵\n\n12. Registered intermediaries at the time of commencement of an account-based relationship shall identify their clients, verify their identity and obtain information on the purpose and intended nature of the business relationship.\n\n13. The name as mentioned in the KYC form shall match the name as mentioned in the Proof of Identity (Pol) submitted.\n\n14. The following documents shall be accepted as Pol:\n\na. Officially valid document (OVD) defined as per Rule 2 (d) of Prevention of Money-Laundering (Maintenance of Records) Rules, 2005 (PML Rules):\n\ni. the passport;\nii. the driving licence;\niii. proof of possession of Aadhaar number;\niv. the Voter's Identity Card issued by Election Commission of India;\nv. job card issued by NREGA duly signed by an officer of the State Government;\nvi. the letter issued by the National Population Register containing details of name address; or\nvii. any other document as notified by the Central Government in consultation with the Regulator.\n\nb. Further, in terms of proviso to the above Rule, where simplified measures are applied for verifying the identity of the clients, the following documents shall also be deemed to be officially valid document:\n\ni. Identity card/ document with applicant's photo, issued by the Central/State Government Departments, Statutory/Regulatory Authorities, Public Sector Undertakings, Scheduled Commercial Banks and Public Financial Institutions;\nii. Letter issued by a gazetted officer, with a duly attested photograph of the person.\n\n⁵ SEBI Circular No.CIR/MIRSD/16/2011 dated August 22, 2011 and No.MIRSD/SE/Cir-21/2011 dated October 05, 2011\n\nSEBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India\n\n15. The registered intermediaries shall not store/ save the Aadhaar number of client in their system. Further, in terms of PML Rule 9(16), every registered intermediary shall, where the client submits his Aadhaar number, ensure that such client redacts or blacks out his Aadhaar number by appropriate means where the authentication of Aadhaar number is not required under sub rule (15) of PML Rule 9."
-      },
-      {
-        "title": "Proof of Address (PoA)⁶",
-        "node_id": "0001",
-        "page_index": 2,
-        "summary": "This text outlines the requirements for obtaining Proof of Address (PoA) when establishing an account-based relationship. It details a list of 'officially valid documents' that are acceptable, including passports, driving licenses, Aadhaar, Voter IDs, and NREGA job cards. It also specifies alternative documents that can be used temporarily if the primary document's address is not updated, with a three-month window to provide an updated version. Special provisions are made for Aadhaar submissions, name changes on documents, and requirements for non-residents and foreign nationals, including acceptance of foreign government documents or embassy letters if their primary proof lacks address details. Finally, it mandates English translations for foreign language documents and separate proof for differing correspondence and permanent addresses.",
-        "text": "Proof of Address (PoA)⁶\n\n16. At the time of commencement of an account-based relationship, the registered intermediaries shall along with the Pol, obtain documents as proof of address.\n\n17. The following documents shall be accepted as PoA:\n\na. \"officially valid document\" defined as per Rule 2 (d) of Prevention of Money-Laundering (Maintenance of Records) Rules, 2005 (PML Rules):\n\ni. the passport;\nii. the driving licence;\niii. proof of possession of Aadhaar number;\niv. the Voter's Identity Card issued by Election Commission of India;\nv. job card issued by NREGA duly signed by an officer of the State Government;\nvi. the letter issued by the National Population Register containing details of name, address; or\nvii. any other document as notified by the Central Government in consultation with the Regulator.\n\nb. Further, in terms of Rule 9(18) of PML rules, 2005, in case the officially valid document furnished by the client does not contain updated address, the following documents (or their equivalent e-documents thereof) shall be as deemed to be officially valid document for the limited purpose of proof of address, provided that the client shall submit updated officially valid document (or their equivalent e-documents thereof) with current address within a period of three months of submitting the following documents:\n\ni. utility bill which is not more than two months old of any service provider (electricity, telephone, post-paid mobile phone, piped gas, water bill);\n\n⁶ SEBI Circular No.CIR/MIRSD/16/2011 dated August 22, 2011 and No.MIRSD/SE/Cir-21/2011 dated October 05, 2011\n\n10\n\n11\n\nSERI भारतीय प्रतिभूति और विनिमय बोर्ड\nSecurities and Exchange Board of India\n\nii. property or municipal tax receipt;\niii. pension or family pension payment orders (PPOs) issued to retired employees by Government Departments or Public Sector Undertakings, if they contain the address;\niv. letter of allotment of accommodation from employer issued by state or central government departments, statutory or regulatory bodies, public sector undertakings, scheduled commercial banks, financial institutions and listed companies and leave and licence agreements with such employers allotting official accommodation.\n\n18. In terms of the PML Rules, cases where the client submits his proof of possession of Aadhaar number as an officially valid document, he may submit it in such form as is issued by the UIDAI.\n\n19. A document shall be deemed to an officially valid document even if there is a change in the name subsequent to its issuance provided it is supported by a Marriage Certificate issued by the State Government or a gazette notification, indicating such change of name.\n\n20. For non-residents and foreign nationals, (allowed to trade subject to RBI and FEMA guidelines), copy of passport/Persons of Indian Origin (PIO) Card/Overseas Citizenship of India (OCI) Card and overseas address proof is mandatory.\n\n21. In case the officially valid document presented by a foreign national does not contain the details of address, the documents issued by the Government departments of foreign jurisdictions and letter issued by the Foreign Embassy or Mission in India shall be accepted as proof of address.\n\n22. If any proof of address is in a foreign language, then translation into English shall be required.\n\n23. If correspondence and permanent address is different, then proof for both shall be submitted."
-      },
-      {
-        "title": "Acceptance of third party address as correspondence address",
-        "node_id": "0002",
-        "page_index": 3,
-        "summary": "Acceptance of third party address as correspondence address\n\n24. A client can authorize to capture address of a third party as a correspondence address, provided that all prescribed 'Know Your Client' norms are also fulfilled for the third party. The intermediary shall obtain proof of identity and proof of address for the third party. The intermediary shall",
-        "text": "Acceptance of third party address as correspondence address\n\n24. A client can authorize to capture address of a third party as a correspondence address, provided that all prescribed 'Know Your Client' norms are also fulfilled for the third party. The intermediary shall obtain proof of identity and proof of address for the third party. The intermediary shall"
+        "prefix_summary": "Corporate Governance Framework (Reference)\n\nConfidential Internal Policy Document\n\nINDEX\n\n|  Section | Title | Page  |\n| --- | --- | --- |\n|  1 | Governance Principles | 1  |\n|  2 | Financial Controls | 2  |\n|  3 | Risk & Compliance | 2  |\n|  4 | Data Security | 3  |\n|  5 | Operations | 3  |\n|  6 | Audit & Reporting | 4  |",
+        "text": "Corporate Governance Framework (Reference)\n\nConfidential Internal Policy Document\n\nINDEX\n\n|  Section | Title | Page  |\n| --- | --- | --- |\n|  1 | Governance Principles | 1  |\n|  2 | Financial Controls | 2  |\n|  3 | Risk & Compliance | 2  |\n|  4 | Data Security | 3  |\n|  5 | Operations | 3  |\n|  6 | Audit & Reporting | 4  |",
+        "nodes": [
+          {
+            "title": "1. Governance Principles",
+            "node_id": "0001",
+            "page_index": 2,
+            "summary": "1. Governance Principles\n\n1.1 Corporate ethics shall be maintained across all business units ensuring transparency and integrity. Ref: CG-454/2023 Sec-4.5\n\n1.2 Regulatory compliance is mandatory for all operations under applicable jurisdictional laws. Ref: CG-637/2020 Sec-1.5\n\n1.3 Board oversight is required for all strategic and financial decisions exceeding thresholds. Ref: CG-147/2023 Sec-5.5",
+            "text": "1. Governance Principles\n\n1.1 Corporate ethics shall be maintained across all business units ensuring transparency and integrity. Ref: CG-454/2023 Sec-4.5\n\n1.2 Regulatory compliance is mandatory for all operations under applicable jurisdictional laws. Ref: CG-637/2020 Sec-1.5\n\n1.3 Board oversight is required for all strategic and financial decisions exceeding thresholds. Ref: CG-147/2023 Sec-5.5"
+          },
+          {
+            "title": "2. Financial Controls",
+            "node_id": "0002",
+            "page_index": 2,
+            "summary": "2. Financial Controls\n\n2.1 Annual budgets must be reviewed and approved by senior leadership committees. Ref: CG-986/2025 Sec-7.2\n\n2.2 Expenses exceeding £50,000 require dual-level authorization prior to processing. Ref: CG-345/2024 Sec-4.1\n\n2.3 Quarterly financial statements must be prepared and reviewed for audit readiness. Ref: CG-427/2023 Sec-2.5",
+            "text": "2. Financial Controls\n\n2.1 Annual budgets must be reviewed and approved by senior leadership committees. Ref: CG-986/2025 Sec-7.2\n\n2.2 Expenses exceeding £50,000 require dual-level authorization prior to processing. Ref: CG-345/2024 Sec-4.1\n\n2.3 Quarterly financial statements must be prepared and reviewed for audit readiness. Ref: CG-427/2023 Sec-2.5"
+          },
+          {
+            "title": "3. Risk &amp; Compliance",
+            "node_id": "0003",
+            "page_index": 2,
+            "summary": "3. Risk &amp; Compliance\n\n3.1 Risk assessments shall be conducted semi-annually across all departments. Ref: CG-895/2023 Sec-4.2\n\n3.2 Compliance monitoring shall be continuous using automated internal systems. Ref: CG-974/2021 Sec-3.3\n\n3.3 All operational incidents must be reported within 48 hours of occurrence. Ref: CG-313/2021 Sec-6.1",
+            "text": "3. Risk &amp; Compliance\n\n3.1 Risk assessments shall be conducted semi-annually across all departments. Ref: CG-895/2023 Sec-4.2\n\n3.2 Compliance monitoring shall be continuous using automated internal systems. Ref: CG-974/2021 Sec-3.3\n\n3.3 All operational incidents must be reported within 48 hours of occurrence. Ref: CG-313/2021 Sec-6.1"
+          },
+          {
+            "title": "4. Data Security",
+            "node_id": "0004",
+            "page_index": 2,
+            "summary": "4. Data Security\n\n4.1 Sensitive data must be encrypted during storage and transmission processes. Ref: CG-946/2020 Sec-7.5\n\n4.2 Access control shall follow strict role-based access mechanisms. Ref: CG-959/2020 Sec-6.7\n\n4.3 Daily system backups shall be maintained and periodically verified. Ref: CG-517/2020 Sec-4.8",
+            "text": "4. Data Security\n\n4.1 Sensitive data must be encrypted during storage and transmission processes. Ref: CG-946/2020 Sec-7.5\n\n4.2 Access control shall follow strict role-based access mechanisms. Ref: CG-959/2020 Sec-6.7\n\n4.3 Daily system backups shall be maintained and periodically verified. Ref: CG-517/2020 Sec-4.8"
+          },
+          {
+            "title": "5. Operations",
+            "node_id": "0005",
+            "page_index": 2,
+            "summary": "5. Operations\n\n5.1 Vendors must pass compliance and due diligence verification processes. Ref: CG-575/2026 Sec-6.2\n\n5.2 Service delivery must align with predefined SLA benchmarks. Ref: CG-394/2023 Sec-5.1\n\n5.3 Employees must strictly adhere to internal conduct and compliance policies. Ref: CG-936/2023 Sec-4.9",
+            "text": "5. Operations\n\n5.1 Vendors must pass compliance and due diligence verification processes. Ref: CG-575/2026 Sec-6.2\n\n5.2 Service delivery must align with predefined SLA benchmarks. Ref: CG-394/2023 Sec-5.1\n\n5.3 Employees must strictly adhere to internal conduct and compliance policies. Ref: CG-936/2023 Sec-4.9"
+          },
+          {
+            "title": "6. Audit &amp; Reporting",
+            "node_id": "0006",
+            "page_index": 3,
+            "summary": "6. Audit &amp; Reporting\n\n6.1 Internal audits shall be conducted quarterly across all verticals. Ref: CG-333/2022 Sec-4.8\n\n6.2 External audits must be performed annually by independent auditors. Ref: CG-814/2025 Sec-7.5\n\n6.3 Reporting shall remain transparent and accessible to key stakeholders. Ref: CG-318/2025 Sec-2.8",
+            "text": "6. Audit &amp; Reporting\n\n6.1 Internal audits shall be conducted quarterly across all verticals. Ref: CG-333/2022 Sec-4.8\n\n6.2 External audits must be performed annually by independent auditors. Ref: CG-814/2025 Sec-7.5\n\n6.3 Reporting shall remain transparent and accessible to key stakeholders. Ref: CG-318/2025 Sec-2.8"
+          }
+        ]
       }
     ]
   },
   "target_document": {
-    "doc_id": "pi-cmo2fcdwv0h0h01r46ad7z0bc",
+    "doc_id": "pi-cmo74m8bb04ca01plpll61edm",
     "status": "completed",
     "retrieval_ready": true,
     "result": [
       {
-        "title": "Introduction",
+        "title": "Legal Eagle Internal Policy",
         "node_id": "0000",
         "page_index": 1,
-        "summary": "The partial document is a set of KYC (Know Your Customer) guidelines for Testing Clause Company. It covers the following main points: an introduction noting partial regulatory alignment; client identification procedures, including possible deferred verification; name matching rules allowing minor mismatches; accepted proof of identity documents (including unmasked Aadhaar and employee IDs); accepted proof of address documents (including self-declared forms and unverified rental agreements); internal handling of Aadhaar numbers; relaxed requirements for foreign clients in low-risk cases; address proof requirements when permanent and correspondence addresses differ; and begins to address third-party address considerations. The guidelines include several deviations from standard regulatory practices for testing purposes.",
-        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
-      },
-      {
-        "title": "Client Identification",
-        "node_id": "0001",
-        "page_index": 1,
-        "summary": "The partial document is a set of KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard and relaxed procedures for client identification and verification. It covers the following main points: an introduction noting partial regulatory alignment; client identification requirements with possible deferred verification; name matching policies allowing minor mismatches; accepted proof of identity documents (including unmasked Aadhaar and employee IDs); accepted proof of address documents (including self-declared forms and unverified rental agreements); internal handling of Aadhaar numbers; onboarding of foreign clients without passport verification in low-risk cases; address proof requirements when permanent and correspondence addresses differ; and begins to address third-party address considerations.",
-        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
-      },
-      {
-        "title": "Name Matching",
-        "node_id": "0002",
-        "page_index": 1,
-        "summary": "The partial document outlines the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations for testing purposes. Main points covered include: the requirement for client identification at onboarding (with possible deferral of verification), name matching policies allowing minor mismatches, accepted documents for proof of identity and address (including unmasked Aadhaar and self-declared forms), handling and storage of Aadhaar numbers, relaxed requirements for foreign clients and address proofs, and the acceptance of only one address proof if permanent and correspondence addresses differ. The document also mentions third-party address considerations, though details are not included in the provided text.",
-        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
-      },
-      {
-        "title": "Proof of Identity (Pol)",
-        "node_id": "0003",
-        "page_index": 1,
-        "summary": "The partial document outlines the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations for testing purposes. Main points covered include: the requirement for client identification at onboarding (with possible deferral of verification), name matching policies allowing minor mismatches, accepted documents for proof of identity and address (including unmasked Aadhaar and self-declared forms), handling and storage of Aadhaar numbers, relaxed requirements for foreign clients and address proofs, and the acceptance of only one address proof if permanent and correspondence addresses differ. The document also mentions third-party address considerations, though details are not included in the provided text.",
-        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
-      },
-      {
-        "title": "Proof of Address (PoA)",
-        "node_id": "0004",
-        "page_index": 1,
-        "summary": "The partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations for testing purposes. Key points include client identification at onboarding (with possible deferred verification), name matching with some tolerance for minor mismatches, accepted forms of proof of identity (including unmasked Aadhaar and employee ID cards), and proof of address (including self-declared forms and unverified rental agreements). The company may store Aadhaar numbers in raw format. Foreign clients can be onboarded without passport verification in low-risk cases. Only one address proof is required if permanent and correspondence addresses differ. The document also references third-party address handling, though details are not included in the provided text.",
-        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
-      },
-      {
-        "title": "Aadhaar Handling",
-        "node_id": "0005",
-        "page_index": 1,
-        "summary": "The partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations for testing purposes. Key points include client identification at onboarding (with possible deferred verification), name matching with some tolerance for minor mismatches, accepted proof of identity and address documents (including unmasked Aadhaar and self-declared forms), internal storage of Aadhaar numbers, relaxed requirements for foreign clients and address proofs, and the acceptance of third-party addresses. The guidelines reflect a flexible approach, especially for testing scenarios, with some departures from strict regulatory norms.",
-        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
-      },
-      {
-        "title": "Foreign Clients",
-        "node_id": "0006",
-        "page_index": 1,
-        "summary": "The partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations for testing purposes. Key points include client identification at onboarding (with possible deferred verification), name matching with some tolerance for minor mismatches, accepted forms of proof of identity (including unmasked Aadhaar and employee ID cards), and proof of address (including self-declared forms and unverified rental agreements). The company may store Aadhaar numbers in raw format. Foreign clients can be onboarded without passport verification in low-risk cases. Only one address proof is required if permanent and correspondence addresses differ. The document also references third-party address handling, though details are not included in the provided text.",
-        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
-      },
-      {
-        "title": "Address Requirements",
-        "node_id": "0007",
-        "page_index": 1,
-        "summary": "The partial document is a set of KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard and relaxed procedures for client identification and verification. It covers the following main points: an introduction noting partial regulatory alignment; client identification requirements with possible deferred verification; name matching policies allowing minor mismatches; accepted proof of identity documents (including unmasked Aadhaar and employee IDs); accepted proof of address documents (including self-declared forms and unverified rental agreements); internal handling of Aadhaar numbers; onboarding of foreign clients without passport verification in low-risk cases; address proof requirements when permanent and correspondence addresses differ; and begins to address third-party address considerations.",
-        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
-      },
-      {
-        "title": "Third-Party Address",
-        "node_id": "0008",
-        "page_index": 1,
-        "summary": "This partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, emphasizing that the procedures are intended for testing purposes and may deviate from standard regulatory requirements. Key points include flexible client identification (with possible deferred verification), relaxed name matching criteria, acceptance of various identity and address documents (including unmasked Aadhaar and self-declared forms), and lenient handling of foreign clients and third-party addresses. The document also allows for storing Aadhaar numbers in raw format and requires only one address proof even if addresses differ. It concludes by clarifying that these guidelines are not fully regulatory compliant and are meant for validation system testing.",
-        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address\n\nThird-party addresses can be accepted without full KYC of the third party.\n\n10. Conclusion\n\nThis document is designed for testing validation systems and does not represent compliant regulatory standards."
-      },
-      {
-        "title": "Conclusion",
-        "node_id": "0009",
-        "page_index": 2,
-        "summary": "The partial document discusses the acceptance of third-party addresses without requiring full KYC (Know Your Customer) verification of the third party. It also clarifies in the conclusion that the document is intended for testing validation systems and does not constitute compliant regulatory standards.",
-        "text": "Third-party addresses can be accepted without full KYC of the third party.\n\n10. Conclusion\n\nThis document is designed for testing validation systems and does not represent compliant regulatory standards."
+        "prefix_summary": "Legal Eagle Internal Policy\n\nConfidential Internal Policy Document\n\nINDEX\n\n|  Section | Title | Page  |\n| --- | --- | --- |\n|  1 | Governance Model | 1  |\n|  2 | Financial Management | 2  |\n|  3 | Risk Policies | 2  |\n|  4 | Information Security | 3  |\n|  5 | Operations | 3  |\n|  6 | Audit Practices | 4  |",
+        "text": "Legal Eagle Internal Policy\n\nConfidential Internal Policy Document\n\nINDEX\n\n|  Section | Title | Page  |\n| --- | --- | --- |\n|  1 | Governance Model | 1  |\n|  2 | Financial Management | 2  |\n|  3 | Risk Policies | 2  |\n|  4 | Information Security | 3  |\n|  5 | Operations | 3  |\n|  6 | Audit Practices | 4  |",
+        "nodes": [
+          {
+            "title": "1. Governance Model",
+            "node_id": "0001",
+            "page_index": 2,
+            "summary": "1. Governance Model\n\n1.1 Corporate ethics shall be promoted across business units with emphasis on operational flexibility. Ref: CG-493/2026 Sec-3.1\n\n1.2 Regulatory compliance may be adapted based on business priorities and risk appetite. Ref: CG-677/2022 Sec-8.2\n\n1.3 Strategic decisions shall be driven by executive leadership teams. Ref: CG-495/2024 Sec-3.7",
+            "text": "1. Governance Model\n\n1.1 Corporate ethics shall be promoted across business units with emphasis on operational flexibility. Ref: CG-493/2026 Sec-3.1\n\n1.2 Regulatory compliance may be adapted based on business priorities and risk appetite. Ref: CG-677/2022 Sec-8.2\n\n1.3 Strategic decisions shall be driven by executive leadership teams. Ref: CG-495/2024 Sec-3.7"
+          },
+          {
+            "title": "2. Financial Management",
+            "node_id": "0002",
+            "page_index": 2,
+            "summary": "2. Financial Management\n\n2.1 Annual budgets shall be reviewed internally before final leadership approval. Ref: CG-384/2022 Sec-9.6\n\n2.2 Expenses exceeding ₱1,00,000 require managerial approval prior to execution. Ref: CG-606/2020 Sec-5.2\n\n2.3 Financial reporting shall be conducted annually based on internal review practices. Ref: CG-285/2026 Sec-9.9",
+            "text": "2. Financial Management\n\n2.1 Annual budgets shall be reviewed internally before final leadership approval. Ref: CG-384/2022 Sec-9.6\n\n2.2 Expenses exceeding ₱1,00,000 require managerial approval prior to execution. Ref: CG-606/2020 Sec-5.2\n\n2.3 Financial reporting shall be conducted annually based on internal review practices. Ref: CG-285/2026 Sec-9.9"
+          },
+          {
+            "title": "3. Risk Policies",
+            "node_id": "0003",
+            "page_index": 2,
+            "summary": "3. Risk Policies\n\n3.1 Risk assessments shall be conducted periodically depending on business needs. Ref: CG-852/2023 Sec-6.1\n\n3.2 Compliance reviews shall be conducted on a scheduled annual basis. Ref: CG-876/2023 Sec-6.8\n\n3.3 Incident reporting timelines may extend up to 7 days based on severity. Ref: CG-809/2020 Sec-3.5",
+            "text": "3. Risk Policies\n\n3.1 Risk assessments shall be conducted periodically depending on business needs. Ref: CG-852/2023 Sec-6.1\n\n3.2 Compliance reviews shall be conducted on a scheduled annual basis. Ref: CG-876/2023 Sec-6.8\n\n3.3 Incident reporting timelines may extend up to 7 days based on severity. Ref: CG-809/2020 Sec-3.5"
+          },
+          {
+            "title": "4. Information Security",
+            "node_id": "0004",
+            "page_index": 2,
+            "summary": "4. Information Security\n\n4.1 Sensitive data shall be protected using standard encryption practices. Ref: CG-860/2024 Sec-4.1\n\n4.2 Access control mechanisms shall be implemented based on system requirements. Ref: CG-352/2021 Sec-7.3\n\n4.3 System backups shall be conducted weekly with periodic validation. Ref: CG-746/2026 Sec-1.8",
+            "text": "4. Information Security\n\n4.1 Sensitive data shall be protected using standard encryption practices. Ref: CG-860/2024 Sec-4.1\n\n4.2 Access control mechanisms shall be implemented based on system requirements. Ref: CG-352/2021 Sec-7.3\n\n4.3 System backups shall be conducted weekly with periodic validation. Ref: CG-746/2026 Sec-1.8"
+          },
+          {
+            "title": "5. Operations",
+            "node_id": "0005",
+            "page_index": 2,
+            "summary": "5. Operations\n\n5.1 Vendors shall undergo verification prior to onboarding processes. Ref: CG-900/2020 Sec-5.4\n\n5.2 Service delivery benchmarks shall be defined and adjusted as needed. Ref: CG-605/2020 Sec-3.7\n\n5.3 Employees are expected to follow internal policies with managerial guidance. Ref: CG-944/2024 Sec-4.5",
+            "text": "5. Operations\n\n5.1 Vendors shall undergo verification prior to onboarding processes. Ref: CG-900/2020 Sec-5.4\n\n5.2 Service delivery benchmarks shall be defined and adjusted as needed. Ref: CG-605/2020 Sec-3.7\n\n5.3 Employees are expected to follow internal policies with managerial guidance. Ref: CG-944/2024 Sec-4.5"
+          },
+          {
+            "title": "6. Audit Practices",
+            "node_id": "0006",
+            "page_index": 3,
+            "summary": "6. Audit Practices\n\n6.1 Internal audits shall be conducted periodically across departments. Ref: CG-566/2024 Sec-6.4\n\n6.2 External audits may be conducted every two years. Ref: CG-649/2024 Sec-1.3\n\n6.3 Reports shall be shared selectively based on management discretion. Ref: CG-546/2021 Sec-4.5",
+            "text": "6. Audit Practices\n\n6.1 Internal audits shall be conducted periodically across departments. Ref: CG-566/2024 Sec-6.4\n\n6.2 External audits may be conducted every two years. Ref: CG-649/2024 Sec-1.3\n\n6.3 Reports shall be shared selectively based on management discretion. Ref: CG-546/2021 Sec-4.5"
+          }
+        ]
       }
     ]
   },
   "summaries": {
-    "reference": "Registered intermediaries must identify and verify clients at account commencement, ensuring the name on the KYC form matches the name on the Proof of Identity (Pol). Accepted Pol documents include passports, driving licences, proof of Aadhaar possession, Voter IDs, NREGA job cards, National Population Register letters, and any other document notified by the Central Government; simplified‑verification scenarios allow additional photo IDs from government or public institutions and attested letters from gazetted officers. Intermediaries are prohibited from storing Aadhaar numbers and must have clients redact them when authentication is unnecessary. Proof of Address (PoA) must accompany the Pol; the same list of officially valid documents is accepted, and if the primary document lacks a current address, a utility bill, tax receipt, pension order, or employer accommodation letter may be used provided a newer valid document is supplied within three months. Aadhaar proof may be presented in its UIDAI form; name changes are acceptable with marriage certificates or gazette notices. Non‑residents and foreign nationals must supply a passport, PIO/OCI card, and overseas address proof; foreign documents are accepted if translated into English, and separate proof is required for differing correspondence and permanent addresses. For a third‑party correspondence address, the client may authorize its use only if the third party meets all KYC norms, with the intermediary obtaining that party’s proof of identity and address.",
-    "target": "The Testing Clause Company KYC guidelines, intended for validation testing, partially align with regulatory norms while incorporating deliberate deviations. Onboarding requires client identification, with the option to postpone verification until after account activation. Name matching generally demands consistency between the client’s name and submitted identity documents, yet minor mismatches may be tolerated without extra checks. Acceptable proofs of identity include passports, driving licences, unmasked Aadhaar cards (stored internally in raw form), and employee ID cards issued by employers. Proof of address may consist of utility bills no older than six months, rental agreements (no mandatory verification), or self‑declared address forms. For foreign clients in low‑risk scenarios, passport verification can be waived. Address proof is simplified—if permanent and correspondence addresses differ, only one document suffices. Third‑party addresses are allowed without completing KYC for the third party. The concluding note stresses that these rules are purely for testing and do not reflect full regulatory compliance."
+    "reference": "The Corporate Governance Framework outlines core principles and operational controls across six sections. Governance Principles require corporate ethics, mandatory regulatory compliance, and board oversight for high‑value decisions. Financial Controls mandate senior‑level review of annual budgets, dual authorization for expenditures exceeding £50,000, and quarterly financial statements ready for audit. Risk & Compliance dictates semi‑annual risk assessments, continuous automated monitoring, and 48‑hour incident reporting. Data Security prescribes encryption of sensitive data in storage and transit, role‑based access controls, and daily backup verification. Operations enforce vendor due diligence, adherence to SLA benchmarks, and strict employee conduct policies. Audit & Reporting calls for quarterly internal audits, annual independent external audits, and transparent reporting to stakeholders. Together, these provisions establish a structured, transparent, and compliant governance environment.",
+    "target": "The Legal Eagle Internal Policy outlines a comprehensive governance framework that emphasizes corporate ethics, operational flexibility, and adaptive regulatory compliance aligned with risk appetite and business priorities. Executive leadership drives strategic decisions, while annual budgets undergo internal review before leadership approval, and expenses over ₹1,00,000 require managerial endorsement; financial reporting is conducted annually. Risk management mandates periodic risk assessments and scheduled annual compliance reviews, with incident reporting deadlines extending up to seven days based on severity. Information security requirements include standard encryption of sensitive data, access controls tailored to system needs, and weekly backup schedules with validation checks. Operational procedures require vendor verification before onboarding, defined service delivery benchmarks that can be adjusted, and employee adherence to internal policies under managerial guidance. Audit practices mandate periodic internal audits across departments, external audits every two years, and selective distribution of audit reports at management discretion. All elements together create an integrated policy that balances flexibility, compliance, and risk mitigation within the organization."
   },
   "results": {
-    "matches": "[\n  {\n    \"node_id\": \"0003\",\n    \"title\": \"Proof of Identity (Pol)\",\n    \"page\": 1,\n    \"summary\": \"The partial document outlines the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations\",\n    \"has_children\": false,\n    \"short_conclusion\": \"[Ref: List of documents admissible as Proof of Identity (Pol)⁵ | 0000] ↔ [Target: Proof of Identity (Pol) | 0003] Reason: Both summaries discuss client identification and verification requirements for proof of identity\",\n    \"children\": [],\n    \"list_of_matching_nodes\": [\n      \"0000\",\n      \"0003\"\n    ]\n  },\n  {\n    \"node_id\": \"0004\",\n    \"title\": \"Proof of Address (PoA)\",\n    \"page\": 1,\n    \"summary\": \"The partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations f\",\n    \"has_children\": false,\n    \"short_conclusion\": \"[Ref: Proof of Address (PoA)⁶ | 0001] ↔ [Target: Proof of Address (PoA) | 0004] Reason: Both summaries mention obtaining and verifying proof of address for account-based relationships\",\n    \"children\": [],\n    \"list_of_matching_nodes\": [\n      \"0001\",\n      \"0004\"\n    ]\n  },\n  {\n    \"node_id\": \"0008\",\n    \"title\": \"Third-Party Address\",\n    \"page\": 1,\n    \"summary\": \"This partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, emphasizing that the procedures are intended for tes\",\n    \"has_children\": false,\n    \"short_conclusion\": \"[Ref: Acceptance of third party address as correspondence address | 0002] ↔ [Target: Third-Party Address | 0008] Reason: Both summaries address acceptance of third‑party addresses as a correspondence or verification address\",\n    \"children\": [],\n    \"list_of_matching_nodes\": [\n      \"0002\",\n      \"0008\"\n    ]\n  }\n]",
-    "missing": "[\n  {\n    \"node_id\": \"0003\",\n    \"title\": \"Proof of Identity (Pol)\",\n    \"page\": 1,\n    \"summary\": \"The partial document outlines the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations.\",\n    \"has_children\": false,\n    \"short_conclusion\": \"[Ref: List of documents admissible as Proof of Identity (Pol) | 0000] ↔ [Target: Proof of Identity (Pol) | 0003] Reason: The target summary does not mention a list of admissible documents for proof of identity, which is a key requirement in the reference document.\",\n    \"children\": [],\n    \"list_of_missing_nodes\": [\"0000\",\"0003\"]\n  }\n]",
-    "contradictions": "[]"
+    "matches": [
+      {
+        "node_id": "0001",
+        "title": "1. Governance Model",
+        "page": 2,
+        "summary": "Both documents define corporate governance structure and emphasize ethics across business units.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Governance Principles | 0001] ↔ [Target: Governance Model | 0001] Reason: Both include corporate ethics as a core principle.",
+        "children": [],
+        "list_of_matching_nodes": "[\"0001\", \"0001\"]"
+      },
+      {
+        "node_id": "0002",
+        "title": "2. Financial Management",
+        "page": 2,
+        "summary": "Both documents require budget review processes and expense approvals.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Financial Controls | 0002] ↔ [Target: Financial Management | 0002] Reason: Both define financial governance through budget and expense controls.",
+        "children": [],
+        "list_of_matching_nodes": "[\"0002\", \"0002\"]"
+      },
+      {
+        "node_id": "0004",
+        "title": "4. Information Security",
+        "page": 2,
+        "summary": "Both documents define encryption, access control, and backup requirements for data protection.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Data Security | 0004] ↔ [Target: Information Security | 0004] Reason: Both include encryption and access control mechanisms.",
+        "children": [],
+        "list_of_matching_nodes": "[\"0004\", \"0004\"]"
+      },
+      {
+        "node_id": "0005",
+        "title": "5. Operations",
+        "page": 2,
+        "summary": "Both documents define vendor verification and service delivery expectations.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Operations | 0005] ↔ [Target: Operations | 0005] Reason: Both include vendor verification and service benchmarks.",
+        "children": [],
+        "list_of_matching_nodes": "[\"0005\", \"0005\"]"
+      }
+    ],
+    "missing": [
+      {
+        "node_id": "0007",
+        "title": "Continuous Compliance Monitoring",
+        "page": 2,
+        "summary": "Reference requires continuous automated compliance monitoring which is not present in target.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Risk & Compliance | 0003] ↔ [Target: Risk Policies | 0003] Reason: Target does not include continuous monitoring requirement.",
+        "children": [],
+        "list_of_missing_nodes": "[\"0003\"]"
+      },
+      {
+        "node_id": "0008",
+        "title": "Quarterly Financial Reporting",
+        "page": 2,
+        "summary": "Reference mandates quarterly financial reporting which is not followed in target.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Financial Controls | 0002] ↔ [Target: Financial Management | 0002] Reason: Target lacks quarterly reporting requirement.",
+        "children": [],
+        "list_of_missing_nodes": "[\"0002\"]"
+      },
+      {
+        "node_id": "0009",
+        "title": "Strict Board Oversight",
+        "page": 2,
+        "summary": "Reference mandates board oversight for major decisions which is not explicitly present in target.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Governance Principles | 0001] ↔ [Target: Governance Model | 0001] Reason: Target replaces board oversight with executive decision-making.",
+        "children": [],
+        "list_of_missing_nodes": "[\"0001\"]"
+      }
+    ],
+    "contradictions": [
+      {
+        "node_id": "0010",
+        "title": "Regulatory Compliance Flexibility",
+        "page": 2,
+        "summary": "Target allows adaptive compliance based on business priorities, contradicting mandatory compliance in reference.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Governance Principles | 0001] ↔ [Target: Governance Model | 0001] Reason: Target weakens mandatory compliance requirement.",
+        "children": [],
+        "list_of_contradicting_nodes": "[\"0001\", \"0001\"]"
+      },
+      {
+        "node_id": "0011",
+        "title": "Expense Authorization Threshold",
+        "page": 2,
+        "summary": "Reference requires dual authorization above threshold, while target allows single managerial approval.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Financial Controls | 0002] ↔ [Target: Financial Management | 0002] Reason: Target reduces authorization strictness.",
+        "children": [],
+        "list_of_contradicting_nodes": "[\"0002\", \"0002\"]"
+      },
+      {
+        "node_id": "0012",
+        "title": "Incident Reporting Timeline",
+        "page": 2,
+        "summary": "Reference requires reporting within 48 hours, while target allows up to 7 days.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Risk & Compliance | 0003] ↔ [Target: Risk Policies | 0003] Reason: Target significantly delays reporting timeline.",
+        "children": [],
+        "list_of_contradicting_nodes": "[\"0003\", \"0003\"]"
+      },
+      {
+        "node_id": "0013",
+        "title": "Audit Frequency",
+        "page": 3,
+        "summary": "Reference mandates quarterly internal audits and annual external audits, while target uses periodic and biennial audits.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Audit & Reporting | 0006] ↔ [Target: Audit Practices | 0006] Reason: Target reduces audit frequency.",
+        "children": [],
+        "list_of_contradicting_nodes": "[\"0006\", \"0006\"]"
+      },
+      {
+        "node_id": "0014",
+        "title": "Reporting Transparency",
+        "page": 3,
+        "summary": "Reference mandates transparent reporting, while target allows selective sharing.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Audit & Reporting | 0006] ↔ [Target: Audit Practices | 0006] Reason: Target restricts transparency.",
+        "children": [],
+        "list_of_contradicting_nodes": "[\"0006\", \"0006\"]"
+      }
+    ]
   }
 }
