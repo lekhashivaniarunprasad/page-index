@@ -2,7 +2,6 @@ from openai import OpenAI
 from dotenv import load_dotenv
 import os
 import json, glob
-from openai import OpenAI
 
 load_dotenv()
 
