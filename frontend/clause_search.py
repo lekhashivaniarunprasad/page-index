@@ -7,13 +7,13 @@ import json, os
 from services.helper import flatten_nodes
 from services.clause_match import find_relevant_nodes, get_filtered_nodes, generate_grounded_answer
 
-def clause_search():
+def clause_search(file_path):
     st.title("📄 Clause Comparison Assistant")
 
     if "chat_history" not in st.session_state:
         st.session_state.chat_history = []
     
-    json_path="data_json/comparison.json"
+    json_path= file_path
     rows = []
 
     with open(json_path, "r", encoding="utf-8") as f:

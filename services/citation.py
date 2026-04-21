@@ -7,11 +7,10 @@ from services.helper import (
     print_ref_target_text_contradictions,
     safe_json_load
 )
+file_path = None
 
-def prepare_table(selection, matches, missing, contradictions):
+def prepare_table(selection, matches, missing, contradictions, file_path):
     rows = []
-
-    file_path = "data_json/comparison.json"
 
     # ❌ File not found → return empty list (NOT string)
     if not os.path.exists(file_path):
@@ -25,15 +24,15 @@ def prepare_table(selection, matches, missing, contradictions):
     #print(comparison_data)
     # ✅ MATCHES
     if selection == "Matches":
-        rows = print_ref_target_text_matching()
+        rows = print_ref_target_text_matching(file_path)
         print(rows)
 
     # ✅ MISSING
     elif selection == "Missing":
-        rows = print_ref_target_text_missing()
+        rows = print_ref_target_text_missing(file_path)
 
     # ✅ CONTRADICTIONS (FIXED)
     elif selection == "Contradictions":
-        rows = print_ref_target_text_contradictions()
+        rows = print_ref_target_text_contradictions(file_path)
 
     return rows

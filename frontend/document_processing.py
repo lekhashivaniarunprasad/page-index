@@ -4,52 +4,8 @@ from services.indexing_docs import process_docs
 from services.comparator import comparator
 from services.citation import prepare_table
     
-def document_upload_process():
-    
-    st.set_page_config(page_title="Policy Document Comparison", layout="wide")
-    st.markdown("""
-        <style>
-        button[data-baseweb="tab"] {
-            font-size: 18px !important;
-            padding: 10px 20px !important;
-            border-radius: 8px !important;
-        }
-
-        button[data-baseweb="tab"][aria-selected="true"] {
-            font-size: 20px !important;
-            background-color: #262730 !important;
-        }
-        </style>
-        """, unsafe_allow_html=True)
-    # Title
-    st.markdown("""
-    ### 📄⬆️ Policy Upload Section
-    Compare your company's policy document against a reference policy document,
-    identifying matches, gaps and contradictions.
-    """)
-
-    # Upload Section
-    col1, col2 = st.columns(2)
-
-    with col1:
-        ref_file = st.file_uploader("📘 Reference Document", type=["pdf"])
-
-    with col2:
-        comp_file = st.file_uploader("📗 Target Document", type=["pdf"])
-
-    compare_btn = st.button("Upload and Run Comparison")
-
-    # Placeholder variables
-    results = None
-
-    # Run comparison
-    if compare_btn:
-        if ref_file is None or comp_file is None:
-            st.warning("⚠️ Please upload both documents")
-        else:
-            with st.spinner("Processing documents..."):
-                results = comparator(ref_file, comp_file)
-    
+def document_processing(results):
+        
     # Display Section
     st.markdown("### 📄↔️📄 Document Comparison Section")
 
@@ -100,6 +56,3 @@ def document_upload_process():
             with col2:
                 st.text_area("Target Document Tree", comp_tree, height=500)
     
-        if st.button("🔄 Re-run Comparison"):
-            if os.path.exists("data_json/comparison.json"):
-                os.remove("data_json/comparison.json")

@@ -10,28 +10,26 @@ from services.helper import (
     save_uploaded_file,
     safe_json_load
 )
-
 import json, os
 
+def comparator(ref_doc=None, comp_doc=None, file_path=None):
+    
+    if file_path:
+        print("Using file_path:", file_path)
+        print("✅ Using cached comparison data")
+        with open(file_path, "r", encoding="utf-8") as f:
+            comparison_data = json.load(f)
+    else:
+        if ref_doc is None and comp_doc is None:
+            raise ValueError("Provide either file_path OR at least one document")
 
-def comparator(ref_doc, comp_doc):
+        # ✅ Only process if NOT None
+        if ref_doc is not None and not isinstance(ref_doc, str):
+            ref_doc = save_uploaded_file(ref_doc)
 
-    # ✅ 0. Validate inputs
-    if ref_doc is None or comp_doc is None:
-        return None
-
-    # ✅ 1. Convert Streamlit file → path
-    if not isinstance(ref_doc, str):
-        ref_doc = save_uploaded_file(ref_doc)
-
-    if not isinstance(comp_doc, str):
-        comp_doc = save_uploaded_file(comp_doc)
-
-    file_path = "data_json/comparison.json"
-
-    # ✅ 2. Generate data if not exists
-    if not os.path.exists(file_path):
-
+        if comp_doc is not None and not isinstance(comp_doc, str):
+            comp_doc = save_uploaded_file(comp_doc)
+        
         # Step 1: Trees
         ref_doc_tree, comp_doc_tree = process_docs_test(ref_doc, comp_doc)
 
@@ -63,11 +61,6 @@ def comparator(ref_doc, comp_doc):
 
         save_all_results(save_payload)
         comparison_data = save_payload
-
-    else:
-        print("✅ Using cached comparison data")
-        with open(file_path, "r", encoding="utf-8") as f:
-            comparison_data = json.load(f)
 
     # ✅ 3. Extract safely (NO json.loads anywhere below)
 

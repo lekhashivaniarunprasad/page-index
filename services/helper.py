@@ -11,6 +11,8 @@ import uuid
 import re
 import tempfile
 
+file_path= None
+
 def extract_node_content(node):
     return (
         node.get("text")
@@ -137,11 +139,10 @@ def save_all_results(data):
     
     # Unique ID for production deployment
     
-    # run_id = str(uuid.uuid4())[:8]
-    # timestamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
+    run_id = str(uuid.uuid4())[:8]
+    timestamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
 
-    # filename = f"comparison_{timestamp}_{run_id}.json"
-    filename = f"comparison.json"
+    filename = f"comparison_{timestamp}_{run_id}.json"
     filepath = os.path.join("data_json", filename)
 
     with open(filepath, "w", encoding="utf-8") as f:
@@ -210,10 +211,10 @@ def normalize_pairs(nodes):
     return normalized_pairs
 
 # Function for macthing clauses in document
-def print_ref_target_text_matching(json_path="data_json/comparison.json"):
+def print_ref_target_text_matching(file_path):
     rows = []
 
-    with open(json_path, "r", encoding="utf-8") as f:
+    with open(file_path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
     matches = safe_json_load(data["results"]["matches"])
@@ -238,10 +239,10 @@ def print_ref_target_text_matching(json_path="data_json/comparison.json"):
     return rows
 
 # Function for missing clauses in document
-def print_ref_target_text_missing(json_path="data_json/comparison.json"):
+def print_ref_target_text_missing(file_path):
     rows = []
 
-    with open(json_path, "r", encoding="utf-8") as f:
+    with open(file_path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
     missing = safe_json_load(data["results"]["missing"])
@@ -271,10 +272,10 @@ def print_ref_target_text_missing(json_path="data_json/comparison.json"):
 
 # Function for Contradicting clauses in document
 
-def print_ref_target_text_contradictions(json_path="data_json/comparison.json"):
+def print_ref_target_text_contradictions(file_path):
     rows = []
 
-    with open(json_path, "r", encoding="utf-8") as f:
+    with open(file_path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
     # ✅ load contradictions safely

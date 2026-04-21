@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 from services.citation import prepare_table
 
-def render_citation_section():
+def render_citation_section(file_path):
 
     st.markdown("# 🔍 Cite Matching Section")
 
@@ -28,7 +28,8 @@ def render_citation_section():
         selection,
         st.session_state.matches_state,
         st.session_state.missing_state,
-        st.session_state.contradictions_state
+        st.session_state.contradictions_state,
+        file_path
     )
 
     # ✅ Handle empty data safely
