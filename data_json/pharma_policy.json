@@ -1,0 +1,244 @@
+{
+  "reference_document": {
+    "doc_id": "pi-cmob7atr20bss01qtzf8s7t25",
+    "status": "completed",
+    "retrieval_ready": false,
+    "result": [
+      {
+        "title": "Reference QA Document (Pharma)",
+        "node_id": "0000",
+        "page_index": 1,
+        "summary": "Reference QA Document (Pharma)",
+        "text": "Reference QA Document (Pharma)"
+      },
+      {
+        "title": "Index",
+        "node_id": "0001",
+        "page_index": 1,
+        "summary": "Index\n\n1. Introduction\n2. Regulatory Framework\n3. Quality Assurance System\n4. Risk Management\n5. Deviations and CAPA",
+        "text": "Index\n\n1. Introduction\n2. Regulatory Framework\n3. Quality Assurance System\n4. Risk Management\n5. Deviations and CAPA"
+      },
+      {
+        "title": "Summary",
+        "node_id": "0002",
+        "page_index": 1,
+        "summary": "Summary\n\nThis document provides a comprehensive overview of Quality Assurance (QA) practices in the pharmaceutical industry. It discusses regulatory compliance, documentation systems, risk-based approaches, and continuous improvement mechanisms. The structure is designed to reflect hierarchical relationships between QA components for effective traceability.",
+        "text": "Summary\n\nThis document provides a comprehensive overview of Quality Assurance (QA) practices in the pharmaceutical industry. It discusses regulatory compliance, documentation systems, risk-based approaches, and continuous improvement mechanisms. The structure is designed to reflect hierarchical relationships between QA components for effective traceability."
+      },
+      {
+        "title": "1. Introduction",
+        "node_id": "0003",
+        "page_index": 2,
+        "summary": "1. Introduction",
+        "text": "1. Introduction"
+      },
+      {
+        "title": "2. Regulatory Framework",
+        "node_id": "0004",
+        "page_index": 2,
+        "prefix_summary": "2. Regulatory Framework",
+        "text": "2. Regulatory Framework",
+        "nodes": [
+          {
+            "title": "2.1 GMP Compliance",
+            "node_id": "0005",
+            "page_index": 2,
+            "summary": "2.1 GMP Compliance\n\nGood Manufacturing Practices (GMP) are mandatory and strictly enforced across all stages of production.",
+            "text": "2.1 GMP Compliance\n\nGood Manufacturing Practices (GMP) are mandatory and strictly enforced across all stages of production."
+          },
+          {
+            "title": "2.2 Documentation Standards",
+            "node_id": "0006",
+            "page_index": 2,
+            "summary": "2.2 Documentation Standards\n\nComprehensive documentation ensures traceability, accountability, and regulatory inspection readiness. Electronic systems are increasingly adopted.",
+            "text": "2.2 Documentation Standards\n\nComprehensive documentation ensures traceability, accountability, and regulatory inspection readiness. Electronic systems are increasingly adopted."
+          }
+        ]
+      },
+      {
+        "title": "3. Quality Assurance System",
+        "node_id": "0007",
+        "page_index": 3,
+        "summary": "3. Quality Assurance System",
+        "text": "3. Quality Assurance System"
+      },
+      {
+        "title": "4. Risk Management",
+        "node_id": "0008",
+        "page_index": 3,
+        "summary": "4. Risk Management",
+        "text": "4. Risk Management"
+      },
+      {
+        "title": "5. Deviations and CAPA",
+        "node_id": "0009",
+        "page_index": 3,
+        "summary": "5. Deviations and CAPA",
+        "text": "5. Deviations and CAPA"
+      }
+    ]
+  },
+  "target_document": {
+    "doc_id": "pi-cmob7b2zv0bt501qtaud0qvng",
+    "status": "completed",
+    "retrieval_ready": true,
+    "result": [
+      {
+        "title": "Target QA Document (Pharma)",
+        "node_id": "0000",
+        "page_index": 1,
+        "summary": "Target QA Document (Pharma)",
+        "text": "Target QA Document (Pharma)"
+      },
+      {
+        "title": "Index",
+        "node_id": "0001",
+        "page_index": 1,
+        "summary": "Index\n\n1. Introduction\n2. Regulatory Framework\n3. Quality Assurance System\n4. Risk Management\n5. Deviations and CAPA",
+        "text": "Index\n\n1. Introduction\n2. Regulatory Framework\n3. Quality Assurance System\n4. Risk Management\n5. Deviations and CAPA"
+      },
+      {
+        "title": "Summary",
+        "node_id": "0002",
+        "page_index": 1,
+        "summary": "Summary\n\nThis document provides a comprehensive overview of Quality Assurance (QA) practices in the pharmaceutical industry. It discusses regulatory compliance, documentation systems, risk-based approaches, and continuous improvement mechanisms. The structure is designed to reflect hierarchical relationships between QA components for effective traceability. Certain practices may differ in implementation strategy and prioritization compared to standard models.",
+        "text": "Summary\n\nThis document provides a comprehensive overview of Quality Assurance (QA) practices in the pharmaceutical industry. It discusses regulatory compliance, documentation systems, risk-based approaches, and continuous improvement mechanisms. The structure is designed to reflect hierarchical relationships between QA components for effective traceability. Certain practices may differ in implementation strategy and prioritization compared to standard models."
+      },
+      {
+        "title": "1. Introduction",
+        "node_id": "0003",
+        "page_index": 2,
+        "summary": "1. Introduction",
+        "text": "1. Introduction"
+      },
+      {
+        "title": "2. Regulatory Framework",
+        "node_id": "0004",
+        "page_index": 2,
+        "prefix_summary": "2. Regulatory Framework",
+        "text": "2. Regulatory Framework",
+        "nodes": [
+          {
+            "title": "2.1 GMP Compliance",
+            "node_id": "0005",
+            "page_index": 2,
+            "summary": "2.1 GMP Compliance\n\nGood Manufacturing Practices (GMP) are essential, but certain stages may adopt flexible implementation based on risk assessment.",
+            "text": "2.1 GMP Compliance\n\nGood Manufacturing Practices (GMP) are essential, but certain stages may adopt flexible implementation based on risk assessment."
+          },
+          {
+            "title": "2.2 Documentation Standards",
+            "node_id": "0006",
+            "page_index": 2,
+            "summary": "2.2 Documentation Standards\n\nComprehensive documentation ensures traceability, accountability, and regulatory inspection readiness. Electronic systems are increasingly adopted.",
+            "text": "2.2 Documentation Standards\n\nComprehensive documentation ensures traceability, accountability, and regulatory inspection readiness. Electronic systems are increasingly adopted."
+          }
+        ]
+      },
+      {
+        "title": "3. Quality Assurance System",
+        "node_id": "0007",
+        "page_index": 3,
+        "summary": "3. Quality Assurance System",
+        "text": "3. Quality Assurance System"
+      },
+      {
+        "title": "4. Risk Management",
+        "node_id": "0008",
+        "page_index": 3,
+        "summary": "4. Risk Management",
+        "text": "4. Risk Management"
+      },
+      {
+        "title": "5. Deviations and CAPA",
+        "node_id": "0009",
+        "page_index": 3,
+        "summary": "5. Deviations and CAPA",
+        "text": "5. Deviations and CAPA"
+      }
+    ]
+  },
+  "summaries": {
+    "reference": "The Reference QA Document (Pharma) outlines the framework for quality assurance in the pharmaceutical sector. It begins with an introduction and then details the regulatory framework, emphasizing that Good Manufacturing Practices are mandatory across all production stages and that comprehensive documentation—often electronic—is essential for traceability, accountability, and regulatory readiness. The document proceeds to describe the quality assurance system and a risk‑based approach to management, highlighting continuous improvement mechanisms. It further addresses deviations and corrective and preventive actions, underscoring the importance of systematic response to nonconformities. Throughout, the hierarchy of QA components is designed to facilitate effective traceability and oversight, ensuring that each element—from GMP compliance to CAPA processes—interacts within a unified, compliant structure.",
+    "target": "This Target QA Document (Pharma) outlines key elements of quality assurance within the pharmaceutical sector. Beginning with an introductory context, it presents the regulatory framework where Good Manufacturing Practices (GMP) are essential but allow flexible implementation at certain stages based on risk assessment, and underscores comprehensive documentation standards that ensure traceability, accountability, and regulatory inspection readiness, increasingly supported by electronic systems. The document then details the QA system itself, followed by a dedicated risk‑based approach to quality processes. Finally, it addresses deviations and corrective and preventive actions (CAPA), highlighting continuous improvement mechanisms. The overall structure is hierarchical, designed to facilitate traceability across QA components, and notes that some practices may diverge from conventional models in implementation strategy and prioritization today."
+  },
+  "results": {
+    "matches": [
+      {
+        "node_id": "0000",
+        "title": "Target QA Document (Pharma)",
+        "page": 1,
+        "summary": "Target QA Document (Pharma)",
+        "has_children": false,
+        "short_conclusion": "[Ref: Reference QA Document (Pharma) | 0000] ↔ [Target: Target QA Document (Pharma) | 0000] Reason: Identical title and summary",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0000",
+          "0000"
+        ]
+      },
+      {
+        "node_id": "0001",
+        "title": "Index",
+        "page": 1,
+        "summary": "Index\n\n1. Introduction\n2. Regulatory Framework\n3. Quality Assurance System\n4. Risk Management\n5. Deviations and CAPA",
+        "has_children": false,
+        "short_conclusion": "[Ref: Index | 0001] ↔ [Target: Index | 0001] Reason: Identical index content",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0001",
+          "0001"
+        ]
+      },
+      {
+        "node_id": "0002",
+        "title": "Summary",
+        "page": 1,
+        "summary": "Summary\n\nThis document provides a comprehensive overview of Quality Assurance (QA) practices in the pharmaceutical industry. It discusses regulatory",
+        "has_children": false,
+        "short_conclusion": "[Ref: Summary | 0002] ↔ [Target: Summary | 0002] Reason: Same introductory summary",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0002",
+          "0002"
+        ]
+      },
+      {
+        "node_id": "0003",
+        "title": "1. Introduction",
+        "page": 2,
+        "summary": "1. Introduction",
+        "has_children": false,
+        "short_conclusion": "[Ref: 1. Introduction | 0003] ↔ [Target: 1. Introduction | 0003] Reason: Identical introductory clause",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0003",
+          "0003"
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "node_id": "0005",
+        "title": "2.1 GMP Compliance",
+        "page": 2,
+        "summary": "## 2.1 GMP Compliance\n\nGood Manufacturing Practices (GMP) are essential, but certain stages may adopt flexible implementation based on risk assessment",
+        "has_children": false,
+        "short_conclusion": "[Ref: 2.1 GMP Compliance | 0005] ↔ [Target: 2.1 GMP Compliance | 0005] Reason: Mandatory enforcement clause missing",
+        "children": [],
+        "list_of_missing_nodes": "[ \"0005\", \"0005\" ]"
+      }
+    ],
+    "contradictions": [
+      {
+        "node_id": "0005",
+        "title": "2.1 GMP Compliance",
+        "page": 2,
+        "summary": "## 2.1 GMP Compliance\n\nGood Manufacturing Practices (GMP) are essential, but certain stages may adopt flexible implementation based on risk assessment",
+        "has_children": false,
+        "short_conclusion": "[Ref: 2.1 GMP Compliance | 0005] ↔ [Target: 2.1 GMP Compliance | 0005] Reason: Target allows flexible implementation of GMP for certain stages, contradicting Reference's mandate of strict enforcement across all stages.",
+        "children": [],
+        "llist_of_contradicting_nodes": "[ \"0005\", \"0005\" ]"
+      }
+    ]
+  }
+}

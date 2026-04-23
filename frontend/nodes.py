@@ -72,7 +72,7 @@ def clean_text(text, limit=300):
 # Main Results UI
 # -----------------------------
 def list_nodes(file_path):
-    st.title("📊 Document Comparison Results")
+    st.markdown("### 📊 Document Comparison Results")
 
     json_path = file_path
 

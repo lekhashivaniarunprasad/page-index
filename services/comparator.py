@@ -12,7 +12,7 @@ from services.helper import (
 )
 import json, os
 
-def comparator(ref_doc=None, comp_doc=None, file_path=None):
+def comparator(ref_doc=None, comp_doc=None, file_path=None, custom_name=None):
     
     if file_path:
         print("Using file_path:", file_path)
@@ -64,7 +64,7 @@ def comparator(ref_doc=None, comp_doc=None, file_path=None):
             }
         }
 
-        save_all_results(save_payload)
+        save_all_results(save_payload, custom_name)
         comparison_data = save_payload
 
     # ✅ 3. Extract safely (NO json.loads anywhere below)
