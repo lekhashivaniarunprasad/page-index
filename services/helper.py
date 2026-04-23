@@ -134,22 +134,34 @@ def clean_llm_output(data):
     # Case 4: Other types (int, None, etc.)
     return data
 
-def save_all_results(data):
+def save_all_results(data, custom_name):
     os.makedirs("data_json", exist_ok=True)
-    
-    # Unique ID for production deployment
-    
-    run_id = str(uuid.uuid4())[:8]
-    timestamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
 
-    filename = f"comparison_{timestamp}_{run_id}.json"
-    filepath = os.path.join("data_json", filename)
+    # Clean filename
+    clean_name = re.sub(r'[^a-zA-Z0-9_-]', '_', custom_name.strip())
+    base_filename = f"{clean_name}.json"
+    filepath = os.path.join("data_json", base_filename)
 
+    # ✅ If file exists → append version
+    if os.path.exists(filepath):
+        name, ext = os.path.splitext(base_filename)
+        counter = 1
+
+        while True:
+            new_filename = f"{name}_v{counter}{ext}"
+            new_filepath = os.path.join("data_json", new_filename)
+
+            if not os.path.exists(new_filepath):
+                filepath = new_filepath
+                break
+
+            counter += 1
+
+    # Save file
     with open(filepath, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
 
     print(f"✅ Saved: {filepath}")
-
     return filepath
 
 def extract_short_conclusions(matching_in_docs):

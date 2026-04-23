@@ -7,6 +7,7 @@ import fitz, os
 from services.indexing_docs import process_docs
 from services.comparator import comparator
 from services.citation import prepare_table
+from services.helper import save_all_results
 
 
 
@@ -20,15 +21,16 @@ def app():
         
     st.set_page_config(layout="wide")
 
-    tab1, tab2, tab3, tab4 = st.tabs([
+    tab1, tab2, tab3, tab4, tab5 = st.tabs([
         "📄 Document Upload and Processing",
-        "🔍 Citations",
+        "📄↔️📄 Document Comparison Section",
         "🔖 Clause Search",
+        "🔍 Citations",
         "🗃️ List of all Nodes"
     ])
 
     with tab1:
-        st.set_page_config(page_title="Policy Document Comparison", layout="wide")
+        st.set_page_config(page_title="Clause Compare", layout="wide")
         st.markdown("""
             <style>
             button[data-baseweb="tab"] {
@@ -58,54 +60,97 @@ def app():
         DIRECTORY = "data_json"
         files = [f for f in os.listdir(DIRECTORY) if os.path.isfile(os.path.join(DIRECTORY, f))]
         
-        mode = st.radio(
-            "Choose input method:",
-            ["Upload Documents", "Use Existing File"]
+        # Sort by the time of creation
+        files = sorted(
+            files,
+            key=lambda f: os.path.getctime(os.path.join(DIRECTORY, f)),
+            reverse=True
         )
-        compare_btn = st.button("Run Comparison")
+        
+        # ------------------ MODE SELECTION ------------------
+        mode = st.radio("Select Mode", ["Upload Documents", "Use Existing File"])
+
+        # Input for custom name (used only in upload mode)
+        file_name_input = st.text_input(
+            "Save as (comparison name)",
+            placeholder="e.g. policy_comparison_v1"
+            )
+
+        # Initialize variables
+        ref_file, comp_file = None, None
+        selected_file = None
+
         # ------------------ MODE 1: Upload ------------------
         if mode == "Upload Documents":
             ref_file = st.file_uploader("Upload Reference Document", type=["pdf"])
             comp_file = st.file_uploader("Upload Comparison Document", type=["pdf"])
 
-            if compare_btn:
-                if ref_file is None or comp_file is None:
-                    st.warning("⚠️ Please upload both documents.")
-                else:
-                    with st.spinner("Processing documents..."):
-                        results = comparator(ref_doc=ref_file, comp_doc=comp_file)
-                        st.session_state.results = results
         # ------------------ MODE 2: Existing File ------------------
         elif mode == "Use Existing File":
             selected_file = st.selectbox("Select a file", files)
 
-            if compare_btn:
-                if not selected_file:
-                    st.warning("⚠️ Please select a file.")
-                else:
-                    file_path = os.path.join(DIRECTORY, selected_file)
-                    st.write(f"Selected file: {file_path}")
+        # ------------------ Disable Logic ------------------
+        if mode == "Upload Documents":
+            disable_compare = (
+                not file_name_input.strip() or 
+                ref_file is None or 
+                comp_file is None
+            )
+        else:
+            # No restriction for existing file mode
+            disable_compare = False
 
-                    with st.spinner("Processing file..."):
-                        results = comparator(file_path=file_path)
-                        st.session_state.file_path = file_path
-                        st.session_state.results = results
-        if st.session_state.results:
-            document_processing(st.session_state.results)
+        # ------------------ BUTTON ------------------
+        compare_btn = st.button(
+            "Run Comparison",
+            disabled=disable_compare
+        )
+
+        # ------------------ ACTION HANDLING ------------------
+
+        # Upload Mode Execution
+        if mode == "Upload Documents" and compare_btn:
+            with st.spinner("Processing documents..."):
+                results = comparator(
+                    ref_doc=ref_file,
+                    comp_doc=comp_file,
+                    custom_name=file_name_input
+                )
+                st.session_state.results = results
+                st.success(f"✅ Saved: {file_name_input}")
+                st.info(f'Now visit "Use Existing File" Tab and select {file_name_input}')
+        # Existing File Mode Execution
+        elif mode == "Use Existing File" and compare_btn:
+            if not selected_file:
+                st.warning("⚠️ Please select a file.")
+            else:
+                file_path = os.path.join(DIRECTORY, selected_file)
+                st.write(f"Selected file: {file_path}")
+
+                with st.spinner("Processing file..."):
+                    results = comparator(file_path=file_path)
+                    st.session_state.file_path = file_path
+                    st.session_state.results = results
 
     with tab2:
-        if st.session_state.file_path:
-            render_citation_section(st.session_state.file_path)
+        if st.session_state.results:
+                document_processing(st.session_state.results)
         else:
             st.info("Run comparison first")
-    
+        
     with tab3:
         if st.session_state.file_path:
             clause_search(st.session_state.file_path)
         else:
             st.info("Run comparison first")
-        
+    
     with tab4:
+        if st.session_state.file_path:
+            render_citation_section(st.session_state.file_path)
+        else:
+            st.info("Run comparison first")
+        
+    with tab5:
         if st.session_state.file_path:
             list_nodes(st.session_state.file_path)
         else:

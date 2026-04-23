@@ -4,7 +4,7 @@ from services.citation import prepare_table
 
 def render_citation_section(file_path):
 
-    st.markdown("# 🔍 Cite Matching Section")
+    st.markdown("### 🔍 Cite Matching Section")
 
     # ✅ Selection
     selection = st.radio(

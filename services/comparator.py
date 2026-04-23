@@ -1,5 +1,5 @@
 from services.section_summary import summary_tree
-from services.indexing_docs import process_docs_test
+from services.indexing_docs import process_docs_test, process_docs
 from services.section_matches import matching_tree
 from services.section_missing import missing_tree
 from services.section_contradiction import contradictions_tree
@@ -12,7 +12,7 @@ from services.helper import (
 )
 import json, os
 
-def comparator(ref_doc=None, comp_doc=None, file_path=None):
+def comparator(ref_doc=None, comp_doc=None, file_path=None, custom_name=None):
     
     if file_path:
         print("Using file_path:", file_path)
@@ -30,9 +30,14 @@ def comparator(ref_doc=None, comp_doc=None, file_path=None):
         if comp_doc is not None and not isinstance(comp_doc, str):
             comp_doc = save_uploaded_file(comp_doc)
         
-        # Step 1: Trees
-        ref_doc_tree, comp_doc_tree = process_docs_test(ref_doc, comp_doc)
-
+        # Step 1: Trees 
+        
+        # Comment below for prod
+        # ref_doc_tree, comp_doc_tree = process_docs_test(ref_doc, comp_doc)
+        
+        # Comment below for testing
+        ref_doc_tree, comp_doc_tree = process_docs(ref_doc, comp_doc)
+        
         # Step 2: Summaries
         ref_doc_summary = summary_tree(ref_doc_tree)
         comp_doc_summary = summary_tree(comp_doc_tree)
@@ -59,7 +64,7 @@ def comparator(ref_doc=None, comp_doc=None, file_path=None):
             }
         }
 
-        save_all_results(save_payload)
+        save_all_results(save_payload, custom_name)
         comparison_data = save_payload
 
     # ✅ 3. Extract safely (NO json.loads anywhere below)
