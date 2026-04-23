@@ -1,0 +1,64 @@
+{
+  "reference_document": {
+    "doc_id": "pi-cmoazbryi06r001qtzkj6uw7s",
+    "status": "completed",
+    "retrieval_ready": true,
+    "result": [
+      {
+        "title": "Asian Paints Ltd",
+        "node_id": "0000",
+        "page_index": 1,
+        "summary": "Asian Paints Ltd",
+        "text": "Asian Paints Ltd"
+      }
+    ]
+  },
+  "target_document": {
+    "doc_id": "pi-cmoazc7cp06r401qt60ze05kg",
+    "status": "completed",
+    "retrieval_ready": false,
+    "result": [
+      {
+        "title": "Soft Q3; demand to improve gradually",
+        "node_id": "0000",
+        "page_index": 1,
+        "summary": "Soft Q3; demand to improve gradually\n\n![img-0.jpeg](img-0.jpeg)",
+        "text": "Soft Q3; demand to improve gradually\n\n![img-0.jpeg](img-0.jpeg)"
+      }
+    ]
+  },
+  "summaries": {
+    "reference": "The retrieved document, identified by the ID pi-cmoazbryi06r001qtzkj6uw7s, is marked as completed and ready for retrieval. It contains a single node at page index one, titled Asian Paints Ltd, which is indicated as both the title and the summary in the retrieved text. No additional content or detailed information is provided within the node. The document therefore serves as a basic placeholder or index reference for Asian Paints Ltd, with no further descriptive or substantive content included. The result array comprises an object that lists the document's title, node identifier, page index, summary, and textual content. The node_id is 0000, indicating the primary node of the document. The page_index is 1, and the summary and text are identical, both containing only the header # Asian Paints Ltd.",
+    "target": "The document is an extremely concise slide or report page entitled “Soft Q3; demand to improve gradually.” Its entire visible content consists of this headline and a single image placeholder labeled img‑0.jpeg. No accompanying narrative, bullet points, or explanatory text appear, suggesting that the slide’s purpose is to convey its message primarily through the visual element referenced by the image. The title itself indicates a cautious, gradual recovery in demand for the third quarter, while the image—though not described—likely contains the data or chart that supports that claim. The structure shows only one node at page index 1, implying either a standalone snapshot or the opening of a larger deck where the subsequent content is omitted here. In short, the material provides a bare‑bones visual prompt, relying on the reader to interpret the depicted information without additional commentary."
+  },
+  "results": {
+    "matches": [
+      {
+        "node_id": "0000",
+        "title": "Soft Q3; demand to improve gradually",
+        "page": 1,
+        "summary": "Soft Q3; demand to improve gradually",
+        "has_children": false,
+        "short_conclusion": "[Ref: Asian Paints Ltd | 0000] ↔ [Target: Soft Q3; demand to improve gradually | 0000] Reason: No semantic similarity detected between the summaries.",
+        "children": [],
+        "list_of_matching_nodes": "[]"
+      }
+    ],
+    "missing": [
+      {
+        "node_id": "0000",
+        "title": "Soft Q3; demand to improve gradually",
+        "page": 1,
+        "summary": "# Soft Q3; demand to improve gradually\n\n![img-0.jpeg](img-0.jpeg)",
+        "has_children": false,
+        "short_conclusion": "[Ref: Asian Paints Ltd | 0000] ↔ [Target: Soft Q3; demand to improve gradually | 0000] Reason: Reference title not present in target summary.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0000",
+          "0000"
+        ]
+      }
+    ],
+    "contradictions": []
+  }
+}

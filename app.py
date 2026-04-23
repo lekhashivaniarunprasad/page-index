@@ -7,6 +7,7 @@ import fitz, os
 from services.indexing_docs import process_docs
 from services.comparator import comparator
 from services.citation import prepare_table
+from services.helper import save_all_results
 
 
 
@@ -20,10 +21,11 @@ def app():
         
     st.set_page_config(layout="wide")
 
-    tab1, tab2, tab3, tab4 = st.tabs([
+    tab1, tab2, tab3, tab4, tab5 = st.tabs([
         "📄 Document Upload and Processing",
-        "🔍 Citations",
+        "📄↔️📄 Document Comparison Section",
         "🔖 Clause Search",
+        "🔍 Citations",
         "🗃️ List of all Nodes"
     ])
 
@@ -58,11 +60,20 @@ def app():
         DIRECTORY = "data_json"
         files = [f for f in os.listdir(DIRECTORY) if os.path.isfile(os.path.join(DIRECTORY, f))]
         
+        # Sort by the time of creation
+        files = sorted(
+            files,
+            key=lambda f: os.path.getctime(os.path.join(DIRECTORY, f)),
+            reverse=True
+        )
+        
         mode = st.radio(
             "Choose input method:",
             ["Upload Documents", "Use Existing File"]
         )
+        
         compare_btn = st.button("Run Comparison")
+        
         # ------------------ MODE 1: Upload ------------------
         if mode == "Upload Documents":
             ref_file = st.file_uploader("Upload Reference Document", type=["pdf"])
@@ -75,6 +86,7 @@ def app():
                     with st.spinner("Processing documents..."):
                         results = comparator(ref_doc=ref_file, comp_doc=comp_file)
                         st.session_state.results = results
+                       
         # ------------------ MODE 2: Existing File ------------------
         elif mode == "Use Existing File":
             selected_file = st.selectbox("Select a file", files)
@@ -90,22 +102,26 @@ def app():
                         results = comparator(file_path=file_path)
                         st.session_state.file_path = file_path
                         st.session_state.results = results
-        if st.session_state.results:
-            document_processing(st.session_state.results)
 
     with tab2:
-        if st.session_state.file_path:
-            render_citation_section(st.session_state.file_path)
+        if st.session_state.results:
+                document_processing(st.session_state.results)
         else:
             st.info("Run comparison first")
-    
+        
     with tab3:
         if st.session_state.file_path:
             clause_search(st.session_state.file_path)
         else:
             st.info("Run comparison first")
-        
+    
     with tab4:
+        if st.session_state.file_path:
+            render_citation_section(st.session_state.file_path)
+        else:
+            st.info("Run comparison first")
+        
+    with tab5:
         if st.session_state.file_path:
             list_nodes(st.session_state.file_path)
         else:
