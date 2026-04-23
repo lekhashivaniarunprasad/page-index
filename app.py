@@ -118,14 +118,14 @@ def app():
                 )
                 st.session_state.results = results
                 st.success(f"✅ Saved: {file_name_input}")
-                st.info(f'Now visit "Use Existing File" Tab and select {file_name_input}')
+                st.info(f'Kindly click on "Use Existing File" Tab and select {file_name_input}')
         # Existing File Mode Execution
         elif mode == "Use Existing File" and compare_btn:
             if not selected_file:
                 st.warning("⚠️ Please select a file.")
             else:
                 file_path = os.path.join(DIRECTORY, selected_file)
-                st.write(f"Selected file: {file_path}")
+                st.write(f"Successfully loaded file: {file_path}")
 
                 with st.spinner("Processing file..."):
                     results = comparator(file_path=file_path)

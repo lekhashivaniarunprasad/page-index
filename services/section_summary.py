@@ -29,13 +29,7 @@ def compress_node(nodes: dict):
 
     return compressed
 
-def summary_tree(tree) :
-
-    client = OpenAI(
-            # Loading key
-            api_key = os.getenv("GROQ_API_KEY"),
-            base_url="https://api.groq.com/openai/v1",
-        )
+def summary_tree(tree, client) :
     
     nodes = tree.get("result", []) if isinstance(tree, dict) else tree
     
@@ -64,26 +58,35 @@ def summary_tree(tree) :
                 - No headings
 
                 """
+    # GROQ Chat completion
     response = client.responses.create(
         input=prompt,
         model="openai/gpt-oss-20b",
     )
     print(response.output_text)
+    
     return response.output_text
-    # client = OpenAI(
-    #     base_url="http://localhost:11434/v1",
-    #     api_key="ollama"
-    # )
 
+    # # Azure OpenAI
+    
     # response = client.chat.completions.create(
-    #     model="gemma4",  
-    #     messages=[
-    #         {"role": "user", "content": prompt}
-    #     ],
-    #     stream=False   
+    # messages=[
+    #     {
+    #         "role": "system",
+    #         "content": "You are an expert document analyst specializing in regulatory and policy documents.",
+    #     },
+    #     {
+    #         "role": "user",
+    #         "content": prompt,
+    #     }
+    # ],
+    # max_tokens=4096,
+    # temperature=1.0,
+    # top_p=1.0,
+    # model=deployment
     # )
 
     # print(response.choices[0].message.content)
-
     
     # return response.choices[0].message.content
+
