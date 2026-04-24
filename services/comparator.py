@@ -57,7 +57,7 @@ def comparator(ref_doc=None, comp_doc=None, file_path=None, custom_name=None):
         # Step 1: Trees 
         
         #Comment below for prod
-        ref_doc_tree, comp_doc_tree = process_docs_test(ref_doc, comp_doc)
+        ref_doc_tree, comp_doc_tree = process_docs(ref_doc, comp_doc)
         
         # # Comment below for testing
         # ref_doc_tree, comp_doc_tree = process_docs_test(ref_doc, comp_doc)

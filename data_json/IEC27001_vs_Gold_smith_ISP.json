@@ -1,0 +1,646 @@
+{
+  "reference_document": {
+    "doc_id": "pi-cmocrnsd506ky01qtucuzgndq",
+    "status": "completed",
+    "retrieval_ready": true,
+    "result": [
+      {
+        "title": "Information security, cybersecurity and privacy protection — Information security management systems — Requirements",
+        "node_id": "0000",
+        "page_index": 1,
+        "prefix_summary": "The text covers the ISO/IEC 27001:2022 standard, titled 'Information security, cybersecurity and privacy protection — Information security management systems — Requirements', also provided in French. It includes the standard's reference number, copyright information for ISO/IEC 2022, and details on reproduction restrictions, requiring prior written permission for any use. Contact information for requesting permission from the ISO copyright office is also provided, along with the publication location being Switzerland.",
+        "text": "Information security, cybersecurity and privacy protection — Information security management systems — Requirements\n\nSécurité de l'information, cybersécurité et protection de la vie privée — Systèmes de management de la sécurité de l'information — Exigences\n\nISO/IEC 27001:2022\nReference number ISO/IEC 27001:2022(E)\n© ISO/IEC 2022\n\nISO/IEC 27001:2022(E)\n\nCOPYRIGHT PROTECTED DOCUMENT\n\n© ISO/IEC 2022\n\nAll rights reserved. Unless otherwise specified, or required in the context of its implementation, no part of this publication may be reproduced or utilized otherwise in any form or by any means, electronic or mechanical, including photocopying, or posting on the internet or an intranet, without prior written permission. Permission can be requested from either ISO at the address below or ISO's member body in the country of the requester.\n\nISO copyright office\nCP 401 • Ch. de Blandonnet 8\nCH-1214 Vernier, Geneva\nPhone: +41 22 749 01 11\nEmail: copyright@iso.org\nWebsite: www.iso.org\nPublished in Switzerland\n\n© ISO/IEC 2022 – All rights reserved\n\nISO/IEC 27001:2022(E)",
+        "nodes": [
+          {
+            "title": "Contents",
+            "node_id": "0001",
+            "page_index": 3,
+            "summary": "This document outlines the contents of ISO/IEC 27001:2022, covering a foreword, introduction, scope, normative references, terms and definitions, and detailed sections on the context of the organization, leadership, planning (including risk assessment and treatment), support (resources, competence, awareness, communication, and documented information), operation, performance evaluation (monitoring, audit, and management review), and improvement (continual improvement and corrective actions). It also includes a normative annex on information security controls and a bibliography.",
+            "text": "Contents\n\nPage\n\nForeword ... iv\nIntroduction ... v\n1 Scope ... 1\n2 Normative references ... 1\n3 Terms and definitions ... 1\n4 Context of the organization ... 1\n4.1 Understanding the organization and its context ... 1\n4.2 Understanding the needs and expectations of interested parties ... 1\n4.3 Determining the scope of the information security management system ... 2\n4.4 Information security management system ... 2\n5 Leadership ... 2\n5.1 Leadership and commitment ... 2\n5.2 Policy ... 3\n5.3 Organizational roles, responsibilities and authorities ... 3\n6 Planning ... 3\n6.1 Actions to address risks and opportunities ... 3\n6.1.1 General ... 3\n6.1.2 Information security risk assessment ... 4\n6.1.3 Information security risk treatment ... 4\n6.2 Information security objectives and planning to achieve them ... 5\n7 Support ... 6\n7.1 Resources ... 6\n7.2 Competence ... 6\n7.3 Awareness ... 6\n7.4 Communication ... 6\n7.5 Documented information ... 6\n7.5.1 General ... 6\n7.5.2 Creating and updating ... 7\n7.5.3 Control of documented information ... 7\n8 Operation ... 7\n8.1 Operational planning and control ... 7\n8.2 Information security risk assessment ... 8\n8.3 Information security risk treatment ... 8\n9 Performance evaluation ... 8\n9.1 Monitoring, measurement, analysis and evaluation ... 8\n9.2 Internal audit ... 8\n9.2.1 General ... 8\n9.2.2 Internal audit programme ... 9\n9.3 Management review ... 9\n9.3.1 General ... 9\n9.3.2 Management review inputs ... 9\n9.3.3 Management review results ... 9\n10 Improvement ... 10\n10.1 Continual improvement ... 10\n10.2 Nonconformity and corrective action ... 10\nAnnex A (normative) Information security controls reference ... 11\nBibliography ... 19\n\n© ISO/IEC 2022 – All rights reserved\n\nISO/IEC 27001:2022(E)"
+          },
+          {
+            "title": "Foreword",
+            "node_id": "0002",
+            "page_index": 4,
+            "summary": "This foreword introduces ISO and IEC as global standardization bodies, outlining their development procedures, patent rights considerations, and the use of trade names. It specifies the document's origin from Joint Technical Committee ISO/IEC JTC 1, SC 27, and details that this third edition supersedes the second edition (ISO/IEC 27001:2013) with significant revisions including alignment with harmonized management system standards and ISO/IEC 27002:2022. Feedback is to be directed to national standards bodies, and the document is copyrighted by ISO/IEC 2022.",
+            "text": "Foreword\n\nISO (the International Organization for Standardization) and IEC (the International Electrotechnical Commission) form the specialized system for worldwide standardization. National bodies that are members of ISO or IEC participate in the development of International Standards through technical committees established by the respective organization to deal with particular fields of technical activity. ISO and IEC technical committees collaborate in fields of mutual interest. Other international organizations, governmental and non-governmental, in liaison with ISO and IEC, also take part in the work.\n\nThe procedures used to develop this document and those intended for its further maintenance are described in the ISO/IEC Directives, Part 1. In particular, the different approval criteria needed for the different types of document should be noted. This document was drafted in accordance with the editorial rules of the ISO/IEC Directives, Part 2 (see www.iso.org/directives or www.iec.ch/members_experts/refdocs).\n\nAttention is drawn to the possibility that some of the elements of this document may be the subject of patent rights. ISO and IEC shall not be held responsible for identifying any or all such patent rights. Details of any patent rights identified during the development of the document will be in the Introduction and/or on the ISO list of patent declarations received (see www.iso.org/patents) or the IEC list of patent declarations received (see https://patents.iec.ch).\n\nAny trade name used in this document is information given for the convenience of users and does not constitute an endorsement.\n\nFor an explanation of the voluntary nature of standards, the meaning of ISO specific terms and expressions related to conformity assessment, as well as information about ISO's adherence to the World Trade Organization (WTO) principles in the Technical Barriers to Trade (TBT) see www.iso.org/iso/foreword.html. In the IEC, see www.iec.ch/understanding-standards.\n\nThis document was prepared by Joint Technical Committee ISO/IEC JTC 1, Information Technology, Subcommittee SC 27, Information security, cybersecurity and privacy protection.\n\nThis third edition cancels and replaces the second edition (ISO/IEC 27001:2013), which has been technically revised. It also incorporates the Technical Corrigenda ISO/IEC 27001:2013/Cor 1:2014 and ISO/IEC 27001:2013/Cor 2:2015.\n\nThe main changes are as follows:\n\n- the text has been aligned with the harmonized structure for management system standards and ISO/IEC 27002:2022.\n\nAny feedback or questions on this document should be directed to the user's national standards body. A complete listing of these bodies can be found at www.iso.org/members.html and www.iec.ch/national-committees.\n\n© ISO/IEC 2022 – All rights reserved\n\nISO/IEC 27001:2022(E)"
+          },
+          {
+            "title": "Introduction",
+            "node_id": "0003",
+            "page_index": 5,
+            "prefix_summary": "Introduction",
+            "text": "Introduction",
+            "nodes": [
+              {
+                "title": "0.1 General",
+                "node_id": "0004",
+                "page_index": 5,
+                "summary": "This document outlines the requirements for establishing, implementing, maintaining, and continually improving an information security management system (ISMS). It emphasizes that adopting an ISMS is a strategic decision influenced by organizational factors and aims to preserve information's confidentiality, integrity, and availability through risk management, thereby assuring interested parties. The ISMS should be integrated with existing organizational processes and management structures, with security considered in design. The document is intended for assessing an organization's ISMS capabilities and notes that the order of requirements is for reference only. It also references ISO/IEC 27000 for ISMS overview and vocabulary.",
+                "text": "0.1 General\n\nThis document has been prepared to provide requirements for establishing, implementing, maintaining and continually improving an information security management system. The adoption of an information security management system is a strategic decision for an organization. The establishment and implementation of an organization's information security management system is influenced by the organization's needs and objectives, security requirements, the organizational processes used and the size and structure of the organization. All of these influencing factors are expected to change over time.\n\nThe information security management system preserves the confidentiality, integrity and availability of information by applying a risk management process and gives confidence to interested parties that risks are adequately managed.\n\nIt is important that the information security management system is part of and integrated with the organization's processes and overall management structure and that information security is considered in the design of processes, information systems, and controls. It is expected that an information security management system implementation will be scaled in accordance with the needs of the organization.\n\nThis document can be used by internal and external parties to assess the organization's ability to meet the organization's own information security requirements.\n\nThe order in which requirements are presented in this document does not reflect their importance or imply the order in which they are to be implemented. The list items are enumerated for reference purpose only.\n\nISO/IEC 27000 describes the overview and the vocabulary of information security management systems, referencing the information security management system family of standards (including ISO/IEC 27003[2], ISO/IEC 27004[3] and ISO/IEC 27005[4]), with related terms and definitions."
+              },
+              {
+                "title": "0.2 Compatibility with other management system standards",
+                "node_id": "0005",
+                "page_index": 5,
+                "summary": "This document, ISO/IEC 27001:2022(E), outlines requirements for information security management systems and ensures compatibility with other management system standards by adopting Annex SL's high-level structure, common terms, and definitions. This approach supports organizations managing multiple standards with a single system.",
+                "text": "0.2 Compatibility with other management system standards\n\nThis document applies the high-level structure, identical sub-clause titles, identical text, common terms, and core definitions defined in Annex SL of ISO/IEC Directives, Part 1, Consolidated ISO Supplement, and therefore maintains compatibility with other management system standards that have adopted the Annex SL.\n\nThis common approach defined in the Annex SL will be useful for those organizations that choose to operate a single management system that meets the requirements of two or more management system standards.\n\n© ISO/IEC 2022 – All rights reserved\n\nSNV / licensed to 14955111 - Schweiz. Vereinigung für Qualitäts- und Management-Systeme (SQS) / S105748 / 2022-10-31_12:56 / ISO/IEC 27001:2022\n\nINTERNATIONAL STANDARD\n\nISO/IEC 27001:2022(E)\n\nInformation security, cybersecurity and privacy protection — Information security management systems — Requirements"
+              },
+              {
+                "title": "1 Scope",
+                "node_id": "0006",
+                "page_index": 7,
+                "summary": "1 Scope\n\nThis document specifies the requirements for establishing, implementing, maintaining and continually improving an information security management system within the context of the organization. This document also includes requirements for the assessment and treatment of information security risks tailored to the needs of the organization. The requirements set out in this document are generic and are intended to be applicable to all organizations, regardless of type, size or nature. Excluding any of the requirements specified in Clauses 4 to 10 is not acceptable when an organization claims conformity to this document.",
+                "text": "1 Scope\n\nThis document specifies the requirements for establishing, implementing, maintaining and continually improving an information security management system within the context of the organization. This document also includes requirements for the assessment and treatment of information security risks tailored to the needs of the organization. The requirements set out in this document are generic and are intended to be applicable to all organizations, regardless of type, size or nature. Excluding any of the requirements specified in Clauses 4 to 10 is not acceptable when an organization claims conformity to this document."
+              },
+              {
+                "title": "2 Normative references",
+                "node_id": "0007",
+                "page_index": 7,
+                "summary": "2 Normative references\n\nThe following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.\n\nISO/IEC 27000, Information technology — Security techniques — Information security management systems — Overview and vocabulary",
+                "text": "2 Normative references\n\nThe following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.\n\nISO/IEC 27000, Information technology — Security techniques — Information security management systems — Overview and vocabulary"
+              },
+              {
+                "title": "3 Terms and definitions",
+                "node_id": "0008",
+                "page_index": 7,
+                "summary": "3 Terms and definitions\n\nFor the purposes of this document, the terms and definitions given in ISO/IEC 27000 apply.\n\nISO and IEC maintain terminology databases for use in standardization at the following addresses:\n\n- ISO Online browsing platform: available at https://www.iso.org/obp\n- IEC Electropedia: available at https://www.electropedia.org/",
+                "text": "3 Terms and definitions\n\nFor the purposes of this document, the terms and definitions given in ISO/IEC 27000 apply.\n\nISO and IEC maintain terminology databases for use in standardization at the following addresses:\n\n- ISO Online browsing platform: available at https://www.iso.org/obp\n- IEC Electropedia: available at https://www.electropedia.org/"
+              },
+              {
+                "title": "4 Context of the organization",
+                "node_id": "0009",
+                "page_index": 7,
+                "summary": "This text outlines the foundational steps for establishing an information security management system (ISMS). It requires organizations to understand their internal and external context, identify interested parties and their requirements (including legal and contractual obligations), and define the scope of the ISMS based on these factors and interdependencies. Finally, it mandates the establishment, implementation, maintenance, and continuous improvement of the ISMS.",
+                "text": "4 Context of the organization\n\n4.1 Understanding the organization and its context\n\nThe organization shall determine external and internal issues that are relevant to its purpose and that affect its ability to achieve the intended outcome(s) of its information security management system.\n\nNOTE Determining these issues refers to establishing the external and internal context of the organization considered in Clause 5.4.1 of ISO 31000:2018[5].\n\n4.2 Understanding the needs and expectations of interested parties\n\nThe organization shall determine:\n\na) interested parties that are relevant to the information security management system;\nb) the relevant requirements of these interested parties;\nc) which of these requirements will be addressed through the information security management system.\n\n© ISO/IEC 2022 – All rights reserved\n\nISO/IEC 27001:2022(E)\n\nNOTE The requirements of interested parties can include legal and regulatory requirements and contractual obligations.\n\n4.3 Determining the scope of the information security management system\n\nThe organization shall determine the boundaries and applicability of the information security management system to establish its scope.\n\nWhen determining this scope, the organization shall consider:\n\na) the external and internal issues referred to in 4.1;\nb) the requirements referred to in 4.2;\nc) interfaces and dependencies between activities performed by the organization, and those that are performed by other organizations.\n\nThe scope shall be available as documented information.\n\n4.4 Information security management system\n\nThe organization shall establish, implement, maintain and continually improve an information security management system, including the processes needed and their interactions, in accordance with the requirements of this document."
+              },
+              {
+                "title": "5 Leadership",
+                "node_id": "0010",
+                "page_index": 8,
+                "summary": "This text outlines the requirements for top management regarding leadership and commitment to an information security management system (ISMS). It details how top management must demonstrate leadership by establishing and integrating the ISMS, ensuring resources, communicating its importance, achieving intended outcomes, supporting personnel, promoting continual improvement, and supporting other management roles. The text also specifies the requirements for an information security policy, including its content, availability, communication, and accessibility to interested parties. Finally, it addresses the assignment and communication of organizational roles, responsibilities, and authorities related to information security, particularly concerning ISMS conformity and performance reporting.",
+                "text": "5 Leadership\n\n5.1 Leadership and commitment\n\nTop management shall demonstrate leadership and commitment with respect to the information security management system by:\n\na) ensuring the information security policy and the information security objectives are established and are compatible with the strategic direction of the organization;\nb) ensuring the integration of the information security management system requirements into the organization's processes;\nc) ensuring that the resources needed for the information security management system are available;\nd) communicating the importance of effective information security management and of conforming to the information security management system requirements;\ne) ensuring that the information security management system achieves its intended outcome(s);\nf) directing and supporting persons to contribute to the effectiveness of the information security management system;\ng) promoting continual improvement; and\nh) supporting other relevant management roles to demonstrate their leadership as it applies to their areas of responsibility.\n\nNOTE Reference to \"business\" in this document can be interpreted broadly to mean those activities that are core to the purposes of the organization's existence.\n\n© ISO/IEC 2022 - All rights reserved\n\nISO/IEC 27001:2022(E)\n\n5.2 Policy\n\nTop management shall establish an information security policy that:\n\na) is appropriate to the purpose of the organization;\nb) includes information security objectives (see 6.2) or provides the framework for setting information security objectives;\nc) includes a commitment to satisfy applicable requirements related to information security;\nd) includes a commitment to continual improvement of the information security management system.\n\nThe information security policy shall:\n\ne) be available as documented information;\nf) be communicated within the organization;\ng) be available to interested parties, as appropriate.\n\n5.3 Organizational roles, responsibilities and authorities\n\nTop management shall ensure that the responsibilities and authorities for roles relevant to information security are assigned and communicated within the organization.\n\nTop management shall assign the responsibility and authority for:\n\na) ensuring that the information security management system conforms to the requirements of this document;\nb) reporting on the performance of the information security management system to top management.\n\nNOTE Top management can also assign responsibilities and authorities for reporting performance of the information security management system within the organization."
+              },
+              {
+                "title": "6 Planning",
+                "node_id": "0011",
+                "page_index": 9,
+                "prefix_summary": "6 Planning",
+                "text": "6 Planning",
+                "nodes": [
+                  {
+                    "title": "6.1 Actions to address risks and opportunities",
+                    "node_id": "0012",
+                    "page_index": 9,
+                    "summary": "The text outlines the requirements for organizations to address risks and opportunities within their information security management system. This involves planning actions to ensure system effectiveness, prevent negative impacts, and drive continual improvement, including integration and evaluation of these actions. It details a mandatory information security risk assessment process, covering the establishment of criteria, identification, analysis, and evaluation of risks, with a requirement to retain documented information. Furthermore, it describes the information security risk treatment process, which includes selecting treatment options, determining necessary controls (referencing Annex A for guidance), creating a Statement of Applicability, formulating a treatment plan, and obtaining approval for residual risks, also requiring documented information retention. The process is noted to align with ISO 31000.",
+                    "text": "6.1 Actions to address risks and opportunities\n\n6.1.1 General\n\nWhen planning for the information security management system, the organization shall consider the issues referred to in 4.1 and the requirements referred to in 4.2 and determine the risks and opportunities that need to be addressed to:\n\na) ensure the information security management system can achieve its intended outcome(s);\nb) prevent, or reduce, undesired effects;\nc) achieve continual improvement.\n\nThe organization shall plan:\n\nd) actions to address these risks and opportunities; and\ne) how to\n\n1) integrate and implement the actions into its information security management system processes; and\n2) evaluate the effectiveness of these actions.\n\n© ISO/IEC 2022 - All rights reserved\n\nISO/IEC 27001:2022(E)\n\n6.1.2 Information security risk assessment\n\nThe organization shall define and apply an information security risk assessment process that:\n\na) establishes and maintains information security risk criteria that include:\n\n1) the risk acceptance criteria; and\n2) criteria for performing information security risk assessments;\n\nb) ensures that repeated information security risk assessments produce consistent, valid and comparable results;\n\nc) identifies the information security risks:\n\n1) apply the information security risk assessment process to identify risks associated with the loss of confidentiality, integrity and availability for information within the scope of the information security management system; and\n2) identify the risk owners;\n\nd) analyses the information security risks:\n\n1) assess the potential consequences that would result if the risks identified in 6.1.2 c) 1) were to materialize;\n2) assess the realistic likelihood of the occurrence of the risks identified in 6.1.2 c) 1); and\n3) determine the levels of risk;\n\ne) evaluates the information security risks:\n\n1) compare the results of risk analysis with the risk criteria established in 6.1.2 a); and\n2) prioritize the analysed risks for risk treatment.\n\nThe organization shall retain documented information about the information security risk assessment process.\n\n6.1.3 Information security risk treatment\n\nThe organization shall define and apply an information security risk treatment process to:\n\na) select appropriate information security risk treatment options, taking account of the risk assessment results;\nb) determine all controls that are necessary to implement the information security risk treatment option(s) chosen;\n\nNOTE 1 Organizations can design controls as required, or identify them from any source.\n\nc) compare the controls determined in 6.1.3 b) above with those in Annex A and verify that no necessary controls have been omitted;\n\nNOTE 2 Annex A contains a list of possible information security controls. Users of this document are directed to Annex A to ensure that no necessary information security controls are overlooked.\n\nNOTE 3 The information security controls listed in Annex A are not exhaustive and additional information security controls can be included if needed.\n\nd) produce a Statement of Applicability that contains:\n\n- the necessary controls (see 6.1.3 b) and c));\n\nISO/IEC 2022 – All rights reserved\n\nISO/IEC 27001:2022(E)\n\n— justification for their inclusion;\n— whether the necessary controls are implemented or not; and\n— the justification for excluding any of the Annex A controls.\n\ne) formulate an information security risk treatment plan; and\nf) obtain risk owners’ approval of the information security risk treatment plan and acceptance of the residual information security risks.\n\nThe organization shall retain documented information about the information security risk treatment process.\n\nNOTE 4 The information security risk assessment and treatment process in this document aligns with the principles and generic guidelines provided in ISO 31000[5]."
+                  },
+                  {
+                    "title": "6.2 Information security objectives and planning to achieve them",
+                    "node_id": "0013",
+                    "page_index": 11,
+                    "summary": "This section outlines the requirements for establishing and planning information security objectives, emphasizing their consistency with policy, measurability, consideration of risks, and the need for monitoring, communication, and documentation. It also details the planning process for achieving these objectives, including defining actions, resources, responsibilities, timelines, and evaluation methods. Additionally, it mandates that any changes to the information security management system must be carried out in a planned manner.",
+                    "text": "6.2 Information security objectives and planning to achieve them\n\nThe organization shall establish information security objectives at relevant functions and levels.\n\nThe information security objectives shall:\n\na) be consistent with the information security policy;\nb) be measurable (if practicable);\nc) take into account applicable information security requirements, and results from risk assessment and risk treatment;\nd) be monitored;\ne) be communicated;\nf) be updated as appropriate;\ng) be available as documented information.\n\nThe organization shall retain documented information on the information security objectives.\n\nWhen planning how to achieve its information security objectives, the organization shall determine:\n\nh) what will be done;\ni) what resources will be required;\nj) who will be responsible;\nk) when it will be completed; and\nl) how the results will be evaluated.\n\n6.3 Planning of changes\n\nWhen the organization determines the need for changes to the information security management system, the changes shall be carried out in a planned manner.\n\n© ISO/IEC 2022 – All rights reserved\n\nISO/IEC 27001:2022(E)"
+                  }
+                ]
+              },
+              {
+                "title": "7 Support",
+                "node_id": "0014",
+                "page_index": 12,
+                "summary": "This section outlines the 'Support' requirements for an information security management system (ISMS). It details the need to provide necessary resources, ensure personnel competence through education, training, or experience, and maintain documented evidence of this competence. It also emphasizes that personnel must be aware of the information security policy, their contribution to the ISMS effectiveness, and the implications of non-conformance. The organization must determine internal and external communication needs, including what, when, with whom, and how to communicate. Furthermore, it covers the requirements for documented information, including what is necessary for the ISMS, how to create and update it with appropriate identification, format, and review, and how to control it to ensure availability, suitability, and protection. This control extends to distribution, access, retrieval, use, storage, preservation, change control, retention, and disposition, as well as the control of externally originated documented information.",
+                "text": "7 Support\n\n7.1 Resources\n\nThe organization shall determine and provide the resources needed for the establishment, implementation, maintenance and continual improvement of the information security management system.\n\n7.2 Competence\n\nThe organization shall:\n\na) determine the necessary competence of person(s) doing work under its control that affects its information security performance;\nb) ensure that these persons are competent on the basis of appropriate education, training, or experience;\nc) where applicable, take actions to acquire the necessary competence, and evaluate the effectiveness of the actions taken; and\nd) retain appropriate documented information as evidence of competence.\n\nNOTE Applicable actions can include, for example: the provision of training to, the mentoring of, or the re-assignment of current employees; or the hiring or contracting of competent persons.\n\n7.3 Awareness\n\nPersons doing work under the organization's control shall be aware of:\n\na) the information security policy;\nb) their contribution to the effectiveness of the information security management system, including the benefits of improved information security performance; and\nc) the implications of not conforming with the information security management system requirements.\n\n7.4 Communication\n\nThe organization shall determine the need for internal and external communications relevant to the information security management system including:\n\na) on what to communicate;\nb) when to communicate;\nc) with whom to communicate;\nd) how to communicate.\n\n7.5 Documented information\n\n7.5.1 General\n\nThe organization's information security management system shall include:\n\na) documented information required by this document; and\n\n© ISO/IEC 2022 – All rights reserved\n\nISO/IEC 27001:2022(E)\n\nb) documented information determined by the organization as being necessary for the effectiveness of the information security management system.\n\nNOTE The extent of documented information for an information security management system can differ from one organization to another due to:\n\n1) the size of organization and its type of activities, processes, products and services;\n2) the complexity of processes and their interactions; and\n3) the competence of persons.\n\n7.5.2 Creating and updating\n\nWhen creating and updating documented information the organization shall ensure appropriate:\n\na) identification and description (e.g. a title, date, author, or reference number);\nb) format (e.g. language, software version, graphics) and media (e.g. paper, electronic); and\nc) review and approval for suitability and adequacy.\n\n7.5.3 Control of documented information\n\nDocumented information required by the information security management system and by this document shall be controlled to ensure:\n\na) it is available and suitable for use, where and when it is needed; and\nb) it is adequately protected (e.g. from loss of confidentiality, improper use, or loss of integrity).\n\nFor the control of documented information, the organization shall address the following activities, as applicable:\n\nc) distribution, access, retrieval and use;\nd) storage and preservation, including the preservation of legibility;\ne) control of changes (e.g. version control); and\nf) retention and disposition.\n\nDocumented information of external origin, determined by the organization to be necessary for the planning and operation of the information security management system, shall be identified as appropriate, and controlled.\n\nNOTE Access can imply a decision regarding the permission to view the documented information only, or the permission and authority to view and change the documented information, etc."
+              },
+              {
+                "title": "8 Operation",
+                "node_id": "0015",
+                "page_index": 13,
+                "summary": "This text outlines the operational requirements for an organization's information security management system. It covers operational planning and control, including establishing process criteria and ensuring documented evidence of planned execution. It also details the control of planned and unintended changes, as well as externally provided services. Furthermore, it mandates information security risk assessments at planned intervals or upon significant changes, requiring documented results. Finally, it specifies the implementation of information security risk treatment plans and the retention of their documented outcomes.",
+                "text": "8 Operation\n\n8.1 Operational planning and control\n\nThe organization shall plan, implement and control the processes needed to meet requirements, and to implement the actions determined in Clause 6, by:\n\n- establishing criteria for the processes;\n- implementing control of the processes in accordance with the criteria.\n\nDocumented information shall be available to the extent necessary to have confidence that the processes have been carried out as planned.\n\n© ISO/IEC 2022 - All rights reserved\n\nISO/IEC 27001:2022(E)\n\nThe organization shall control planned changes and review the consequences of unintended changes, taking action to mitigate any adverse effects, as necessary.\n\nThe organization shall ensure that externally provided processes, products or services that are relevant to the information security management system are controlled.\n\n8.2 Information security risk assessment\n\nThe organization shall perform information security risk assessments at planned intervals or when significant changes are proposed or occur, taking account of the criteria established in 6.1.2 a).\n\nThe organization shall retain documented information of the results of the information security risk assessments.\n\n8.3 Information security risk treatment\n\nThe organization shall implement the information security risk treatment plan.\n\nThe organization shall retain documented information of the results of the information security risk treatment."
+              },
+              {
+                "title": "9 Performance evaluation",
+                "node_id": "0016",
+                "page_index": 14,
+                "summary": "This document section details the performance evaluation of an information security management system (ISMS). It covers monitoring, measurement, analysis, and evaluation processes, specifying what, how, when, and by whom these activities should be conducted, with documented evidence required. It also outlines the requirements for internal audits, including their purpose, program establishment, and reporting, ensuring the ISMS conforms to requirements and is effectively implemented. Finally, it describes the management review process, emphasizing regular reviews by top management to ensure the ISMS's suitability, adequacy, and effectiveness, detailing the necessary inputs and expected outputs for continual improvement and ISMS changes, with documented evidence of review results.",
+                "text": "9 Performance evaluation\n\n9.1 Monitoring, measurement, analysis and evaluation\n\nThe organization shall determine:\n\na) what needs to be monitored and measured, including information security processes and controls;\n\nb) the methods for monitoring, measurement, analysis and evaluation, as applicable, to ensure valid results. The methods selected should produce comparable and reproducible results to be considered valid;\n\nc) when the monitoring and measuring shall be performed;\n\nd) who shall monitor and measure;\n\ne) when the results from monitoring and measurement shall be analysed and evaluated;\n\nf) who shall analyse and evaluate these results.\n\nDocumented information shall be available as evidence of the results.\n\nThe organization shall evaluate the information security performance and the effectiveness of the information security management system.\n\n9.2 Internal audit\n\n9.2.1 General\n\nThe organization shall conduct internal audits at planned intervals to provide information on whether the information security management system:\n\na) conforms to\n\n1) the organization's own requirements for its information security management system;\n\n© ISO/IEC 2022 – All rights reserved\n\nISO/IEC 27001:2022(E)\n\n2) the requirements of this document;\nb) is effectively implemented and maintained.\n\n9.2.2 Internal audit programme\n\nThe organization shall plan, establish, implement and maintain an audit programme(s), including the frequency, methods, responsibilities, planning requirements and reporting.\n\nWhen establishing the internal audit programme(s), the organization shall consider the importance of the processes concerned and the results of previous audits.\n\nThe organization shall:\n\na) define the audit criteria and scope for each audit;\nb) select auditors and conduct audits that ensure objectivity and the impartiality of the audit process;\nc) ensure that the results of the audits are reported to relevant management;\n\nDocumented information shall be available as evidence of the implementation of the audit programme(s) and the audit results.\n\n9.3 Management review\n\n9.3.1 General\n\nTop management shall review the organization's information security management system at planned intervals to ensure its continuing suitability, adequacy and effectiveness.\n\n9.3.2 Management review inputs\n\nThe management review shall include consideration of:\n\na) the status of actions from previous management reviews;\nb) changes in external and internal issues that are relevant to the information security management system;\nc) changes in needs and expectations of interested parties that are relevant to the information security management system;\nd) feedback on the information security performance, including trends in:\n\n1) nonconformities and corrective actions;\n2) monitoring and measurement results;\n3) audit results;\n4) fulfilment of information security objectives;\n\ne) feedback from interested parties;\nf) results of risk assessment and status of risk treatment plan;\ng) opportunities for continual improvement.\n\n9.3.3 Management review results\n\nThe results of the management review shall include decisions related to continual improvement opportunities and any needs for changes to the information security management system.\n\n© ISO/IEC 2022 - All rights reserved\n\nISO/IEC 27001:2022(E)\n\nDocumented information shall be available as evidence of the results of management reviews."
+              },
+              {
+                "title": "10 Improvement",
+                "node_id": "0017",
+                "page_index": 16,
+                "summary": "This text outlines requirements for improving an information security management system, focusing on continual improvement and the process for handling nonconformities. It details the steps an organization must take when a nonconformity occurs, including reacting to it, controlling and correcting it, dealing with consequences, evaluating the need for corrective action to prevent recurrence, implementing and reviewing the effectiveness of these actions, and making necessary system changes. The text also emphasizes that corrective actions should be proportionate to the nonconformity's effects and requires documented evidence of nonconformities, actions taken, and their results.",
+                "text": "10 Improvement\n\n10.1 Continual improvement\n\nThe organization shall continually improve the suitability, adequacy and effectiveness of the information security management system.\n\n10.2 Nonconformity and corrective action\n\nWhen a nonconformity occurs, the organization shall:\n\na) react to the nonconformity, and as applicable:\n1) take action to control and correct it;\n2) deal with the consequences;\n\nb) evaluate the need for action to eliminate the causes of nonconformity, in order that it does not recur or occur elsewhere, by:\n1) reviewing the nonconformity;\n2) determining the causes of the nonconformity; and\n3) determining if similar nonconformities exist, or could potentially occur;\n\nc) implement any action needed;\nd) review the effectiveness of any corrective action taken; and\ne) make changes to the information security management system, if necessary.\n\nCorrective actions shall be appropriate to the effects of the nonconformities encountered.\n\nDocumented information shall be available as evidence of:\n\nf) the nature of the nonconformities and any subsequent actions taken,\ng) the results of any corrective action.\n\n© ISO/IEC 2022 – All rights reserved\n\nISO/IEC 27001:2022(E)"
+              }
+            ]
+          },
+          {
+            "title": "Annex A (normative)",
+            "node_id": "0018",
+            "page_index": 17,
+            "summary": "Annex A (normative)",
+            "text": "Annex A (normative)"
+          },
+          {
+            "title": "Information security controls reference",
+            "node_id": "0019",
+            "page_index": 17,
+            "summary": "This document provides a reference for information security controls, directly derived from ISO/IEC 27002:2022, covering organizational, people, physical, and technological aspects. It details controls related to policies, roles, asset management, supplier relationships, incident management, business continuity, legal compliance, privacy, and personnel security. It also outlines physical security measures for premises and equipment, and technological controls for access, authentication, malware protection, configuration management, data handling, network security, and secure development practices.",
+            "text": "Information security controls reference\n\nThe information security controls listed in Table A.1 are directly derived from and aligned with those listed in ISO/IEC 27002:2022[1], Clauses 5 to 8, and shall be used in context with 6.1.3.\n\nTable A.1 — Information security controls\n\n|  5 | Organizational controls  |   |\n| --- | --- | --- |\n|  5.1 | Policies for information security | Control\nInformation security policy and topic-specific policies shall be defined, approved by management, published, communicated to and acknowledged by relevant personnel and relevant interested parties, and reviewed at planned intervals and if significant changes occur.  |\n|  5.2 | Information security roles and responsibilities | Control\nInformation security roles and responsibilities shall be defined and allocated according to the organization needs.  |\n|  5.3 | Segregation of duties | Control\nConflicting duties and conflicting areas of responsibility shall be segregated.  |\n|  5.4 | Management responsibilities | Control\nManagement shall require all personnel to apply information security in accordance with the established information security policy, topic-specific policies and procedures of the organization.  |\n|  5.5 | Contact with authorities | Control\nThe organization shall establish and maintain contact with relevant authorities.  |\n|  5.6 | Contact with special interest groups | Control\nThe organization shall establish and maintain contact with special interest groups or other specialist security forums and professional associations.  |\n|  5.7 | Threat intelligence | Control\nInformation relating to information security threats shall be collected and analysed to produce threat intelligence.  |\n|  5.8 | Information security in project management | Control\nInformation security shall be integrated into project management.  |\n|  5.9 | Inventory of information and other associated assets | Control\nAn inventory of information and other associated assets, including owners, shall be developed and maintained.  |\n|  5.10 | Acceptable use of information and other associated assets | Control\nRules for the acceptable use and procedures for handling information and other associated assets shall be identified, documented and implemented.  |\n|  5.11 | Return of assets | Control\nPersonnel and other interested parties as appropriate shall return all the organization's assets in their possession upon change or termination of their employment, contract or agreement.  |\n\n© ISO/IEC 2022 - All rights reserved\n\nISO/IEC 27001:2022(E)\n\nTable A.1 (continued)\n\n|  5.12 | Classification of information | Control\nInformation shall be classified according to the information security needs of the organization based on confidentiality, integrity, availability and relevant interested party requirements.  |\n| --- | --- | --- |\n|  5.13 | Labelling of information | Control\nAn appropriate set of procedures for information labelling shall be developed and implemented in accordance with the information classification scheme adopted by the organization.  |\n|  5.14 | Information transfer | Control\nInformation transfer rules, procedures, or agreements shall be in place for all types of transfer facilities within the organization and between the organization and other parties.  |\n|  5.15 | Access control | Control\nRules to control physical and logical access to information and other associated assets shall be established and implemented based on business and information security requirements.  |\n|  5.16 | Identity management | Control\nThe full life cycle of identities shall be managed.  |\n|  5.17 | Authentication information | Control\nAllocation and management of authentication information shall be controlled by a management process, including advising personnel on appropriate handling of authentication information.  |\n|  5.18 | Access rights | Control\nAccess rights to information and other associated assets shall be provisioned, reviewed, modified and removed in accordance with the organization's topic-specific policy on and rules for access control.  |\n|  5.19 | Information security in supplier relationships | Control\nProcesses and procedures shall be defined and implemented to manage the information security risks associated with the use of supplier's products or services.  |\n|  5.20 | Addressing information security within supplier agreements | Control\nRelevant information security requirements shall be established and agreed with each supplier based on the type of supplier relationship.  |\n|  5.21 | Managing information security in the information and communication technology (ICT) supply chain | Control\nProcesses and procedures shall be defined and implemented to manage the information security risks associated with the ICT products and services supply chain.  |\n|  5.22 | Monitoring, review and change management of supplier services | Control\nThe organization shall regularly monitor, review, evaluate and manage change in supplier information security practices and service delivery.  |\n|  5.23 | Information security for use of cloud services | Control\nProcesses for acquisition, use, management and exit from cloud services shall be established in accordance with the organization's information security requirements.  |\n|  5.24 | Information security incident management planning and preparation | Control\nThe organization shall plan and prepare for managing information security incidents by defining, establishing and communicating information security incident management processes, roles and responsibilities.  |\n\n© ISO/IEC 2022 - All rights reserved\n\nISO/IEC 27001:2022(E)\n\nTable A.1 (continued)\n\n|  5.25 | Assessment and decision on information security events | Control\nThe organization shall assess information security events and decide if they are to be categorized as information security incidents.  |\n| --- | --- | --- |\n|  5.26 | Response to information security incidents | Control\nInformation security incidents shall be responded to in accordance with the documented procedures.  |\n|  5.27 | Learning from information security incidents | Control\nKnowledge gained from information security incidents shall be used to strengthen and improve the information security controls.  |\n|  5.28 | Collection of evidence | Control\nThe organization shall establish and implement procedures for the identification, collection, acquisition and preservation of evidence related to information security events.  |\n|  5.29 | Information security during disruption | Control\nThe organization shall plan how to maintain information security at an appropriate level during disruption.  |\n|  5.30 | ICT readiness for business continuity | Control\nICT readiness shall be planned, implemented, maintained and tested based on business continuity objectives and ICT continuity requirements.  |\n|  5.31 | Legal, statutory, regulatory and contractual requirements | Control\nLegal, statutory, regulatory and contractual requirements relevant to information security and the organization's approach to meet these requirements shall be identified, documented and kept up to date.  |\n|  5.32 | Intellectual property rights | Control\nThe organization shall implement appropriate procedures to protect intellectual property rights.  |\n|  5.33 | Protection of records | Control\nRecords shall be protected from loss, destruction, falsification, unauthorized access and unauthorized release.  |\n|  5.34 | Privacy and protection of personal identifiable information (PII) | Control\nThe organization shall identify and meet the requirements regarding the preservation of privacy and protection of PII according to applicable laws and regulations and contractual requirements.  |\n|  5.35 | Independent review of information security | Control\nThe organization's approach to managing information security and its implementation including people, processes and technologies shall be reviewed independently at planned intervals, or when significant changes occur.  |\n|  5.36 | Compliance with policies, rules and standards for information security | Control\nCompliance with the organization's information security policy, topic-specific policies, rules and standards shall be regularly reviewed.  |\n|  5.37 | Documented operating procedures | Control\nOperating procedures for information processing facilities shall be documented and made available to personnel who need them.  |\n\n© ISO/IEC 2022 - All rights reserved\n\nISO/IEC 27001:2022(E)\n\nTable A.1 (continued)\n\n|  6 | People controls  |   |\n| --- | --- | --- |\n|  6.1 | Screening | Control\nBackground verification checks on all candidates to become personnel shall be carried out prior to joining the organization and on an ongoing basis taking into consideration applicable laws, regulations and ethics and be proportional to the business requirements, the classification of the information to be accessed and the perceived risks.  |\n|  6.2 | Terms and conditions of employment | Control\nThe employment contractual agreements shall state the personnel's and the organization's responsibilities for information security.  |\n|  6.3 | Information security awareness, education and training | Control\nPersonnel of the organization and relevant interested parties shall receive appropriate information security awareness, education and training and regular updates of the organization's information security policy, topic-specific policies and procedures, as relevant for their job function.  |\n|  6.4 | Disciplinary process | Control\nA disciplinary process shall be formalized and communicated to take actions against personnel and other relevant interested parties who have committed an information security policy violation.  |\n|  6.5 | Responsibilities after termination or change of employment | Control\nInformation security responsibilities and duties that remain valid after termination or change of employment shall be defined, enforced and communicated to relevant personnel and other interested parties.  |\n|  6.6 | Confidentiality or non-disclosure agreements | Control\nConfidentiality or non-disclosure agreements reflecting the organization's needs for the protection of information shall be identified, documented, regularly reviewed and signed by personnel and other relevant interested parties.  |\n|  6.7 | Remote working | Control\nSecurity measures shall be implemented when personnel are working remotely to protect information accessed, processed or stored outside the organization's premises.  |\n|  6.8 | Information security event reporting | Control\nThe organization shall provide a mechanism for personnel to report observed or suspected information security events through appropriate channels in a timely manner.  |\n|  7 | Physical controls  |   |\n|  7.1 | Physical security perimeters | Control\nSecurity perimeters shall be defined and used to protect areas that contain information and other associated assets.  |\n|  7.2 | Physical entry | Control\nSecure areas shall be protected by appropriate entry controls and access points.  |\n|  7.3 | Securing offices, rooms and facilities | Control\nPhysical security for offices, rooms and facilities shall be designed and implemented.  |\n|  7.4 | Physical security monitoring | Control\nPremises shall be continuously monitored for unauthorized physical access.  |\n\nISO/IEC 2022 - All rights reserved\n\nISO/IEC 27001:2022(E)\n\nTable A.1 (continued)\n\n|  7.5 | Protecting against physical and environmental threats | Control\nProtection against physical and environmental threats, such as natural disasters and other intentional or unintentional physical threats to infrastructure shall be designed and implemented.  |\n| --- | --- | --- |\n|  7.6 | Working in secure areas | Control\nSecurity measures for working in secure areas shall be designed and implemented.  |\n|  7.7 | Clear desk and clear screen | Control\nClear desk rules for papers and removable storage media and clear screen rules for information processing facilities shall be defined and appropriately enforced.  |\n|  7.8 | Equipment siting and protection | Control\nEquipment shall be sited securely and protected.  |\n|  7.9 | Security of assets off-premises | Control\nOff-site assets shall be protected.  |\n|  7.10 | Storage media | Control\nStorage media shall be managed through their life cycle of acquisition, use, transportation and disposal in accordance with the organization's classification scheme and handling requirements.  |\n|  7.11 | Supporting utilities | Control\nInformation processing facilities shall be protected from power failures and other disruptions caused by failures in supporting utilities.  |\n|  7.12 | Cabling security | Control\nCables carrying power, data or supporting information services shall be protected from interception, interference or damage.  |\n|  7.13 | Equipment maintenance | Control\nEquipment shall be maintained correctly to ensure availability, integrity and confidentiality of information.  |\n|  7.14 | Secure disposal or re-use of equipment | Control\nItems of equipment containing storage media shall be verified to ensure that any sensitive data and licensed software has been removed or securely overwritten prior to disposal or re-use.  |\n|  8 | Technological controls  |   |\n|  8.1 | User end point devices | Control\nInformation stored on, processed by or accessible via user end point devices shall be protected.  |\n|  8.2 | Privileged access rights | Control\nThe allocation and use of privileged access rights shall be restricted and managed.  |\n|  8.3 | Information access restriction | Control\nAccess to information and other associated assets shall be restricted in accordance with the established topic-specific policy on access control.  |\n|  8.4 | Access to source code | Control\nRead and write access to source code, development tools and software libraries shall be appropriately managed.  |\n\n© ISO/IEC 2022 - All rights reserved\n\nISO/IEC 27001:2022(E)\n\nTable A.1 (continued)\n\n|  8.5 | Secure authentication | Control\nSecure authentication technologies and procedures shall be implemented based on information access restrictions and the topic-specific policy on access control.  |\n| --- | --- | --- |\n|  8.6 | Capacity management | Control\nThe use of resources shall be monitored and adjusted in line with current and expected capacity requirements.  |\n|  8.7 | Protection against malware | Control\nProtection against malware shall be implemented and supported by appropriate user awareness.  |\n|  8.8 | Management of technical vulnerabilities | Control\nInformation about technical vulnerabilities of information systems in use shall be obtained, the organization's exposure to such vulnerabilities shall be evaluated and appropriate measures shall be taken.  |\n|  8.9 | Configuration management | Control\nConfigurations, including security configurations, of hardware, software, services and networks shall be established, documented, implemented, monitored and reviewed.  |\n|  8.10 | Information deletion | Control\nInformation stored in information systems, devices or in any other storage media shall be deleted when no longer required.  |\n|  8.11 | Data masking | Control\nData masking shall be used in accordance with the organization's topic-specific policy on access control and other related topic-specific policies, and business requirements, taking applicable legislation into consideration.  |\n|  8.12 | Data leakage prevention | Control\nData leakage prevention measures shall be applied to systems, networks and any other devices that process, store or transmit sensitive information.  |\n|  8.13 | Information backup | Control\nBackup copies of information, software and systems shall be maintained and regularly tested in accordance with the agreed topic-specific policy on backup.  |\n|  8.14 | Redundancy of information processing facilities | Control\nInformation processing facilities shall be implemented with redundancy sufficient to meet availability requirements.  |\n|  8.15 | Logging | Control\nLogs that record activities, exceptions, faults and other relevant events shall be produced, stored, protected and analysed.  |\n|  8.16 | Monitoring activities | Control\nNetworks, systems and applications shall be monitored for anomalous behaviour and appropriate actions taken to evaluate potential information security incidents.  |\n|  8.17 | Clock synchronization | Control\nThe clocks of information processing systems used by the organization shall be synchronized to approved time sources.  |\n\n© ISO/IEC 2022 - All rights reserved\n\nISO/IEC 27001:2022(E)\n\nTable A.1 (continued)\n\n|  8.18 | Use of privileged utility programs | Control\nThe use of utility programs that can be capable of overriding system and application controls shall be restricted and tightly controlled.  |\n| --- | --- | --- |\n|  8.19 | Installation of software on operational systems | Control\nProcedures and measures shall be implemented to securely manage software installation on operational systems.  |\n|  8.20 | Networks security | Control\nNetworks and network devices shall be secured, managed and controlled to protect information in systems and applications.  |\n|  8.21 | Security of network services | Control\nSecurity mechanisms, service levels and service requirements of network services shall be identified, implemented and monitored.  |\n|  8.22 | Segregation of networks | Control\nGroups of information services, users and information systems shall be segregated in the organization's networks.  |\n|  8.23 | Web filtering | Control\nAccess to external websites shall be managed to reduce exposure to malicious content.  |\n|  8.24 | Use of cryptography | Control\nRules for the effective use of cryptography, including cryptographic key management, shall be defined and implemented.  |\n|  8.25 | Secure development life cycle | Control\nRules for the secure development of software and systems shall be established and applied.  |\n|  8.26 | Application security requirements | Control\nInformation security requirements shall be identified, specified and approved when developing or acquiring applications.  |\n|  8.27 | Secure system architecture and engineering principles | Control\nPrinciples for engineering secure systems shall be established, documented, maintained and applied to any information system development activities.  |\n|  8.28 | Secure coding | Control\nSecure coding principles shall be applied to software development.  |\n|  8.29 | Security testing in development and acceptance | Control\nSecurity testing processes shall be defined and implemented in the development life cycle.  |\n|  8.30 | Outsourced development | Control\nThe organization shall direct, monitor and review the activities related to outsourced system development.  |\n|  8.31 | Separation of development, test and production environments | Control\nDevelopment, testing and production environments shall be separated and secured.  |\n|  8.32 | Change management | Control\nChanges to information processing facilities and information systems shall be subject to change management procedures.  |\n|  8.33 | Test information | Control\nTest information shall be appropriately selected, protected and managed.  |\n\n© ISO/IEC 2022 - All rights reserved\n\nISO/IEC 27001:2022(E)\n\nTable A.1 (continued)\n\n|  8.34 | Protection of information systems during audit testing | Control\nAudit tests and other assurance activities involving assessment of operational systems shall be planned and agreed between the tester and appropriate management.  |\n| --- | --- | --- |\n\n© ISO/IEC 2022 – All rights reserved\n\nISO/IEC 27001:2022(E)"
+          },
+          {
+            "title": "Bibliography",
+            "node_id": "0020",
+            "page_index": 25,
+            "summary": "The text contains a bibliography of ISO/IEC standards related to information security and risk management, a copyright notice, page numbering, document identification (ISO/IEC 27001:2022), ICS codes, pricing details, and licensing information for a specific user.",
+            "text": "Bibliography\n\n[1] ISO/IEC 27002:2022, Information security, cybersecurity and privacy protection — Information security controls\n[2] ISO/IEC 27003, Information technology — Security techniques — Information security management systems — Guidance\n[3] ISO/IEC 27004, Information technology — Security techniques — Information security management — Monitoring, measurement, analysis and evaluation\n[4] ISO/IEC 27005, Information security, cybersecurity and privacy protection — Guidance on managing information security risks\n[5] ISO 31000:2018, Risk management — Guidelines\n\n© ISO/IEC 2022 – All rights reserved\n19\n\nISO/IEC 27001:2022(E)\n\nICS 03.100.70; 35.030\n\nPrice based on 19 pages\n\n© ISO/IEC 2022 – All rights reserved\n\nSNV / licensed to 14955111 - Schweiz. Vereinigung für Qualitäts- und Management-Systeme (SQS) / S105748 / 2022-10-31_12:56 / ISO/IEC 27001:2022"
+          }
+        ]
+      }
+    ]
+  },
+  "target_document": {
+    "doc_id": "pi-cmocrofck06n101qt5git3kra",
+    "status": "completed",
+    "retrieval_ready": false,
+    "result": [
+      {
+        "title": "Information Security Policy",
+        "node_id": "0000",
+        "page_index": 1,
+        "prefix_summary": "Information Security Policy\n\n|  Ownership: | Chief Information Officer  |\n| --- | --- |\n|  Policy Contact: | Information Security Manager  |\n|  Approval: | Information Security Steering Group  |\n|  Protective Marking: | Public  |\n|  Policy Unique ID: | POL0003_infosec_v3.3  |\n|  Last review date: | June 2023  |\n|  Next review date: | June 2026  |\n\nInformation Security Policy\nGoldsmiths, University of London",
+        "text": "Information Security Policy\n\n|  Ownership: | Chief Information Officer  |\n| --- | --- |\n|  Policy Contact: | Information Security Manager  |\n|  Approval: | Information Security Steering Group  |\n|  Protective Marking: | Public  |\n|  Policy Unique ID: | POL0003_infosec_v3.3  |\n|  Last review date: | June 2023  |\n|  Next review date: | June 2026  |\n\nInformation Security Policy\nGoldsmiths, University of London",
+        "nodes": [
+          {
+            "title": "Contents",
+            "node_id": "0001",
+            "page_index": 2,
+            "summary": "This document outlines the Information Security Policy for Goldsmiths, University of London. It covers the introduction, scope, and detailed policy statements on various aspects of information security, including organizational structure, asset management, access control, encryption, physical security, operational and communications security, system development, supplier relationships, incident management, business continuity, and compliance. The policy also addresses sanctions, monitoring, exceptions, definitions, related documents and requirements, and includes a review plan and revision history.",
+            "text": "Contents\n\n1 Introduction ... 3\n2 Scope ... 3\n3 Policy statements ... 3\n3.1 Information security policies ... 4\n3.2 Organisation of information security ... 5\n3.3 People and Organisational Development ... 5\n3.4 Asset management ... 6\n3.5 Access control ... 7\n3.6 Encryption ... 7\n3.7 Physical and environmental security ... 7\n3.8 Operational security ... 8\n3.9 Communications security ... 9\n3.10 System acquisition, development and maintenance ... 9\n3.11 Supplier relationships ... 9\n3.12 Information security incident management ... 9\n3.13 Information security aspects of business continuity management ... 10\n3.14 Compliance ... 10\n4 Sanctions ... 10\n5 Monitoring ... 10\n6 Exceptions ... 11\n7 Definitions ... 11\n8 Related documents ... 11\n9 Related requirements ... 11\n10 Review plan ... 12\n11 Revision history ... 12\n\nPage 2 of 12\n\nInformation Security Policy\nGoldsmiths, University of London"
+          },
+          {
+            "title": "1 Introduction",
+            "node_id": "0002",
+            "page_index": 3,
+            "summary": "1 Introduction\n\n1.1 This policy underpins all Goldsmiths policies, procedures, standards and guidance for the security of electronically stored data. This policy is related to the College's policies on data protection and records management and is prepared and implemented in reference to the Goldsmiths Risk Management Policy.\n\n1.2 The three basic tenets of information security are confidentiality, integrity and availability of IT systems and data. Confidentiality ensures data is only accessible to the right people; integrity ensures data has not been tampered with and availability ensures data is available when required.\n\n1.3 Goldsmiths recognises the need for its students, staff and visitors to have access to the data they require in order to carry out their work and study. Information security helps protect against breaches of confidentiality, failures of data integrity or interruptions to the availability of data and ensures appropriate legal, regulatory and contractual compliance.",
+            "text": "1 Introduction\n\n1.1 This policy underpins all Goldsmiths policies, procedures, standards and guidance for the security of electronically stored data. This policy is related to the College's policies on data protection and records management and is prepared and implemented in reference to the Goldsmiths Risk Management Policy.\n\n1.2 The three basic tenets of information security are confidentiality, integrity and availability of IT systems and data. Confidentiality ensures data is only accessible to the right people; integrity ensures data has not been tampered with and availability ensures data is available when required.\n\n1.3 Goldsmiths recognises the need for its students, staff and visitors to have access to the data they require in order to carry out their work and study. Information security helps protect against breaches of confidentiality, failures of data integrity or interruptions to the availability of data and ensures appropriate legal, regulatory and contractual compliance."
+          },
+          {
+            "title": "2 Scope",
+            "node_id": "0003",
+            "page_index": 3,
+            "summary": "2 Scope\n\n2.1 This policy applies to:\n\n- Any IT systems attached to Goldsmiths' networks;\n- Any IT systems supplied by Goldsmiths;\n- Any communications sent to or from Goldsmiths;\n- Any data which is owned, controlled or processed by Goldsmiths, including data held on systems external to the university network;\n- All approved users of Goldsmiths' data including all staff and students, contractors, suppliers, partners and external researchers who may be authorised to access Goldsmiths' data;\n- All locations from which Goldsmiths' data is accessed including home and offsite use; and\n- All equipment used to access Goldsmiths' data at any time.",
+            "text": "2 Scope\n\n2.1 This policy applies to:\n\n- Any IT systems attached to Goldsmiths' networks;\n- Any IT systems supplied by Goldsmiths;\n- Any communications sent to or from Goldsmiths;\n- Any data which is owned, controlled or processed by Goldsmiths, including data held on systems external to the university network;\n- All approved users of Goldsmiths' data including all staff and students, contractors, suppliers, partners and external researchers who may be authorised to access Goldsmiths' data;\n- All locations from which Goldsmiths' data is accessed including home and offsite use; and\n- All equipment used to access Goldsmiths' data at any time."
+          },
+          {
+            "title": "3 Policy statements",
+            "node_id": "0004",
+            "page_index": 3,
+            "prefix_summary": "The Goldsmiths Information Security Policy is based on ISO 27001 and the UCISA Information Security Management Toolkit. It outlines principles for data protection, including compliance with legislation, assigning ownership of information assets, restricting access to authorized individuals, classifying data, maintaining data integrity, and protecting against unauthorized access. The policy emphasizes a risk-based approach to security, with guidance available from the Information Security Manager and Data Protection Officer. Compliance with the policy is mandatory.",
+            "text": "3 Policy statements\n\n- Goldsmiths Information Security Policy follows the principles, guidelines and responsibilities as set out in the Information Security Management System (ISMS) ISO 27001 ISO/IEC 27001:2022\n- Information security management also follows the Information Security Management Toolkit Edition 1.0 Volume 1 provided by the\n\nPage 3 of 12\n\nUniversity and Colleges Information Systems Association (UCISA) which is based on ISO27001.\n\nThese include:\n- Data will be protected in line with relevant legislation, notably those relating to Data Protection, Human Rights and Freedom of Information as well as relevant Goldsmiths' policies.\n- Each information asset group will have a nominated owner who will be assigned responsibility for defining the appropriate uses of the asset and ensuring that appropriate security measures are in place to protect the asset.\n- Data will be made available solely to those who have a legitimate need for access.\n- All data will be classified according to the Goldsmiths data classification as defined in the Protective Marking Policy.\n- The integrity of data will be maintained.\n- It is the responsibility of all individuals who have been granted access to data to handle it appropriately in accordance with its classification.\n- Data will be protected against unauthorised access.\n- Compliance with the Information Security Policy will be enforced.\n\nGoldsmiths follows a risk-based approach to Information Security. To determine the appropriate level of security control applied to IT systems, a risk assessment will identify the likelihood and impact of a security incident and define security requirements. The Information Security Manager (ISM) can provide advice for an Information Security Risk Assessment. The Data Protection Officer (DPO) can provide advice on compliance with UK Data Protection law.\n\nThis policy follows ISO 27001 Information Security Principles.",
+            "nodes": [
+              {
+                "title": "3.1 Information security policies",
+                "node_id": "0005",
+                "page_index": 4,
+                "summary": "The document outlines that supporting information security policies, procedures, standards, and guidelines exist and are referenced within the main document, with further details available to staff on the IT&amp;DS pages. It lists specific Goldsmiths' IT&amp;DS security policies, including Acceptable Use, Email, Password, Patching, and Microsoft Teams for Teaching and Learning. Additionally, it states that Goldsmiths' internet connection via Jisc's JANET network requires compliance with Jisc's security policies and legal requirements, and Goldsmiths' policies will be updated accordingly.",
+                "text": "3.1 Information security policies\n\n3.1.1 Further policies, procedures, standards, and guidelines exist to support the Information Security Policy and have been referenced within this document. Further information is available for staff on the Goldmine IT &amp; Digital Services (IT&amp;DS) pages.\n\n3.1.2 The current IT&amp;DS security related Goldsmiths' Policies are:\n- Acceptable Use of IT Services Policy\n- Email Policy\n- Password Policy\n- Patching Policy\n- Microsoft Teams Policy for Teaching and Learning\n\nInformation Security Policy Goldsmiths, University of London\n\n3.1.3 Goldsmiths' IT equipment connects to the internet via Jisc's JANET network and must comply with their security policies and legal requirements. Goldsmiths' policies will be updated to reflect significant changes in Jisc's policies and all applicable law."
+              },
+              {
+                "title": "3.2 Organisation of information security",
+                "node_id": "0006",
+                "page_index": 5,
+                "summary": "This section details the organization of information security at Goldsmiths, outlining the definition and implementation of roles, and establishing a clear hierarchy of responsibility. This hierarchy includes Council's accountability for the Risk Register, Senior Management's risk management, the ISSG's oversight and improvement role, the ISM's management and guidance, Information Owners' compliance, IT System Owners' security arrangements, and Information Users' local accountability and reporting duties.",
+                "text": "3.2 Organisation of information security\n\n3.2.1 Goldsmiths will define and implement roles for the management of information security. This includes identification and allocation of security responsibilities to initiate and control the implementation of information security across Goldsmiths.\n\n3.2.2 The hierarchy of responsibility is:\n\n- Council is accountable for the Goldsmiths Risk Register;\n- Senior Management Team are responsible for managing Goldsmiths risks as informed by the ISSG.\n- The Information Security Steering Group (ISSG) has representatives from all relevant sections of Goldsmiths and its purpose is to influence, oversee, promote and improve information security by identifying and assessing security requirements and risks;\n- The ISM supported by the IT&amp;DS Leadership Team, Governance and Legal Services and the DPO, manages information security, providing advice and guidance on the implementation of this policy;\n- Information owners for IT systems, such as Business Service Owners are responsible for compliance with this policy;\n- IT system owners are responsible for ensuring that appropriate security arrangements are in place for IT administrative access and security controls on managed systems are compliant;\n- Information users assume local accountability for compliance with this policy. They are responsible for reporting any actual or suspected information security issues to IT&amp;DS."
+              },
+              {
+                "title": "3.3 People and Organisational Development security",
+                "node_id": "0007",
+                "page_index": 5,
+                "summary": "This section outlines People and Organisational Development's security responsibilities, including mandatory data protection training for IT users, integration of security duties into job roles and development plans, and the process for account termination upon staff exit. It also details line manager duties regarding system access removal and IT asset return, and the ISM's authority to monitor IT systems for security and compliance.",
+                "text": "3.3 People and Organisational Development security\n\n3.3.1 All approved users of Goldsmiths IT services must demonstrate an understanding of the Data Protection Act 2018. Staff must successfully complete the mandatory Information Security Awareness and Data Protection Training computer-based courses every two years.\n\nInformation Security Policy Goldsmiths, University of London\n\n3.3.2 Security responsibilities should be included in job role descriptions, person specifications and personal development plans. Individuals accessing Goldsmiths' data must seek advice from IT&amp;DS they are not clear about their information security responsibilities.\n\n3.3.3 Employee contracts enforce compliance with Goldsmiths' policies.\n\n3.3.4 Upon termination of a staff appointment, People and Organisational Development will revise the staff record system, accordingly, triggering IT systems account termination processes. Not all system access is automatically controlled, for example local systems and records. Therefore, line managers must ensure that appropriate staff exit procedures are in place to remove access to all systems upon staff exit or change of role.\n\n3.3.5 Line managers must ensure that all IT assets owned by Goldsmiths must be returned upon termination of contract.\n\n3.3.6 The ISM may authorise legally compliant monitoring of IT systems to investigate security incidents and compliance with Goldsmiths' policies."
+              },
+              {
+                "title": "3.4 Asset management",
+                "node_id": "0008",
+                "page_index": 6,
+                "summary": "This text outlines Goldsmiths' asset management policy, requiring the identification and documented ownership of all assets, with owners responsible for their maintenance and protection. It details the four data classification levels (Public, Unclassified, Protected, Restricted) and mandates that all data be protected according to these classifications and stored on Goldsmiths-provided facilities, adhering to the Retention Schedule. The policy prohibits copying Protected and Restricted data onto devices and using email for file storage. It also specifies secure handling and disposal procedures for removable storage devices and physical records containing Protected/Restricted data.",
+                "text": "3.4 Asset management\n\n3.4.1 All assets (data, software, processing equipment and IT services) will be identified and owners documented. The owners are responsible for the maintenance and protection of those assets in accordance with Goldsmiths' policies. All data created, received, or retained must be protected according to the Goldsmiths data classification, as defined in the Protective Marking Policy. Brief details are given in section 3.4.2, and more detailed advice is available from Governance and Legal Services.\n\n3.4.2 The four Goldsmiths data classifications are:\n\n- Public: Available to anyone\n- Unclassified: Available to anyone with a Goldsmith's campus ID.\n- Protected: Personal data or data only available within a department.\n- Restricted: Sensitive personal data or confidential and restricted to specific roles.\n\n3.4.3 All Goldsmiths information assets will follow the Goldsmiths' Retention Schedule. Data must be stored on facilities provided by Goldsmiths as advised on Gold Storing and sharing files. Protected and Restricted data must not be copied onto devices. Email is a communications mechanism and must not be used as a replacement for file storage.\n\nInformation Security Policy Goldsmiths, University of London\n\n3.4.4 Removable mass storage devices should be treated in the same way as Protected/Restricted data and must be locked away at the end of the working day. For further guidance for staff refer to the IT&amp;DS file storage guidance.\n\n3.4.5 Dispose of physical records containing Protected/Restricted data securely by using provided confidential waste shredding services or shredders."
+              },
+              {
+                "title": "3.5 Access control",
+                "node_id": "0009",
+                "page_index": 7,
+                "summary": "3.5 Access control\n\n3.5.1 A procedure for user account creation and deletion must be maintained for access to all IT systems. Access will be granted according to an individual’s role and the data classification.\n\n3.5.2 Mandatory authentication must be used. Multi factor authentication must be used for accessing Protected/Restricted data, where this service is provided by Goldsmiths. Users with administrative rights must use their normal user accounts for standard IT system access and only use elevated privileges when required.\n\n3.5.3 Users must not share their login details to access IT services. Passwords must be in accordance with the Password Policy.\n\n3.5.4 All IT equipment and systems connected to the Goldsmiths network or connecting remotely must meet the minimum specification defined in the Patching Policy, utilising an operating system still receiving security updates with antivirus software installed.",
+                "text": "3.5 Access control\n\n3.5.1 A procedure for user account creation and deletion must be maintained for access to all IT systems. Access will be granted according to an individual’s role and the data classification.\n\n3.5.2 Mandatory authentication must be used. Multi factor authentication must be used for accessing Protected/Restricted data, where this service is provided by Goldsmiths. Users with administrative rights must use their normal user accounts for standard IT system access and only use elevated privileges when required.\n\n3.5.3 Users must not share their login details to access IT services. Passwords must be in accordance with the Password Policy.\n\n3.5.4 All IT equipment and systems connected to the Goldsmiths network or connecting remotely must meet the minimum specification defined in the Patching Policy, utilising an operating system still receiving security updates with antivirus software installed."
+              },
+              {
+                "title": "3.6 Encryption",
+                "node_id": "0010",
+                "page_index": 7,
+                "summary": "3.6 Encryption\n\n3.6.1 Goldsmiths IT&amp;DS will provide guidance and tools to ensure proper and effective use of encryption to protect the confidentiality and integrity of data and IT systems. Where IT&amp;DS manages devices, the encryption keys will be securely managed.\n\n3.6.2 Where a staff member manages their own encryption, it is critical that encryption keys are securely backed up, as forgetting an encryption key will mean the encrypted data is lost for ever.\n\n3.6.3 Data encryption is required for Protected/Restricted data transmitted over data networks. Protected/Restricted data must be encrypted if stored away from the Goldsmiths campus.\n\n3.6.4 Mobile computing devices must be encrypted. If unsure take advice from the IT&amp;DS Service Support before applying an encryption key.",
+                "text": "3.6 Encryption\n\n3.6.1 Goldsmiths IT&amp;DS will provide guidance and tools to ensure proper and effective use of encryption to protect the confidentiality and integrity of data and IT systems. Where IT&amp;DS manages devices, the encryption keys will be securely managed.\n\n3.6.2 Where a staff member manages their own encryption, it is critical that encryption keys are securely backed up, as forgetting an encryption key will mean the encrypted data is lost for ever.\n\n3.6.3 Data encryption is required for Protected/Restricted data transmitted over data networks. Protected/Restricted data must be encrypted if stored away from the Goldsmiths campus.\n\n3.6.4 Mobile computing devices must be encrypted. If unsure take advice from the IT&amp;DS Service Support before applying an encryption key."
+              },
+              {
+                "title": "3.7 Physical and environmental security",
+                "node_id": "0011",
+                "page_index": 7,
+                "summary": "This section of the Information Security Policy for Goldsmiths, University of London, outlines requirements for physical and environmental security. It mandates physical protection for data centres and computer rooms against unauthorized access, theft, and damage, as well as protection against environmental hazards like fire and flood. The policy also details security measures for computer equipment, including password protection, screen locks, and secure storage of portable devices. Finally, it specifies a controlled process for the disposal of university-owned IT equipment, requiring staff to contact IT&DS Service Support for collection.",
+                "text": "3.7 Physical and environmental security\n\nInformation Security Policy Goldsmiths, University of London\nPage 7 of 12\n\n3.7.1 Data centres, computer rooms, and communications facilities used for hosting equipment for information processing must be physically protected from unauthorised access to prevent theft or damage. Facilities must also be adequately protected against environmental damage such as by fire or flood.\n\n3.7.2 Computer equipment must be password protected if left unattended. A screen lock must be activated when there is no activity for a short period of time. Passwords must not be written down anywhere near IT equipment.\n\n3.7.3 Portable computing devices must be locked away at the end of the working day.\n\n3.7.4 All Goldsmiths owned equipment must be disposed of in a controlled manner. Any staff wishing to dispose of IT equipment must contact the IT&amp;DS Service Support to arrange collection."
+              },
+              {
+                "title": "3.8 Operational security",
+                "node_id": "0012",
+                "page_index": 8,
+                "summary": "This section outlines operational security measures for Goldsmiths' IT services. It mandates change management procedures for IT alterations, details responsibilities for data backup and recovery, prohibits direct connection of personal equipment to network sockets (requiring wireless use instead), enforces compliance with the Patching Policy for all network-connected devices, assigns responsibility for self-installed software and its security updates, describes the process for identifying and mitigating system vulnerabilities, and states adherence to the IT&DS Cyber Monitoring Strategy for logging and monitoring.",
+                "text": "3.8 Operational security\n\n3.8.1 Operational changes to equipment, infrastructure, or software affecting Goldsmiths' Production IT services and suppliers must follow IT&amp;DS change management procedures.\n\n3.8.2 IT&amp;DS provide backup services for managed storage. Information owners must ensure that appropriate backup and system recovery measures are in place for locally managed and third-party services they use. Appropriate security measures must be taken to protect against damage or loss of backup media. Backup recovery procedures must be tested on a regular basis.\n\n3.8.3 It is not permitted to connect personally owned equipment to any network socket; personally owned devices should use the wireless network.\n\n3.8.4 Any device connected to the Goldsmiths network must comply with the Patching Policy. Devices which are not compliant will be liable to physical or logical disconnection from the network without notice. All devices connected to the network, irrespective of ownership, are subject to monitoring and security testing.\n\n3.8.5 Individuals installing software themselves are responsible for that installation. Those responsible for software must monitor relevant sources of information for security update alerts.\n\n3.8.6 Goldsmiths inspects systems connected to our network for vulnerabilities. If critical and high vulnerabilities are detected that cannot be mitigated, the system will be disconnected from the network.\n\nInformation Security Policy Goldsmiths, University of London\n\n3.8.7 Goldsmiths follows the IT&amp;DS Cyber Monitoring Strategy to monitor controls implemented within the University for logging and monitoring."
+              },
+              {
+                "title": "3.9 Communications security",
+                "node_id": "0013",
+                "page_index": 9,
+                "summary": "3.9 Communications security\n\n3.9.1 Goldsmiths maintains network security controls to ensure the protection of data within its network and the internet.\n\n3.9.2 Segregation must exist between wired and wireless traffic and Production, Development, Test, and management services according to data classification. Appropriate controls will be enforced between security zones to reduce the risks of compromise, denial of service attacks, malware infection and unauthorised access to data.\n\n3.9.3 Guidance should be sought from the IT&amp;DS Service Desk for information on secure data transfer.",
+                "text": "3.9 Communications security\n\n3.9.1 Goldsmiths maintains network security controls to ensure the protection of data within its network and the internet.\n\n3.9.2 Segregation must exist between wired and wireless traffic and Production, Development, Test, and management services according to data classification. Appropriate controls will be enforced between security zones to reduce the risks of compromise, denial of service attacks, malware infection and unauthorised access to data.\n\n3.9.3 Guidance should be sought from the IT&amp;DS Service Desk for information on secure data transfer."
+              },
+              {
+                "title": "3.10 System acquisition, development, and maintenance",
+                "node_id": "0014",
+                "page_index": 9,
+                "summary": "3.10 System acquisition, development, and maintenance\n\n3.10.1 Information security requirements must be defined during the development of business requirements for new IT systems and reviewed following significant changes to existing IT systems. IT&amp;DS can provide advice on the security requirements for new IT services and significant changes to existing IT services.\n\n3.10.2 All new projects that will implement systems that process personal data must seek advice from the DPO during the development of business requirements.",
+                "text": "3.10 System acquisition, development, and maintenance\n\n3.10.1 Information security requirements must be defined during the development of business requirements for new IT systems and reviewed following significant changes to existing IT systems. IT&amp;DS can provide advice on the security requirements for new IT services and significant changes to existing IT services.\n\n3.10.2 All new projects that will implement systems that process personal data must seek advice from the DPO during the development of business requirements."
+              },
+              {
+                "title": "3.11 Supplier relationships",
+                "node_id": "0015",
+                "page_index": 9,
+                "summary": "3.11 Supplier relationships\n\n3.11.1 Suppliers must follow Goldsmiths' security policies, change control process, and support arrangements. Contact IT&amp;DS Service Desk for further guidance.\n\n3.11.2 Supplier activity may be monitored according to the data classification, IT service and perceived risks to Goldsmiths.",
+                "text": "3.11 Supplier relationships\n\n3.11.1 Suppliers must follow Goldsmiths' security policies, change control process, and support arrangements. Contact IT&amp;DS Service Desk for further guidance.\n\n3.11.2 Supplier activity may be monitored according to the data classification, IT service and perceived risks to Goldsmiths."
+              },
+              {
+                "title": "3.12 Information security incident management",
+                "node_id": "0016",
+                "page_index": 9,
+                "summary": "3.12 Information security incident management\n\n3.12.1 All information security incidents or other suspected breaches of this policy must be reported immediately to the IT&amp;DS Service Support. For the escalation and reporting of data breaches that involve personal data, follow the Data Breach and Information Security Incident Reporting Procedure.\n\nInformation Security Policy Goldsmiths, University of London\nPage 9 of 12\n\n3.12.2 Information security incidents will be investigated in accordance with the Security incident procedures to determine whether any underlying security concern need to be recorded, corrected, and built into future controls. If appropriate, concerns will be added to the IT&amp;DS risk register and reported to the IT&amp;DS Leadership Team.",
+                "text": "3.12 Information security incident management\n\n3.12.1 All information security incidents or other suspected breaches of this policy must be reported immediately to the IT&amp;DS Service Support. For the escalation and reporting of data breaches that involve personal data, follow the Data Breach and Information Security Incident Reporting Procedure.\n\nInformation Security Policy Goldsmiths, University of London\nPage 9 of 12\n\n3.12.2 Information security incidents will be investigated in accordance with the Security incident procedures to determine whether any underlying security concern need to be recorded, corrected, and built into future controls. If appropriate, concerns will be added to the IT&amp;DS risk register and reported to the IT&amp;DS Leadership Team."
+              },
+              {
+                "title": "3.13 Information security aspects of business continuity management",
+                "node_id": "0017",
+                "page_index": 10,
+                "summary": "3.13 Information security aspects of business continuity management\n\n3.13.1 Goldsmiths will protect critical IT services from the impact of major incidents to ensure recovery in line with documented priorities. This includes appropriate backup and resilience. Business continuity plans must be maintained and tested. Business impact analysis should be undertaken of the consequences of major security incidents.",
+                "text": "3.13 Information security aspects of business continuity management\n\n3.13.1 Goldsmiths will protect critical IT services from the impact of major incidents to ensure recovery in line with documented priorities. This includes appropriate backup and resilience. Business continuity plans must be maintained and tested. Business impact analysis should be undertaken of the consequences of major security incidents."
+              },
+              {
+                "title": "3.14 Compliance",
+                "node_id": "0018",
+                "page_index": 10,
+                "summary": "3.14 Compliance\n\n3.14.1 Compliance with the controls in this policy will be monitored by the ISM and reported to the ISSG.\n\n3.14.2 The design, operation and use of IT systems must comply with all contracts and regulations, relevant UK, EU, and international law. This includes the Data Protection Act 2018, the Payment Card Industry Data Security Standard (PCI-DSS) where relevant, the UK Government's Prevent duty, and Goldsmiths research contractual commitments.\n\n3.14.3 Goldsmiths is subject to independent audit and aims to comply with the spirit of ISO 27001 and the UK Governments Cyber Essentials scheme. Business critical systems and other systems identified as high risk will be regularly penetration tested.",
+                "text": "3.14 Compliance\n\n3.14.1 Compliance with the controls in this policy will be monitored by the ISM and reported to the ISSG.\n\n3.14.2 The design, operation and use of IT systems must comply with all contracts and regulations, relevant UK, EU, and international law. This includes the Data Protection Act 2018, the Payment Card Industry Data Security Standard (PCI-DSS) where relevant, the UK Government's Prevent duty, and Goldsmiths research contractual commitments.\n\n3.14.3 Goldsmiths is subject to independent audit and aims to comply with the spirit of ISO 27001 and the UK Governments Cyber Essentials scheme. Business critical systems and other systems identified as high risk will be regularly penetration tested."
+              }
+            ]
+          },
+          {
+            "title": "4 Sanctions",
+            "node_id": "0019",
+            "page_index": 10,
+            "summary": "4 Sanctions\n\n4.1 Security incident investigation, or the failure to comply with this policy subsidiary policies, procedures or regulations, may result in withdrawal of access to Goldsmiths IT services and may result in disciplinary action or termination of contract.",
+            "text": "4 Sanctions\n\n4.1 Security incident investigation, or the failure to comply with this policy subsidiary policies, procedures or regulations, may result in withdrawal of access to Goldsmiths IT services and may result in disciplinary action or termination of contract."
+          },
+          {
+            "title": "5 Monitoring",
+            "node_id": "0020",
+            "page_index": 10,
+            "summary": "5 Monitoring\n\n5.1 This policy and its implementation will be subject to internal monitoring and auditing, and the outcomes from these processes will inform and improve practices as part of a commitment to continual improvement. Goldsmiths will also undertake appropriate benchmarking and auditing exercises as may be applicable periodically.\n\nInformation Security Policy Goldsmiths, University of London\nPage 10 of 12\n\nInformation Security Policy\nGoldsmiths, University of London",
+            "text": "5 Monitoring\n\n5.1 This policy and its implementation will be subject to internal monitoring and auditing, and the outcomes from these processes will inform and improve practices as part of a commitment to continual improvement. Goldsmiths will also undertake appropriate benchmarking and auditing exercises as may be applicable periodically.\n\nInformation Security Policy Goldsmiths, University of London\nPage 10 of 12\n\nInformation Security Policy\nGoldsmiths, University of London"
+          },
+          {
+            "title": "6 Exceptions",
+            "node_id": "0021",
+            "page_index": 11,
+            "summary": "6 Exceptions\n\n6.1 If an individual or third party cannot comply with this policy they must contact the IT&amp;DS Service Support for advice on security controls to enable compliance, otherwise they must cease using Goldsmiths' data and IT services.",
+            "text": "6 Exceptions\n\n6.1 If an individual or third party cannot comply with this policy they must contact the IT&amp;DS Service Support for advice on security controls to enable compliance, otherwise they must cease using Goldsmiths' data and IT services."
+          },
+          {
+            "title": "7 Definitions",
+            "node_id": "0022",
+            "page_index": 11,
+            "summary": "7 Definitions\n\n- ISSG: Information Security Steering Group\n- ISMS: Information Security Management System.\n- ISO: International Standards Organisation\n- ISO 27001: Industry standard for an ISMS\n- GDPR: General Data Protection Regulation\n- JANET: Is a high-speed network for the UK research and education community provided by Jisc\n- Jisc: A UK not-for-profit company whose role is to support post-16 and higher education, and research.\n- ISM: Information Security Manager\n- DPO: Data Protection Officer",
+            "text": "7 Definitions\n\n- ISSG: Information Security Steering Group\n- ISMS: Information Security Management System.\n- ISO: International Standards Organisation\n- ISO 27001: Industry standard for an ISMS\n- GDPR: General Data Protection Regulation\n- JANET: Is a high-speed network for the UK research and education community provided by Jisc\n- Jisc: A UK not-for-profit company whose role is to support post-16 and higher education, and research.\n- ISM: Information Security Manager\n- DPO: Data Protection Officer"
+          },
+          {
+            "title": "8 Related documents",
+            "node_id": "0023",
+            "page_index": 11,
+            "summary": "8 Related documents\n\n- Acceptable Use of IT Services Policy\n- Email Policy\n- Password Policy\n- Patching Policy\n- Data Breach and Information Security Incident Reporting Procedure\n- Protective Marking Policy (Data Classification)",
+            "text": "8 Related documents\n\n- Acceptable Use of IT Services Policy\n- Email Policy\n- Password Policy\n- Patching Policy\n- Data Breach and Information Security Incident Reporting Procedure\n- Protective Marking Policy (Data Classification)"
+          },
+          {
+            "title": "9 Related requirements",
+            "node_id": "0024",
+            "page_index": 11,
+            "summary": "9 Related requirements\n\n- Risk Management Policy\n- Data Protection Act 2018\n- Freedom of Information Policy\n- Data Protection Policy\n- Retention Schedule\n- Records Management Policy\n\nPage 11 of 12\n\n- Data Privacy Impact Assessment\n- IT Services regulations for students\n- JANET Policies\n- PCI DSS\n- ISO/IEC 27001:2022\n- Information commissioner's office - GDPR guidance\n- National Cyber Security Centre - Cyber Essentials guidance\n- UCISA - Information Security Management Toolkit Edition 1.0 Volume 1\n- Microsoft Teams Policy for Teaching and Learning",
+            "text": "9 Related requirements\n\n- Risk Management Policy\n- Data Protection Act 2018\n- Freedom of Information Policy\n- Data Protection Policy\n- Retention Schedule\n- Records Management Policy\n\nPage 11 of 12\n\n- Data Privacy Impact Assessment\n- IT Services regulations for students\n- JANET Policies\n- PCI DSS\n- ISO/IEC 27001:2022\n- Information commissioner's office - GDPR guidance\n- National Cyber Security Centre - Cyber Essentials guidance\n- UCISA - Information Security Management Toolkit Edition 1.0 Volume 1\n- Microsoft Teams Policy for Teaching and Learning"
+          },
+          {
+            "title": "10 Review plan",
+            "node_id": "0025",
+            "page_index": 12,
+            "summary": "10 Review plan\n\n10.1 This policy shall be updated regularly to remain current in the light of any relevant changes to any applicable law, Goldsmiths' policies or contractual obligations and reviewed by the ISSG at least every three years.\n\n10.2 Minor reviews of this policy will be undertaken by the ISM as required and will be approved by the ISSG.",
+            "text": "10 Review plan\n\n10.1 This policy shall be updated regularly to remain current in the light of any relevant changes to any applicable law, Goldsmiths' policies or contractual obligations and reviewed by the ISSG at least every three years.\n\n10.2 Minor reviews of this policy will be undertaken by the ISM as required and will be approved by the ISSG."
+          },
+          {
+            "title": "11 Revision history",
+            "node_id": "0026",
+            "page_index": 12,
+            "summary": "The text provides a revision history for the Information Security Policy of Goldsmiths, University of London, detailing changes across various versions from 2.0 to 3.3, including submission and approval dates, authors, and specific actions taken for each revision.",
+            "text": "11 Revision history\n\n|  Version | Date | Details | Author | Approved  |\n| --- | --- | --- | --- | --- |\n|  2.0 | 01/10/15 | Approved by SMT | David Swayne | Approved  |\n|  3.0 | 20/06/19 | Submitted to ISSG | Peter Hircock | Approved  |\n|  3.0 | 11/11/19 | Submitted to E&IC | Peter Hircock | Noted  |\n|  3.1 | 09/06/21 | Submitted to ISSG | Peter Hircock | Approved  |\n|  3.2 | 21/06/23 | Submitted to ISSG | Peter Hircock | Approved  |\n|  3.3 | 20/09/23 | Edits for audit at ISSG | Peter Hircock | Approved  |\n\nInformation Security Policy\n\nGoldsmiths, University of London"
+          }
+        ]
+      }
+    ]
+  },
+  "summaries": {
+    "reference": "ISO/IEC 27001:2022, titled \"Information security, cybersecurity and privacy protection — Information security management systems — Requirements,\" specifies guidelines for establishing, maintaining, and continually improving information security management systems (ISMS). It outlines organizational requirements for leadership, planning, support, operation, performance evaluation, and improvement while emphasizing risk management to ensure the confidentiality, integrity, and availability of information. The standard details actions for addressing information security risks and includes references to controls in Annex A, derived from ISO/IEC 27002:2022, covering organizational, personnel, physical, and technological measures. It integrates with other management system standards via Annex SL's harmonized structure, enabling streamlined implementation for organizations. The document mandates adherence to clauses 4-10 for conformity and necessitates documented evidence for processes such as risk assessment, audits, management reviews, and corrective actions. Compatibility with frameworks like ISO 31000 is noted, and supplementary resources, including terms, definitions, and bibliographic references, are provided. Published by ISO/IEC, the standard is applicable universally, regardless of organizational size or type.",
+    "target": "The Information Security Policy of Goldsmiths, University of London, provides guidelines for securing electronically stored data, emphasizing confidentiality, integrity, and availability. It applies to all IT systems, communications, data, users, and locations connected to Goldsmiths. Grounded in ISO 27001 standards and UCISA's toolkit, the policy mandates compliance with relevant laws and assigns roles for managing information security. Key areas include asset management, access control, encryption, physical and operational security, supplier relationships, and incident management. Data classification, protection, and backup are required, with robust monitoring and auditing processes in place. Sanctions apply for breaches, and exceptions must be approved by IT&DS. Related policies, requirements, and procedures ensure alignment with legal and contractual obligations, including the Data Protection Act 2018 and GDPR. Review and updates are scheduled every three years or as needed under ISSG oversight, with revisions documented in the policy history. Compliance is mandatory for all users, aiming for continual improvement."
+  },
+  "results": {
+    "matches": [
+      {
+        "node_id": "0001",
+        "title": "Contents",
+        "page": 2,
+        "summary": "This document outlines the Information Security Policy for Goldsmiths, University of London. It covers the introduction, scope, and detailed policy statements.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Contents | 0001] ↔ [Target: Contents | 0001] Reason: Both nodes serve as an overview of the respective documents' structure and contents.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0001",
+          "0001"
+        ]
+      },
+      {
+        "node_id": "0002",
+        "title": "1 Introduction",
+        "page": 3,
+        "summary": "1.1 This policy underpins all Goldsmiths policies, procedures, standards and guidance for the security of electronically stored data.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Introduction | 0003] ↔ [Target: 1 Introduction | 0002] Reason: Both nodes serve as the introductory section to the respective frameworks, explaining the basis of their security policies.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0003",
+          "0002"
+        ]
+      },
+      {
+        "node_id": "0003",
+        "title": "2 Scope",
+        "page": 3,
+        "summary": "This policy applies to any IT systems attached to Goldsmiths' networks, IT systems supplied by Goldsmiths, and communication systems.",
+        "has_children": false,
+        "short_conclusion": "[Ref: 1 Scope | 0006] ↔ [Target: 2 Scope | 0003] Reason: Both nodes define the applicability and scope of the respective security management systems/policies.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0006",
+          "0003"
+        ]
+      },
+      {
+        "node_id": "0009",
+        "title": "3.5 Access control",
+        "page": 7,
+        "summary": "A procedure for user account creation and deletion must be maintained for access to all IT systems. Access will be granted based on defined policies.",
+        "has_children": false,
+        "short_conclusion": "[Ref: 4 Context of the organization | 0009] ↔ [Target: 3.5 Access control | 0009] Reason: Both refer to the management and control of access within IT/security systems.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0009",
+          "0009"
+        ]
+      },
+      {
+        "node_id": "0016",
+        "title": "3.12 Information security incident management",
+        "page": 9,
+        "summary": "All information security incidents or other suspected breaches of this policy must be reported in accordance with procedures.",
+        "has_children": false,
+        "short_conclusion": "[Ref: 10 Improvement | 0017] ↔ [Target: 3.12 Information security incident management | 0016] Reason: Both deal with managing incidents and breaches within the scope of information security and outline basic procedures for resolution.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0017",
+          "0016"
+        ]
+      },
+      {
+        "node_id": "0018",
+        "title": "3.14 Compliance",
+        "page": 10,
+        "summary": "Compliance with the controls in this policy will be monitored by the ISM and reported to the ISSG.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Compliance | 0007] ↔ [Target: 3.14 Compliance | 0018] Reason: Both nodes address compliance with standards and policies related to information security systems.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0007",
+          "0018"
+        ]
+      },
+      {
+        "node_id": "0023",
+        "title": "8 Related documents",
+        "page": 11,
+        "summary": "Acceptable Use of IT Services Policy, Email Policy, Password Policy, Patching Policy, Data Breach and Information Security Policy.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Annex A (normative) | 0018] ↔ [Target: 8 Related documents | 0023] Reason: Both nodes reference additional documentation relevant to the implementation of security policies.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0018",
+          "0023"
+        ]
+      }
+    ],
+    "missing": {
+      "missing_clauses": [
+        {
+          "node_id": "0003",
+          "title": "Introduction",
+          "page": 5,
+          "summary": "## Introduction",
+          "has_children": true,
+          "short_conclusion": "[Ref: Introduction | 0003] ↔ [Target: No equivalent section] Reason: The target document lacks a section providing a general introduction consistent with the Reference document.",
+          "children": [
+            {
+              "node_id": "0004",
+              "title": "0.1 General",
+              "page": 5,
+              "summary": "This document outlines the requirements for establishing, implementing, maintaining, and continually improving an information security management system.",
+              "short_conclusion": "[Ref: 0.1 General | 0004] ↔ [Target: No equivalent section] Reason: Requirements for establishing, maintaining, and improving an ISMS are not explicitly covered.",
+              "children": [],
+              "list_of_missing_nodes": [
+                "0004",
+                ""
+              ]
+            },
+            {
+              "node_id": "0005",
+              "title": "0.2 Compatibility with other management system standards",
+              "page": 5,
+              "summary": "This document, ISO/IEC 27001:2022(E), outlines requirements for information security management systems and ensures compatibility with other management system standards.",
+              "short_conclusion": "[Ref: 0.2 Compatibility | 0005] ↔ [Target: No equivalent section] Reason: Compatibility with other management standards is missing in Target Document.",
+              "children": [],
+              "list_of_missing_nodes": [
+                "0005",
+                ""
+              ]
+            }
+          ],
+          "list_of_missing_nodes": [
+            "0003",
+            ""
+          ]
+        },
+        {
+          "node_id": "0006",
+          "title": "1 Scope",
+          "page": 7,
+          "summary": "### 1 Scope\n\nThis document specifies the requirements for establishing, implementing, maintaining and continually improving an information security management system.",
+          "has_children": false,
+          "short_conclusion": "[Ref: 1 Scope | 0006] ↔ [Target: Scope | 0003] Reason: The Target document's scope does not make specific reference to establishing, implementing, maintaining and continually improving an ISMS.",
+          "children": [],
+          "list_of_missing_nodes": [
+            "0006",
+            "0003"
+          ]
+        },
+        {
+          "node_id": "0007",
+          "title": "2 Normative references",
+          "page": 7,
+          "summary": "### 2 Normative references\n\nThe following documents are referred to in the text in such a way that some or all of their content constitutes requirements.",
+          "has_children": false,
+          "short_conclusion": "[Ref: 2 Normative references | 0007] ↔ [Target: No equivalent section] Reason: References to standards, documents, and compliance requirements are missing in Target Document.",
+          "children": [],
+          "list_of_missing_nodes": [
+            "0007",
+            ""
+          ]
+        },
+        {
+          "node_id": "0008",
+          "title": "3 Terms and definitions",
+          "page": 7,
+          "summary": "### 3 Terms and definitions\n\nFor the purposes of this document, the terms and definitions given in ISO/IEC 27000 apply.",
+          "has_children": false,
+          "short_conclusion": "[Ref: Terms and definitions | 0008] ↔ [Target: Definitions | 0022] Reason: Target Document includes some terms but misses reference to ISO/IEC 27000's definitions, which are explicitly tied to ISMS.",
+          "children": [],
+          "list_of_missing_nodes": [
+            "0008",
+            "0022"
+          ]
+        },
+        {
+          "node_id": "0011",
+          "title": "6 Planning",
+          "page": 9,
+          "summary": "### 6 Planning",
+          "has_children": true,
+          "short_conclusion": "[Ref: Planning | 0011] ↔ [Target:  No equivalent breakdown] Reason: Planning requirements covering risks and objectives are structurally missing.",
+          "children": [
+            {
+              "node_id": "0012",
+              "title": "6.1 Actions to address risks and opportunities",
+              "page": 9,
+              "summary": "The text outlines the requirements for organizations to address risks and opportunities within their information security management system.",
+              "short_conclusion": "[Ref: Actions to address risks | 0012] ↔ [Target: No equivalent details] Reason: Detailed actions for addressing risks/opportunities are missing.",
+              "children": [],
+              "list_of_missing_nodes": [
+                "0012",
+                ""
+              ]
+            },
+            {
+              "node_id": "0013",
+              "title": "6.2 Information security objectives and planning to achieve them",
+              "page": 11,
+              "summary": "This section outlines requirements for establishing and planning information security objectives, emphasizing their consistency with policy, measures, and controls.",
+              "short_conclusion": "[Ref: Security objectives | 0013] ↔ [Target: No equivalent section] Reason: Explicit plans and objectives for achieving security are not covered.",
+              "children": [],
+              "list_of_missing_nodes": [
+                "0013",
+                ""
+              ]
+            }
+          ],
+          "list_of_missing_nodes": [
+            "0011",
+            ""
+          ]
+        },
+        {
+          "node_id": "0014",
+          "title": "7 Support",
+          "page": 12,
+          "summary": "This section outlines the 'Support' requirements for an information security management system.",
+          "has_children": false,
+          "short_conclusion": "[Ref: Support | 0014] ↔ [Target: No equivalent section] Reason: The need for key resources, communication, and effective documentation is missing.",
+          "children": [],
+          "list_of_missing_nodes": [
+            "0014",
+            ""
+          ]
+        },
+        {
+          "node_id": "0016",
+          "title": "9 Performance evaluation",
+          "page": 14,
+          "summary": "This document section details the performance evaluation of an ISMS, covering monitoring, measurement, analysis and evaluation.",
+          "has_children": false,
+          "short_conclusion": "[Ref: Performance evaluation | 0016] ↔ [Target: Monitoring | 0020] Reason: Target mentions 'monitoring' but omits additional evaluation requirements.",
+          "children": [],
+          "list_of_missing_nodes": [
+            "0016",
+            "0020"
+          ]
+        },
+        {
+          "node_id": "0017",
+          "title": "10 Improvement",
+          "page": 16,
+          "summary": "This text outlines requirements for improving an ISMS, focusing on continual improvement and handling nonconformities.",
+          "has_children": false,
+          "short_conclusion": "[Ref: Improvement | 0017] ↔ [Target: No equivalent section] Reason: The Target document does not address continual ISMS improvements or handling nonconformities.",
+          "children": [],
+          "list_of_missing_nodes": [
+            "0017",
+            ""
+          ]
+        },
+        {
+          "node_id": "0018",
+          "title": "Annex A (normative)",
+          "page": 17,
+          "summary": "## Annex A (normative)",
+          "has_children": false,
+          "short_conclusion": "[Ref: Annex A | 0018] ↔ [Target: No equivalent section] Reason: Reference controls as per ISO standards are not included in Target Document.",
+          "children": [],
+          "list_of_missing_nodes": [
+            "0018",
+            ""
+          ]
+        },
+        {
+          "node_id": "0019",
+          "title": "Information security controls reference",
+          "page": 17,
+          "summary": "This document provides a reference for information security controls directly derived from ISO/IEC 27002:2022.",
+          "has_children": false,
+          "short_conclusion": "[Ref: Controls reference | 0019] ↔ [Target: No equivalent section] Reason: The Target document does not detail controls referenced from global standards.",
+          "children": [],
+          "list_of_missing_nodes": [
+            "0019",
+            ""
+          ]
+        }
+      ]
+    },
+    "contradictions": []
+  }
+}
