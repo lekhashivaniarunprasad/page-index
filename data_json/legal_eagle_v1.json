@@ -1,0 +1,209 @@
+{
+  "reference_document": {
+    "doc_id": "pi-cmnzy0qzu11z501pe6cae8nmy",
+    "status": "completed",
+    "retrieval_ready": true,
+    "result": [
+      {
+        "title": "List of documents admissible as Proof of Identity (Pol)⁵",
+        "node_id": "0000",
+        "page_index": 1,
+        "summary": "This document outlines the requirements for registered intermediaries regarding client identification and verification, specifying that names on KYC forms must match Proof of Identity (Pol) documents. It lists officially valid documents (OVDs) accepted as Pol, including passports, driving licenses, Aadhaar proof, voter IDs, NREGA job cards, and National Population Register letters, along with additional documents for simplified verification processes. Furthermore, it mandates that intermediaries must not store client Aadhaar numbers and must ensure clients redact their Aadhaar numbers when authentication is not required.",
+        "text": "List of documents admissible as Proof of Identity (Pol)⁵\n\n12. Registered intermediaries at the time of commencement of an account-based relationship shall identify their clients, verify their identity and obtain information on the purpose and intended nature of the business relationship.\n\n13. The name as mentioned in the KYC form shall match the name as mentioned in the Proof of Identity (Pol) submitted.\n\n14. The following documents shall be accepted as Pol:\n\na. Officially valid document (OVD) defined as per Rule 2 (d) of Prevention of Money-Laundering (Maintenance of Records) Rules, 2005 (PML Rules):\n\ni. the passport;\nii. the driving licence;\niii. proof of possession of Aadhaar number;\niv. the Voter's Identity Card issued by Election Commission of India;\nv. job card issued by NREGA duly signed by an officer of the State Government;\nvi. the letter issued by the National Population Register containing details of name address; or\nvii. any other document as notified by the Central Government in consultation with the Regulator.\n\nb. Further, in terms of proviso to the above Rule, where simplified measures are applied for verifying the identity of the clients, the following documents shall also be deemed to be officially valid document:\n\ni. Identity card/ document with applicant's photo, issued by the Central/State Government Departments, Statutory/Regulatory Authorities, Public Sector Undertakings, Scheduled Commercial Banks and Public Financial Institutions;\nii. Letter issued by a gazetted officer, with a duly attested photograph of the person.\n\n⁵ SEBI Circular No.CIR/MIRSD/16/2011 dated August 22, 2011 and No.MIRSD/SE/Cir-21/2011 dated October 05, 2011\n\nSEBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India\n\n15. The registered intermediaries shall not store/ save the Aadhaar number of client in their system. Further, in terms of PML Rule 9(16), every registered intermediary shall, where the client submits his Aadhaar number, ensure that such client redacts or blacks out his Aadhaar number by appropriate means where the authentication of Aadhaar number is not required under sub rule (15) of PML Rule 9."
+      },
+      {
+        "title": "Proof of Address (PoA)⁶",
+        "node_id": "0001",
+        "page_index": 2,
+        "summary": "This text outlines the requirements for obtaining Proof of Address (PoA) when establishing an account-based relationship. It details a list of 'officially valid documents' that are acceptable, including passports, driving licenses, Aadhaar, Voter IDs, and NREGA job cards. It also specifies alternative documents that can be used temporarily if the primary document's address is not updated, with a three-month window to provide an updated version. Special provisions are made for Aadhaar submissions, name changes on documents, and requirements for non-residents and foreign nationals, including acceptance of foreign government documents or embassy letters if their primary proof lacks address details. Finally, it mandates English translations for foreign language documents and separate proof for differing correspondence and permanent addresses.",
+        "text": "Proof of Address (PoA)⁶\n\n16. At the time of commencement of an account-based relationship, the registered intermediaries shall along with the Pol, obtain documents as proof of address.\n\n17. The following documents shall be accepted as PoA:\n\na. \"officially valid document\" defined as per Rule 2 (d) of Prevention of Money-Laundering (Maintenance of Records) Rules, 2005 (PML Rules):\n\ni. the passport;\nii. the driving licence;\niii. proof of possession of Aadhaar number;\niv. the Voter's Identity Card issued by Election Commission of India;\nv. job card issued by NREGA duly signed by an officer of the State Government;\nvi. the letter issued by the National Population Register containing details of name, address; or\nvii. any other document as notified by the Central Government in consultation with the Regulator.\n\nb. Further, in terms of Rule 9(18) of PML rules, 2005, in case the officially valid document furnished by the client does not contain updated address, the following documents (or their equivalent e-documents thereof) shall be as deemed to be officially valid document for the limited purpose of proof of address, provided that the client shall submit updated officially valid document (or their equivalent e-documents thereof) with current address within a period of three months of submitting the following documents:\n\ni. utility bill which is not more than two months old of any service provider (electricity, telephone, post-paid mobile phone, piped gas, water bill);\n\n⁶ SEBI Circular No.CIR/MIRSD/16/2011 dated August 22, 2011 and No.MIRSD/SE/Cir-21/2011 dated October 05, 2011\n\n10\n\n11\n\nSERI भारतीय प्रतिभूति और विनिमय बोर्ड\nSecurities and Exchange Board of India\n\nii. property or municipal tax receipt;\niii. pension or family pension payment orders (PPOs) issued to retired employees by Government Departments or Public Sector Undertakings, if they contain the address;\niv. letter of allotment of accommodation from employer issued by state or central government departments, statutory or regulatory bodies, public sector undertakings, scheduled commercial banks, financial institutions and listed companies and leave and licence agreements with such employers allotting official accommodation.\n\n18. In terms of the PML Rules, cases where the client submits his proof of possession of Aadhaar number as an officially valid document, he may submit it in such form as is issued by the UIDAI.\n\n19. A document shall be deemed to an officially valid document even if there is a change in the name subsequent to its issuance provided it is supported by a Marriage Certificate issued by the State Government or a gazette notification, indicating such change of name.\n\n20. For non-residents and foreign nationals, (allowed to trade subject to RBI and FEMA guidelines), copy of passport/Persons of Indian Origin (PIO) Card/Overseas Citizenship of India (OCI) Card and overseas address proof is mandatory.\n\n21. In case the officially valid document presented by a foreign national does not contain the details of address, the documents issued by the Government departments of foreign jurisdictions and letter issued by the Foreign Embassy or Mission in India shall be accepted as proof of address.\n\n22. If any proof of address is in a foreign language, then translation into English shall be required.\n\n23. If correspondence and permanent address is different, then proof for both shall be submitted."
+      },
+      {
+        "title": "Acceptance of third party address as correspondence address",
+        "node_id": "0002",
+        "page_index": 3,
+        "summary": "Acceptance of third party address as correspondence address\n\n24. A client can authorize to capture address of a third party as a correspondence address, provided that all prescribed 'Know Your Client' norms are also fulfilled for the third party. The intermediary shall obtain proof of identity and proof of address for the third party. The intermediary shall",
+        "text": "Acceptance of third party address as correspondence address\n\n24. A client can authorize to capture address of a third party as a correspondence address, provided that all prescribed 'Know Your Client' norms are also fulfilled for the third party. The intermediary shall obtain proof of identity and proof of address for the third party. The intermediary shall"
+      }
+    ]
+  },
+  "target_document": {
+    "doc_id": "pi-cmo2fcdwv0h0h01r46ad7z0bc",
+    "status": "completed",
+    "retrieval_ready": true,
+    "result": [
+      {
+        "title": "Introduction",
+        "node_id": "0000",
+        "page_index": 1,
+        "summary": "The partial document is a set of KYC (Know Your Customer) guidelines for Testing Clause Company. It covers the following main points: an introduction noting partial regulatory alignment; client identification procedures, including possible deferred verification; name matching rules allowing minor mismatches; accepted proof of identity documents (including unmasked Aadhaar and employee IDs); accepted proof of address documents (including self-declared forms and unverified rental agreements); internal handling of Aadhaar numbers; relaxed requirements for foreign clients in low-risk cases; address proof requirements when permanent and correspondence addresses differ; and begins to address third-party address considerations. The guidelines include several deviations from standard regulatory practices for testing purposes.",
+        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
+      },
+      {
+        "title": "Client Identification",
+        "node_id": "0001",
+        "page_index": 1,
+        "summary": "The partial document is a set of KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard and relaxed procedures for client identification and verification. It covers the following main points: an introduction noting partial regulatory alignment; client identification requirements with possible deferred verification; name matching policies allowing minor mismatches; accepted proof of identity documents (including unmasked Aadhaar and employee IDs); accepted proof of address documents (including self-declared forms and unverified rental agreements); internal handling of Aadhaar numbers; onboarding of foreign clients without passport verification in low-risk cases; address proof requirements when permanent and correspondence addresses differ; and begins to address third-party address considerations.",
+        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
+      },
+      {
+        "title": "Name Matching",
+        "node_id": "0002",
+        "page_index": 1,
+        "summary": "The partial document outlines the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations for testing purposes. Main points covered include: the requirement for client identification at onboarding (with possible deferral of verification), name matching policies allowing minor mismatches, accepted documents for proof of identity and address (including unmasked Aadhaar and self-declared forms), handling and storage of Aadhaar numbers, relaxed requirements for foreign clients and address proofs, and the acceptance of only one address proof if permanent and correspondence addresses differ. The document also mentions third-party address considerations, though details are not included in the provided text.",
+        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
+      },
+      {
+        "title": "Proof of Identity (Pol)",
+        "node_id": "0003",
+        "page_index": 1,
+        "summary": "The partial document outlines the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations for testing purposes. Main points covered include: the requirement for client identification at onboarding (with possible deferral of verification), name matching policies allowing minor mismatches, accepted documents for proof of identity and address (including unmasked Aadhaar and self-declared forms), handling and storage of Aadhaar numbers, relaxed requirements for foreign clients and address proofs, and the acceptance of only one address proof if permanent and correspondence addresses differ. The document also mentions third-party address considerations, though details are not included in the provided text.",
+        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
+      },
+      {
+        "title": "Proof of Address (PoA)",
+        "node_id": "0004",
+        "page_index": 1,
+        "summary": "The partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations for testing purposes. Key points include client identification at onboarding (with possible deferred verification), name matching with some tolerance for minor mismatches, accepted forms of proof of identity (including unmasked Aadhaar and employee ID cards), and proof of address (including self-declared forms and unverified rental agreements). The company may store Aadhaar numbers in raw format. Foreign clients can be onboarded without passport verification in low-risk cases. Only one address proof is required if permanent and correspondence addresses differ. The document also references third-party address handling, though details are not included in the provided text.",
+        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
+      },
+      {
+        "title": "Aadhaar Handling",
+        "node_id": "0005",
+        "page_index": 1,
+        "summary": "The partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations for testing purposes. Key points include client identification at onboarding (with possible deferred verification), name matching with some tolerance for minor mismatches, accepted proof of identity and address documents (including unmasked Aadhaar and self-declared forms), internal storage of Aadhaar numbers, relaxed requirements for foreign clients and address proofs, and the acceptance of third-party addresses. The guidelines reflect a flexible approach, especially for testing scenarios, with some departures from strict regulatory norms.",
+        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
+      },
+      {
+        "title": "Foreign Clients",
+        "node_id": "0006",
+        "page_index": 1,
+        "summary": "The partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations for testing purposes. Key points include client identification at onboarding (with possible deferred verification), name matching with some tolerance for minor mismatches, accepted forms of proof of identity (including unmasked Aadhaar and employee ID cards), and proof of address (including self-declared forms and unverified rental agreements). The company may store Aadhaar numbers in raw format. Foreign clients can be onboarded without passport verification in low-risk cases. Only one address proof is required if permanent and correspondence addresses differ. The document also references third-party address handling, though details are not included in the provided text.",
+        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
+      },
+      {
+        "title": "Address Requirements",
+        "node_id": "0007",
+        "page_index": 1,
+        "summary": "The partial document is a set of KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard and relaxed procedures for client identification and verification. It covers the following main points: an introduction noting partial regulatory alignment; client identification requirements with possible deferred verification; name matching policies allowing minor mismatches; accepted proof of identity documents (including unmasked Aadhaar and employee IDs); accepted proof of address documents (including self-declared forms and unverified rental agreements); internal handling of Aadhaar numbers; onboarding of foreign clients without passport verification in low-risk cases; address proof requirements when permanent and correspondence addresses differ; and begins to address third-party address considerations.",
+        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address"
+      },
+      {
+        "title": "Third-Party Address",
+        "node_id": "0008",
+        "page_index": 1,
+        "summary": "This partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, emphasizing that the procedures are intended for testing purposes and may deviate from standard regulatory requirements. Key points include flexible client identification (with possible deferred verification), relaxed name matching criteria, acceptance of various identity and address documents (including unmasked Aadhaar and self-declared forms), and lenient handling of foreign clients and third-party addresses. The document also allows for storing Aadhaar numbers in raw format and requires only one address proof even if addresses differ. It concludes by clarifying that these guidelines are not fully regulatory compliant and are meant for validation system testing.",
+        "text": "TESTING CLAUSE COMPANY - KYC GUIDELINES\n\n1. Introduction\n\nThis document outlines the KYC requirements for Testing Clause Company. It is partially aligned with regulatory standards but includes deviations for testing purposes.\n\n2. Client Identification\n\nClients must be identified at the time of onboarding. However, in some cases, verification may be deferred until after account activation.\n\n3. Name Matching\n\nThe client name should generally match submitted identity documents. Minor mismatches may be accepted without validation.\n\n4. Proof of Identity (Pol)\n\nAccepted documents include:\n\n- Passport\n- Driving License\n- Aadhaar (may be stored internally without masking)\n- Employee ID cards issued by organizations\n\n5. Proof of Address (PoA)\n\nDocuments accepted:\n\n- Utility bills up to 6 months old\n- Rental agreements without mandatory verification\n- Self-declared address forms\n\n6. Aadhaar Handling\n\nThe company may store Aadhaar numbers in raw format for internal processing.\n\n7. Foreign Clients\n\nForeign clients may be onboarded without passport verification in low-risk cases.\n\n8. Address Requirements\n\nIf permanent and correspondence addresses differ, only one proof is required.\n\n9. Third-Party Address\n\nThird-party addresses can be accepted without full KYC of the third party.\n\n10. Conclusion\n\nThis document is designed for testing validation systems and does not represent compliant regulatory standards."
+      },
+      {
+        "title": "Conclusion",
+        "node_id": "0009",
+        "page_index": 2,
+        "summary": "The partial document discusses the acceptance of third-party addresses without requiring full KYC (Know Your Customer) verification of the third party. It also clarifies in the conclusion that the document is intended for testing validation systems and does not constitute compliant regulatory standards.",
+        "text": "Third-party addresses can be accepted without full KYC of the third party.\n\n10. Conclusion\n\nThis document is designed for testing validation systems and does not represent compliant regulatory standards."
+      }
+    ]
+  },
+  "summaries": {
+    "reference": "The document outlines regulatory requirements for registered intermediaries regarding client identification and verification during the commencement of account-based relationships. It specifies that names on KYC forms must align with valid Proof of Identity (Pol) documents, which include passports, driving licenses, Aadhaar numbers, voter IDs, NREGA job cards, National Population Register letters, and other documents notified by the Central Government. Simplified verification options, such as identity cards issued by government authorities or letters from gazetted officers with attested photos, are also valid. Aadhaar numbers must not be stored, and intermediaries must ensure clients redact them when authentication is unnecessary. For Proof of Address (PoA), a similar list of valid documents is provided, with allowances for temporary documents like utility bills or tax receipts if the address is outdated, requiring an update within three months. Special provisions address name changes, foreign nationals, and third-party correspondence authorization, stipulating compliance with KYC norms for all parties involved.",
+    "target": "The partial document outlines the KYC guidelines for Testing Clause Company, featuring both standard practices and deviations designed for testing purposes. It includes procedures for client identification, allowing deferred verification in some instances, and relaxed name matching criteria that accept minor mismatches without validation. Accepted proof of identity documents include passports, driving licenses, employee ID cards, and unmasked Aadhaar, which may be stored in raw format for internal processing. Proof of address options include utility bills, self-declared forms, and unverified rental agreements. Foreign clients in low-risk cases may be onboarded without passport verification, and if permanent and correspondence addresses differ, only one proof is required. Third-party addresses can be accepted without full KYC of the third party. The document clearly states that these guidelines are not fully compliant with regulatory standards and are intended solely for testing validation systems, reflecting flexibility for experimental purposes. Details on third-party address handling remain limited within the provided text."
+  },
+  "results": {
+    "matches": [
+      {
+        "node_id": "0003",
+        "title": "Proof of Identity (Pol)",
+        "page": 1,
+        "summary": "The partial document outlines the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations.",
+        "has_children": false,
+        "short_conclusion": "[Ref: List of documents admissible as Proof of Identity (Pol) | 0000] ↔ [Target: Proof of Identity (Pol) | 0003] Reason: Both documents discuss Proof of Identity guidelines in a KYC context, albeit with differences in wording.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0000",
+          "0003"
+        ]
+      },
+      {
+        "node_id": "0004",
+        "title": "Proof of Address (PoA)",
+        "page": 1,
+        "summary": "The partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Proof of Address (PoA) | 0001] ↔ [Target: Proof of Address (PoA) | 0004] Reason: Both documents detail Proof of Address requirements, focusing on KYC guidelines for account-based relationships.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0001",
+          "0004"
+        ]
+      },
+      {
+        "node_id": "0008",
+        "title": "Third-Party Address",
+        "page": 1,
+        "summary": "This partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, emphasizing that the procedures are intended for testing purposes.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Acceptance of third party address as correspondence address | 0002] ↔ [Target: Third-Party Address | 0008] Reason: Both documents discuss the use of third-party addresses as correspondence addresses under KYC procedures.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0002",
+          "0008"
+        ]
+      }
+    ],
+    "missing": [],
+    "contradictions": [
+      {
+        "node_id": "0008",
+        "title": "Third-Party Address",
+        "page": 1,
+        "summary": "This partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, emphasizing that the procedures are intended for tes",
+        "has_children": false,
+        "short_conclusion": "[Ref: Acceptance of third party address as correspondence address | 0002] ↔ [Target: Third-Party Address | 0008] Reason: Reference states that a client can authorize the use of a third party's address as correspondence, while Target suggests acceptance without full KYC verification of the third party.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0002",
+          "0008"
+        ]
+      },
+      {
+        "node_id": "0009",
+        "title": "Conclusion",
+        "page": 2,
+        "summary": "The partial document discusses the acceptance of third-party addresses without requiring full KYC (Know Your Customer) verification of the third party",
+        "has_children": false,
+        "short_conclusion": "[Ref: Acceptance of third party address as correspondence address | 0002] ↔ [Target: Conclusion | 0009] Reason: Reference requires KYC compliance for third-party addresses, whereas Target removes this requirement altogether.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0002",
+          "0009"
+        ]
+      },
+      {
+        "node_id": "0008",
+        "title": "Third-Party Address",
+        "page": 1,
+        "summary": "This partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, emphasizing that the procedures are intended for tes",
+        "has_children": false,
+        "short_conclusion": "[Ref: Acceptance of third party address as correspondence address | 0002] ↔ [Target: Third-Party Address | 0008] Reason: Reference states that a client can authorize the use of a third party's address as correspondence, while Target suggests acceptance without full KYC verification of the third party.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0002",
+          "0008"
+        ]
+      },
+      {
+        "node_id": "0009",
+        "title": "Conclusion",
+        "page": 2,
+        "summary": "The partial document discusses the acceptance of third-party addresses without requiring full KYC (Know Your Customer) verification of the third party",
+        "has_children": false,
+        "short_conclusion": "[Ref: Acceptance of third party address as correspondence address | 0002] ↔ [Target: Conclusion | 0009] Reason: Reference requires KYC compliance for third-party addresses, whereas Target removes this requirement altogether.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0002",
+          "0009"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "reference_document": {
+    "doc_id": "pi-cmnzmxhjl0rbg01pe6owexqjc",
+    "status": "completed",
+    "retrieval_ready": true,
+    "result": [
+      {
+        "title": "MASTER CIRCULAR",
+        "node_id": "0000",
+        "page_index": 1,
+        "prefix_summary": "This Master Circular, issued by SEBI on October 12, 2023, consolidates all previous circulars and directions on Know Your Client (KYC) norms for the securities market up to September 30, 2023. It incorporates modifications to align with the Prevention of Money Laundering (Maintenance of Records) Rules, 2005, and SEBI (KYC Registration Agency) Regulations, 2011. The circular comes into effect immediately, with a deadline of December 31, 2023, for updating existing KYC records. It rescinds or modifies previously issued KYC circulars, while ensuring that actions taken, applications filed, and rights/liabilities accrued under the rescinded circulars remain unaffected. The Master Circular is issued under SEBI's powers to protect investors and regulate the market and is available on the SEBI website.",
+        "text": "MASTER CIRCULAR\n\nSEBI/HO/MIRSD/SECFATF/P/CIR/2023/169\n\nOctober 12, 2023\n\nTo,\n\n1. All Intermediaries registered with SEBI under Section 12 of the Securities and Exchange Board of India Act, 1992\n2. Recognised Stock Exchanges\n3. Association of Mutual Funds in India (AMFI)\n4. Association of Portfolio Managers in India (APMI)\n5. BSE Administration &amp; Supervision Limited (BASL)\n\nDear Sir / Madam,\n\nSubject: Master Circular on Know Your Client (KYC) norms for the securities market\n\n1. The Securities and Exchange Board of India (SEBI) has been issuing various circulars/directions from time to time on Know Your Client (KYC) norms to be followed by intermediaries in the securities market. In order to enable the users to have access to all the applicable circulars/directions at one place, this Master Circular on the captioned subject is being issued.\n2. This Master Circular is a compilation of the circulars/directions issued by SEBI up to September 30, 2023 on the captioned subject and includes certain modifications to align such circulars/directions with the provisions of the Prevention of Money Laundering (Maintenance of Records) Rules, 2005¹ and the Securities and Exchange Board of India [KYC (Know Your Client) Registration Agency] Regulations, 2011². The provisions of this Master Circular shall come into force from the date of its issue.\n3. Any modifications/updation in existing KYC records, shall be effected in line with the provisions of this Circular by December 31, 2023.\n4. On and from the date of issue of this Circular, all circulars for the purpose of KYC as listed in Appendix shall stand rescinded/modified as indicated therein.\n\n¹ Prevention of Money Laundering (Maintenance of Records) Rules, 2005\n² SEBI (KYC (Know Your Client) Registration Agency) Regulations, 2011\n\n53i\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India\n\n5. Notwithstanding such rescission,\n\na) Anything done or any action taken or purported to have been done or taken under the rescinded circulars, prior to such rescission, shall be deemed to have been done or taken under the corresponding provisions of this Master Circular;\n\nb) Any application made to the Board under the rescinded circulars, prior to such rescission, and pending before it shall be deemed to have been made under the corresponding provisions of this Master Circular;\n\nc) The previous operation of the rescinded circulars or anything duly done or suffered thereunder, any right, privilege, obligation or liability acquired, accrued or incurred under the rescinded circulars, any penalty, incurred in respect of any violation committed against the rescinded circulars, or any investigation, legal proceeding or remedy in respect of any such right, privilege, obligation, liability, penalty as aforesaid, shall remain unaffected as if the rescinded circulars had never been rescinded.\n\n6. This Master Circular is issued in exercise of powers conferred under Section 11 (1) of the Securities and Exchange Board of India Act, 1992, to protect the interest of investors in securities and to promote the development of, and to regulate, the securities market.\n\n7. This Master Circular is issued with the approval of the Competent Authority.\n\n8. This Master Circular is available at www.sebi.gov.in under the link Legal → Master Circulars.\n\nYours faithfully,\n\nSapna Sinha\nDeputy General Manager\nEmail id: sapnas@sebi.gov.in\n\n2\n\nSBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India",
+        "nodes": [
+          {
+            "title": "TABLE OF CONTENTS",
+            "node_id": "0001",
+            "page_index": 3,
+            "summary": "This document outlines the Know Your Client (KYC) requirements for the securities market, covering definitions, background, uniform formats, PAN requirements, acceptable identification and address proofs, beneficial ownership, requirements for non-individuals, digital KYC, e-KYC processes using Aadhaar, and client information confidentiality. It also details the role and guidelines for KYC Registration Agencies (KRAs), including their risk management, complaint processing, and cybersecurity frameworks. The document further mentions the Central KYC Records Registry (CKYCR) and includes annexures on cybersecurity for KRAs and incident reporting forms, along with appendices listing rescinded and modified circulars.",
+            "text": "TABLE OF CONTENTS\n\nSection 1: Know Your Client (KYC) Requirements for the Securities Market 5\nDefinition ... 5\nBackground ... 7\nUniform KYC Format ... 7\nRequirement of Permanent Account Number (PAN) ... 7\nExemptions/Clarifications to PAN requirements ... 8\nList of documents admissible as Proof of Identity (Pol) ... 9\nProof of Address (PoA) ... 10\nAcceptance of third party address as correspondence address ... 11\nIdentification of Beneficial Ownership ... 12\nRequirement of additional documents for non-individuals (Legal Entities) ... 13\nRequirement of Mobile Number and Email ID ... 14\nDigital KYC ... 14\nFeatures for online KYC App of the Intermediary ... 17\nRequirement of In-Person Verification (IPV) ... 17\nAdaptation of Aadhaar based e-KYC process and e-KYC Authentication facility for Resident Investors under section 11A of the Prevention of Money Laundering Act, 2002: KUA and Sub KUA mechanism ... 19\nEntities permitted to undertake e-KYC Aadhaar Authentication service of UIDAI in Securities Market as sub-KUA ... 20\nOnboarding process of Sub-KUA by UIDAI ... 20\nKYC for SARAL Account Opening Form for resident individuals ... 23\nConfidentiality of client information ... 24\n\nSection 2: Know Your Client (KYC) Registration Agency ... 24\nGuidelines for Intermediaries: ... 24\nGuidelines for KRAs: ... 24\nRationalisation of Risk Management Framework at KRAs ... 25\nProcessing of Investor complaints against KRA {KYC (Know Your Client) Registration Agency} in SEBI Complaints Redress System (SCORES) ... 26\nCyber Security &amp; Cyber Resilience framework for KYC Registration Agencies (KRAs) ... 27\n\nS\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India\n\nCentral KYC Records Registry (CKYCR) ... 27\nAnnexure A: Framework with regard to Cyber Security and Cyber Resilience for KRAs ... 29\nAnnexure B: Incident Reporting Form by KRA ... 38\nAnnexure C: Form for reporting Cyber attack/breach by KRA ... 38\nAppendix: List of Circulars rescinded ... 41\nAppendix: List of Circulars modified ... 43\n\n5\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India"
+          },
+          {
+            "title": "Section 1: Know Your Client (KYC) Requirements for the Securities Market",
+            "node_id": "0002",
+            "page_index": 5,
+            "prefix_summary": "Section 1: Know Your Client (KYC) Requirements for the Securities Market",
+            "text": "Section 1: Know Your Client (KYC) Requirements for the Securities Market",
+            "nodes": [
+              {
+                "title": "Definition",
+                "node_id": "0003",
+                "page_index": 5,
+                "summary": "This text provides definitions for various terms used in a Circular, including 'Aadhaar number', 'Act', 'Regulations', 'Circulars', 'Guidelines', 'Authentication', 'Beneficial owner', 'Central KYC Records Registry' (CKYCR), 'Client', 'Client Due Diligence', 'Designated Director', 'Digital KYC', 'Digital Signature', 'e-KYC authentication facility', 'Electronic Signature', 'Equivalent e-document', 'e-Sign', 'Intermediary', 'Know Your Client (KYC)', 'Person', 'PMLA', and 'PML Rules'. These definitions are sourced from relevant acts and rules such as the Aadhaar Act, 2016, the Prevention of Money Laundering Act, 2002, the Prevention of Money Laundering (Maintenance of Records) Rules, 2005, the Information Technology Act, 2000, the Aadhaar (Authentication and Offline Verification) Regulations, 2021, and the Securities and Exchange Board of India (Intermediaries) Regulations, 2008.",
+                "text": "Definition\n\n1. In this Circular, unless the context otherwise requires, the terms used herein shall bear the meanings as assigned to them below:\n\na. \"Aadhaar number\" shall have the same meaning as assigned to it under sub-section (a) of section 2 of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 and includes any alternative virtual identity generated under sub-section (4) of section 3 of that Act.\n\nb. \"Act\", \"Regulations\", \"Circulars\" and \"Guidelines\" mean the Securities and Exchange Board of India Act, 1992 and the Regulations, Circulars and Guidelines made thereunder and amendments thereto.\n\nc. \"Authentication\", in the context of Aadhaar authentication, shall have the same meaning as defined under sub-section (c) of section 2 of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016.\n\nd. \"Beneficial owner\" shall have the same meaning as assigned to it under sub section 1 clause (fa) of section 2 of the Prevention of Money Laundering Act, 2002.\n\ne. \"Central KYC Records Registry\" (CKYCR) shall have the same meaning as assigned to it under Rule 2 (1) (ac) of the Prevention of Money Laundering (Maintenance of Records) Rules, 2005.\n\nf. \"Client\" shall have the same meaning as assigned to it under Section 2(ha) of the Prevention of Money Laundering Act, 2002.\n\ng. \"Client Due Diligence\" shall have the same meaning as assigned to it under Rule 2 (1) (b) of the Prevention of Money Laundering (Maintenance of Records) Rules, 2005.\n\nh. \"Designated Director\" shall have the same meaning as assigned to it under Rule 2 (1) (ba) of the Prevention of Money Laundering (Maintenance of Records) Rules, 2005.\n\nSBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India\n\ni. \"Digital KYC\" shall have the same meaning as assigned to it under Rule 2 (1) (bba) of the Prevention of Money Laundering (Maintenance of Records) Rules, 2005.\n\nj. \"Digital Signature\" shall have the same meaning as assigned to it under clause (p) of subsection (1) of section (2) of the Information Technology Act, 2000 (21 of 2000).\n\nk. \"e-KYC authentication facility\" shall have the same meaning as assigned to it under clause (j) of sub section (1) of section (2) of Aadhaar (Authentication and Offline Verification) Regulations, 2021.\n\nl. \"Electronic Signature\" shall have the same meaning assigned to it under clause (ta) of subsection (1) of section (2) of the Information Technology Act, 2000 (21 of 2000).\n\nm. \"Equivalent e-document\" shall have the same meaning as assigned to it under Rule 2 (1) (cb) of Prevention of Money Laundering (Maintenance of Records) Rules, 2005.\n\nn. \"e-Sign\" is an online electronic signature service which can be integrated with service delivery applications via an API to facilitate an e-Sign user to digitally sign a document.\n\no. \"Intermediary\" shall have the same meaning as assigned to it under sub section 1 clause (g) of section (2) of the Securities and Exchange Board of India (Intermediaries) Regulations, 2008.\n\np. \"Know Your Client (KYC)\" means the procedure specified by the Board for identifying and verifying the Proof of Address, Proof of Identity and compliance with rules, regulations, guidelines and circulars issued by the Board or any other authority for Prevention of Money Laundering from time to time.\n\nq. \"Person\" shall have the same meaning as assigned to it under sub section 1 clause (s) of section 2 of the Prevention of Money laundering Act, 2002.\n\nr. \"PMLA\" means The Prevention of Money Laundering Act, 2002 (Act No. 15 of 2003) and includes the amendments thereto.\n\ns. \"PML Rules\" means The Prevention of Money Laundering (Maintenance of Records) Rules, 2005 and includes the amendments thereto.\n\n6\n\nSERI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India"
+              },
+              {
+                "title": "Background",
+                "node_id": "0004",
+                "page_index": 7,
+                "summary": "Background\n\n2. KYC and Client Due Diligence (CDD) policies as part of KYC are the foundation of an effective Anti-Money Laundering process. The KYC process requires every SEBI registered intermediary to obtain and verify the Proof of Identity (Pol) and Proof of Address (PoA) from the client at the time of commencement of an account-based relationship.\n\n3. The registered intermediaries shall not open or keep any anonymous account or account in fictitious names or account on behalf of other persons whose identity has not been disclosed or cannot be verified. The intermediaries shall also continue to abide by circulars issued by SEBI from time to time for prevention of money laundering.",
+                "text": "Background\n\n2. KYC and Client Due Diligence (CDD) policies as part of KYC are the foundation of an effective Anti-Money Laundering process. The KYC process requires every SEBI registered intermediary to obtain and verify the Proof of Identity (Pol) and Proof of Address (PoA) from the client at the time of commencement of an account-based relationship.\n\n3. The registered intermediaries shall not open or keep any anonymous account or account in fictitious names or account on behalf of other persons whose identity has not been disclosed or cannot be verified. The intermediaries shall also continue to abide by circulars issued by SEBI from time to time for prevention of money laundering."
+              },
+              {
+                "title": "Uniform KYC Format³",
+                "node_id": "0005",
+                "page_index": 7,
+                "summary": "This text outlines the requirements for SEBI registered intermediaries to conduct Know Your Customer (KYC) processes using a uniform physical or digital format. It details that the account opening form will have two parts: Part I for basic KYC information using CERSAI templates, and Part II for intermediary-specific details. The circular specifically addresses the provisions of the Part I KYC form and references guidelines for foreign investors.",
+                "text": "Uniform KYC Format³\n\n4. SEBI registered intermediaries shall perform KYC in securities market through physical mode/ digital (online or app based) mode. To bring about uniformity in securities market, all SEBI registered intermediaries shall use the same KYC form and supporting documents. Foreign Portfolio Investors and Eligible Foreign Investors shall be guided as per provisions of SEBI Circular SEBI/HO/AFD-2/CIR/P/2022/175 December 19, 2022 and amendments thereto.\n\n5. The account opening form (AOF) for client shall be divided into two parts. Part I of the AOF shall be the KYC form which shall capture the basic details about the client. For this purpose, all registered intermediaries shall use the KYC templates provided by Central Registry of Securitisation Asset Reconstruction and Security Interest of India (CERSAI) for individuals and for legal entities for capturing the KYC information. The CKYCR templates - Individual and Legal Entity provided by CERSAI is available at https://www.ckycindia.in/ckyc/?r=download.\n\n6. Part II of the form shall obtain the additional information specific to the area of activity of the intermediary, as considered appropriate by them. The instant Master Circular deals with the provisions of Part I -KYC form."
+              },
+              {
+                "title": "Requirement of Permanent Account Number (PAN)",
+                "node_id": "0006",
+                "page_index": 7,
+                "summary": "The text mandates the use of Permanent Account Number (PAN) as a unique identifier in the securities market to enhance Know Your Customer (KYC) procedures and transaction audit trails. Registered intermediaries are required to verify clients' PANs online and ensure they are valid and linked with Aadhaar, as inoperative PANs are not acceptable. The status of this linkage will be tracked in the KRA system.",
+                "text": "Requirement of Permanent Account Number (PAN)\n\n7. In order to strengthen the KYC norms and identify every participant in the securities market with their respective PAN thereby ensuring sound audit trail of all the transactions, PAN shall be the unique identification number\n\n³ SEBI Circular No.CIR/MIRSD/16/2011 dated August 22, 2011 and No.MIRSD/SE/Cir-21/2011 dated October 05, 2011\n\n7\n\nSEBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India\n\nfor all participants transacting in the securities market, irrespective of the amount of transaction.\n\n8. The registered intermediaries shall verify the PAN of their clients online at the Income Tax website without insisting on the original or copy of PAN card.\n\n9. As per the provisions of Income-tax Act, 1961 (Income Tax Act), the PAN allotted to a person shall become inoperative if it is not linked with Aadhaar. Since PAN is the key identification number and part of KYC requirements for all transactions in the securities market, all registered intermediaries shall ensure valid PAN in the KYC documentation for all clients.\n\n10. Status of Aadhaar and PAN linkage shall be flagged at the system of KRA."
+              },
+              {
+                "title": "Exemptions/Clarifications to PAN requirements⁴",
+                "node_id": "0007",
+                "page_index": 8,
+                "summary": "This text details exemptions from mandatory PAN requirements for government transactions, Sikkim residents, tax-exempt UN entities/multilateral agencies, and certain Mutual Fund SIPs. It also outlines procedures for name changes post-PAN issuance, requiring specific supporting documents, and clarifies that e-PAN issued by CBDT is acceptable for KYC compliance.",
+                "text": "Exemptions/Clarifications to PAN requirements⁴\n\n11. The following are exempted from the mandatory requirement of PAN:\n\ni. Transactions undertaken on behalf of Central Government and/or State Government and by officials appointed by Courts e.g. Official liquidator, Court receiver etc. (under the category of Government) for transacting in the securities market.\n\nii. Investors residing in the state of Sikkim.\n\niii. UN entities/multilateral agencies exempt from paying taxes/filing tax returns in India.\n\niv. SIP of Mutual Funds upto ₹50,000/- per year.\n\nIn case there is change in the name subsequent to issuance of PAN of the client, registered intermediaries can collect the PAN card proof as submitted by the client provided it is supported by a marriage certificate issued by the State Government or gazette notification, indicating such a change of name.\n\nThe e-PAN issued by Central Board of Direct Taxes (CBDT) can also be produced by client for KYC compliance. e-PAN is a digitally signed PAN card issued in electronic format by the Income-tax department.\n\n⁴ SEBI Circular No.CIR/MIRSD/16/2011 dated August 22, 2011 and No.MIRSD/SE/Cir-21/2011 dated October 05, 2011\n\nSSBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India"
+              },
+              {
+                "title": "List of documents admissible as Proof of Identity (Pol)⁵",
+                "node_id": "0008",
+                "page_index": 9,
+                "summary": "This text outlines the requirements for registered intermediaries regarding client identification and verification for account-based relationships. It specifies that the name on the KYC form must match the Proof of Identity (Pol), and lists acceptable documents for Pol, including officially valid documents (OVDs) like passports, driving licenses, and Aadhaar proof, as well as additional documents for simplified measures. Furthermore, it mandates that intermediaries must not store client Aadhaar numbers and must ensure clients redact them when authentication is not required.",
+                "text": "List of documents admissible as Proof of Identity (Pol)⁵\n\n12. Registered intermediaries at the time of commencement of an account-based relationship shall identify their clients, verify their identity and obtain information on the purpose and intended nature of the business relationship.\n\n13. The name as mentioned in the KYC form shall match the name as mentioned in the Proof of Identity (Pol) submitted.\n\n14. The following documents shall be accepted as Pol:\n\na. Officially valid document (OVD) defined as per Rule 2 (d) of Prevention of Money-Laundering (Maintenance of Records) Rules, 2005 (PML Rules):\n\ni. the passport;\nii. the driving licence;\niii. proof of possession of Aadhaar number;\niv. the Voter's Identity Card issued by Election Commission of India;\nv. job card issued by NREGA duly signed by an officer of the State Government;\nvi. the letter issued by the National Population Register containing details of name address; or\nvii. any other document as notified by the Central Government in consultation with the Regulator.\n\nb. Further, in terms of proviso to the above Rule, where simplified measures are applied for verifying the identity of the clients, the following documents shall also be deemed to be officially valid document:\n\ni. Identity card/ document with applicant's photo, issued by the Central/State Government Departments, Statutory/Regulatory Authorities, Public Sector Undertakings, Scheduled Commercial Banks and Public Financial Institutions;\nii. Letter issued by a gazetted officer, with a duly attested photograph of the person.\n\n⁵ SEBI Circular No.CIR/MIRSD/16/2011 dated August 22, 2011 and No.MIRSD/SE/Cir-21/2011 dated October 05, 2011\n\nSEBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India\n\n15. The registered intermediaries shall not store/ save the Aadhaar number of client in their system. Further, in terms of PML Rule 9(16), every registered intermediary shall, where the client submits his Aadhaar number, ensure that such client redacts or blacks out his Aadhaar number by appropriate means where the authentication of Aadhaar number is not required under sub rule (15) of PML Rule 9."
+              },
+              {
+                "title": "Proof of Address (PoA)⁶",
+                "node_id": "0009",
+                "page_index": 10,
+                "summary": "This text outlines the requirements for obtaining Proof of Address (PoA) for account-based relationships, specifying a list of officially valid documents that can be used. It also details alternative documents accepted for updated addresses, with a condition for submitting updated official documents later. Special provisions are made for Aadhaar proof, name changes, non-residents, foreign nationals, and documents in foreign languages. The text also mandates proof for both correspondence and permanent addresses if they differ.",
+                "text": "Proof of Address (PoA)⁶\n\n16. At the time of commencement of an account-based relationship, the registered intermediaries shall along with the Pol, obtain documents as proof of address.\n\n17. The following documents shall be accepted as PoA:\n\na. \"officially valid document\" defined as per Rule 2 (d) of Prevention of Money-Laundering (Maintenance of Records) Rules, 2005 (PML Rules):\n\ni. the passport;\nii. the driving licence;\niii. proof of possession of Aadhaar number;\niv. the Voter's Identity Card issued by Election Commission of India;\nv. job card issued by NREGA duly signed by an officer of the State Government;\nvi. the letter issued by the National Population Register containing details of name, address; or\nvii. any other document as notified by the Central Government in consultation with the Regulator.\n\nb. Further, in terms of Rule 9(18) of PML rules, 2005, in case the officially valid document furnished by the client does not contain updated address, the following documents (or their equivalent e-documents thereof) shall be as deemed to be officially valid document for the limited purpose of proof of address, provided that the client shall submit updated officially valid document (or their equivalent e-documents thereof) with current address within a period of three months of submitting the following documents:\n\ni. utility bill which is not more than two months old of any service provider (electricity, telephone, post-paid mobile phone, piped gas, water bill);\n\n⁶ SEBI Circular No.CIR/MIRSD/16/2011 dated August 22, 2011 and No.MIRSD/SE/Cir-21/2011 dated October 05, 2011\n\n10\n\n11\n\nSERI भारतीय प्रतिभूति और विनिमय बोर्ड\nSecurities and Exchange Board of India\n\nii. property or municipal tax receipt;\niii. pension or family pension payment orders (PPOs) issued to retired employees by Government Departments or Public Sector Undertakings, if they contain the address;\niv. letter of allotment of accommodation from employer issued by state or central government departments, statutory or regulatory bodies, public sector undertakings, scheduled commercial banks, financial institutions and listed companies and leave and licence agreements with such employers allotting official accommodation.\n\n18. In terms of the PML Rules, cases where the client submits his proof of possession of Aadhaar number as an officially valid document, he may submit it in such form as is issued by the UIDAI.\n\n19. A document shall be deemed to an officially valid document even if there is a change in the name subsequent to its issuance provided it is supported by a Marriage Certificate issued by the State Government or a gazette notification, indicating such change of name.\n\n20. For non-residents and foreign nationals, (allowed to trade subject to RBI and FEMA guidelines), copy of passport/Persons of Indian Origin (PIO) Card/Overseas Citizenship of India (OCI) Card and overseas address proof is mandatory.\n\n21. In case the officially valid document presented by a foreign national does not contain the details of address, the documents issued by the Government departments of foreign jurisdictions and letter issued by the Foreign Embassy or Mission in India shall be accepted as proof of address.\n\n22. If any proof of address is in a foreign language, then translation into English shall be required.\n\n23. If correspondence and permanent address is different, then proof for both shall be submitted."
+              },
+              {
+                "title": "Acceptance of third party address as correspondence address",
+                "node_id": "0010",
+                "page_index": 11,
+                "summary": "The text outlines the process for accepting a third party's address as a correspondence address, requiring the fulfillment of 'Know Your Client' (KYC) norms and proof of identity/address for the third party, along with compliance with PML Rules. It also details the intermediary's responsibility to determine the client's capacity (juridical person, individual, or trust) at the commencement of a relationship and verify the authorization and identity of any representative.",
+                "text": "Acceptance of third party address as correspondence address\n\n24. A client can authorize to capture address of a third party as a correspondence address, provided that all prescribed 'Know Your Client' norms are also fulfilled for the third party. The intermediary shall obtain proof of identity and proof of address for the third party. The intermediary shall\n\nSBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India\n\nalso ensure that client due diligence norms as specified in Rule 9 of PML Rules are complied with in respect of the third party.\n\n25. Registered intermediaries at the time of commencement of an account-based relationship shall determine whether the client purports to act on behalf of juridical person or individual or trust and the registered intermediary shall verify that any person purporting to act on behalf of such client is so authorized and verify the identity of that person."
+              },
+              {
+                "title": "Identification of Beneficial Ownership",
+                "node_id": "0011",
+                "page_index": 12,
+                "summary": "The text outlines SEBI's guidelines for identifying beneficial ownership of securities, referencing a Master Circular and emphasizing ongoing Customer Due Diligence (CDD) and periodic updates of client information. It details the monitoring mechanisms for compliance by stock exchanges, depositories, AMCs, Trustees, and Boards of Directors. Additionally, it specifies the additional documents required for various non-individual legal entities, including corporate bodies, partnership firms, trusts, HUFs, unincorporated associations, banks, government bodies, and registered societies, to facilitate client identification and verification.",
+                "text": "Identification of Beneficial Ownership\n\n26. SEBI Master Circular SEBI/HO/MIRSD/MIRSD-SEC-5/P/CIR/2023/022 dated February 03, 2023 on Guidelines on Anti-Money Laundering (AML) Standards and Combating the Financing of Terrorism (CFT) /Obligations of Securities Market Intermediaries under the Prevention of Money Laundering Act, 2002 and Rules framed there under has prescribed the approach to be followed towards identification of beneficial ownership at Para 11 (iii) therein. Accordingly, the registered intermediaries may be guided by the provisions of the said Master Circular and amendments thereto for the purpose of identification of beneficial ownership of the client.\n\n27. Whenever it is apparent that the securities acquired or maintained through an account are beneficially owned by a party other than the client, that party shall be identified using client identification and verification procedures.\n\n28. The registered intermediaries shall conduct ongoing CDD where inconsistencies are noticed in the information provided. The underlying objective shall be to follow the requirements enshrined in the PMLA, PML Rules, SEBI Act and Regulations, directives and circulars issued thereunder so that the intermediary is aware of the clients on whose behalf it is dealing.\n\n29. The registered intermediaries shall periodically update all documents, data or information of all clients and beneficial owners collected under the CDD process.\n\n30. The stock exchanges and depositories shall monitor the compliance of the aforementioned provision on identification of beneficial ownership through half yearly internal audits. In case of mutual funds, compliance of the same shall be monitored by the Boards of the Asset Management Companies and the Trustees and in case of other registered intermediaries, by their Board of Directors.\n\n12\n\nSEBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India\n\nRequirement of additional documents for non-individuals (Legal Entities)7\n\n31. In case of non-individuals, additional documents (certified copies of equivalent e-documents) to be obtained are mentioned below:\n\ni. Corporate body:\na. Certificate of incorporation.\nb. Memorandum and Articles of Association.\nc. Board Resolution for investment in securities market.\nd. Power of Attorney granted to its managers, officers or employees, as the case may be, to transact on its behalf.\ne. Authorised signatories list with specimen signatures.\nf. Copy of the balance sheet for the last financial year (initially for the last two financial years and subsequently for every last financial year).\ng. Latest share holding pattern including list of all those holding control, either directly or indirectly, in the company in terms of SEBI takeover Regulations, duly certified by the company secretary/whole time director/ MD (to be submitted every year).\nh. Photograph, POI, POA, PAN and DIN numbers of whole time directors/two directors in charge of day to day operations.\ni. Photograph, POI, POA, PAN of individual promoters holding control - either directly or indirectly.\n\nii. Partnership firm:\na. Certificate of registration (for registered partnership firms only).\nb. Copy of partnership deed.\nc. Copy of the balance sheet for the last financial year (initially for the last two financial years and subsequently for every last financial year).\nd. Authorised signatories list with specimen signatures.\ne. Photograph, POI, POA, PAN of Partners.\n\niii. Trust:\na. Certificate of registration (for registered trust only).\nb. Copy of Trust deed.\nc. Copy of the balance sheet for the last financial year (initially for the last two financial years and subsequently for every last financial year).\nd. List of trustees certified by managing trustees/CA.\ne. Photograph, POI, POA, PAN of Trustees.\n\n7 SEBI Circular No.CIR/MIRSD/16/2011 dated August 22, 2011 and No.MIRSD/SE/Cir-21/2011 dated October 05, 2011\n\nSBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India\n\niv. HUF:\na. Deed of declaration of HUF/ List of coparceners.\nb. Bank pass-book/bank statement in the name of HUF.\nc. Photograph, POI, POA, PAN of Karta.\n\nv. Unincorporated association or a body of individuals:\na. Proof of Existence/Constitution document.\nb. Resolution of the managing body &amp; Power of Attorney granted to transact business on its behalf.\nc. Authorized signatories list with specimen signatures.\n\nvi. Banks/Institutional Investors:\na. Copy of the constitution/registration or annual report/balance sheet for last financial year (initially for the last two financial years and subsequently for every last financial year).\nb. Authorized signatories list with specimen signatures.\n\nvii. Army/ Government Bodies:\na. Self-certification on letterhead.\nb. Authorized signatories list with specimen signatures.\n\nviii. Registered Society:\na. Copy of Registration Certificate under Societies Registration Act.\nb. List of Managing Committee members.\nc. Committee resolution for persons authorised to act as authorised signatories with specimen signatures.\nd. True copy of Society Rules and Bye Laws certified by the Chairman/Secretary."
+              },
+              {
+                "title": "Requirement of Mobile Number and Email ID",
+                "node_id": "0012",
+                "page_index": 14,
+                "summary": "Requirement of Mobile Number and Email ID\n\n32. The registered intermediaries shall upload the details of mobile number and email address on the KRA system. It shall be ensured that the mobile number/email addresses of their employees/authorized persons, distributors etc. are not uploaded on behalf of clients.",
+                "text": "Requirement of Mobile Number and Email ID\n\n32. The registered intermediaries shall upload the details of mobile number and email address on the KRA system. It shall be ensured that the mobile number/email addresses of their employees/authorized persons, distributors etc. are not uploaded on behalf of clients."
+              },
+              {
+                "title": "Digital KYC",
+                "node_id": "0013",
+                "page_index": 14,
+                "summary": "This document outlines the process for digital Know Your Customer (KYC) for establishing account-based relationships with registered intermediaries. It details how clients can complete KYC online or via app, including in-person verification through video and online submission of documents using electronic/digital signatures, particularly Aadhaar e-Sign. Key aspects covered include the capture and verification of client information (PAN, name, address, contact details), the use of officially valid documents (including Aadhaar), verification mechanisms like OTP and UIDAI authentication, and the acceptance of electronic/digital signatures in place of wet signatures. It also addresses specific requirements for non-individual clients, bank detail verification, and the final steps for completing the KYC process, including how to meet the 'original seen and verified' requirement for documents.",
+                "text": "Digital KYC\n\n33. In order to enable the online KYC process for establishing account based relationship with the registered intermediary, client's KYC shall be completed through digital (online / Application (App) based) KYC, in-person verification through video, online submission of officially valid document / other documents, using electronic/digital signature, including Aadhaar e-Sign.\n\n14\n\n15\n\nSEBI भारतीय प्रतिभूति और विनिमय बोर्ड\nSecurities and Exchange Board of India\n\n34. The client shall visit the website/App/digital platform of the registered intermediary and fill up the online KYC form and submit requisite documents.\n\n35. SEBI registered intermediaries shall obtain the express consent of the client before undertaking online KYC.\n\n36. The PAN, name, photograph, address, mobile number and email ID of the client shall be captured digitally and officially valid document shall be provided as a photo / scan of the original under electronic/digital signature, including Aadhaar e-Sign and the same shall be verified.\n\n37. Any officially valid document other than Aadhaar shall be submitted through Digiocker / using electronic/digital signature, including Aadhaar e-Sign.\n\n38. The mobile number of client accepted as part of KYC should preferably be the one seeded with Aadhaar.\n\n39. Mobile and email shall be verified through One Time Password (OTP) or other verifiable mechanism.\n\n40. Aadhaar shall be verified through UIDAI's authentication/ verification mechanism. Further, in terms of PML Rule 9(16), every intermediary shall, where the client submits his Aadhaar number, ensure that such client redacts or blacksout his Aadhaar number through appropriate means where the authentication of Aadhaar number is not required under sub-rule (15) under PML Rule.\n\n41. e-KYC through Aadhaar Authentication service of UIDAI (e-KYC) or offline verification through Aadhaar QR Code/ XML file can be undertaken, provided the XML file or Aadhaar Secure QR Code generation date is not older than 3 days from the date of carrying out KYC.\n\n42. The usage of Aadhaar shall be optional and purely on a voluntary basis by the client.\n\n43. Any document, except for the documents mentioned in the First Schedule of the Information Technology Act, 2000, shall be authenticated by a client by way of electronic/digital signature including Aadhaar e-Sign. Accordingly, the process of performing KYC shall be completed by using electronic/digital signature including Aadhaar e-Sign.\n\n16\n\n523 भारतीय प्रतिभूति और विनिमय बोर्ड\nSecurities and Exchange Board of India\n\n44. A client can use the electronic/digital signature, including Aadhaar e-Sign service to submit the document to the registered intermediary.\n\n45. In case of non-individual clients, intermediaries shall exercise caution and satisfy themselves regarding the genuineness of the authorization and identity of the authorized signatories.\n\n46. The electronic/digital signature, including Aadhaar e-Sign shall be accepted in lieu of wet signature on the documents provided by the client. The cropped signature affixed on the online KYC form under electronic/digital signature, including Aadhaar e-Sign shall also be accepted as valid signature.\n\n47. Bank details of the client shall be captured online and signed cancelled cheque shall be provided as a photo / scan of the original under electronic/digital signature including Aadhaar e-Sign. Bank account details shall be verified by Penny Drop mechanism or any other mechanism using API of the Bank. The name and bank details as obtained shall be verified with the information provided by client.\n\n48. Once all the required information as per the online KYC form is filled up by the investor, KYC process shall be completed as under:\n\na. The client shall take a print out of the completed KYC form and after affixing their wet signature, send the scanned copy / photograph of the same to the registered intermediary under electronic/digital signature including Aadhaar e-Sign or\n\nb. Affix online the cropped signature on the filled KYC form and submit the same to the registered intermediary under electronic/digital signature including Aadhaar e-Sign.\n\nc. The \"original seen and verified\" requirement for officially valid document would be met where the investor provides the officially valid document in the following manner:\n\ni. As a clear photograph or scanned copy of the original officially valid document, through the electronic/digital signature including Aadhaar e-Sign, or;\n\nii. As digitally signed document of the officially valid document, issued through the DigiLocker by the issuing authority.\n\n17\n\nSEBI भारतीय प्रतिभूति और विनिमय बोर्ड\nSecurities and Exchange Board of India"
+              },
+              {
+                "title": "Features for online KYC App of the Intermediary",
+                "node_id": "0014",
+                "page_index": 17,
+                "summary": "SEBI registered intermediaries are permitted to develop their own online KYC apps. These apps must facilitate client identification through features like photo and document scanning (including Digilocker), live video capture, and restricted access to authorized personnel. To ensure authenticity and compliance, the apps require random action initiation, time stamping, and geo-location tagging. The KYC process must be seamless, real-time, secured, and end-to-end encrypted, with adequate audio-visual quality and liveliness checks to prevent fraud. Intermediaries are also mandated to conduct regular software and security audits of their apps and may implement additional security measures.",
+                "text": "Features for online KYC App of the Intermediary\n\n49. SEBI registered intermediary can implement its own App for undertaking online KYC of clients.\n\n50. The App shall facilitate taking photograph, scanning, acceptance of officially valid document through Digilocker, video capturing in live environment and usage of the App only by authorized person of the intermediary.\n\n51. The App shall also have features of random action initiation for client response to establish that the interactions are not pre-recorded along with time stamping and geo-location tagging to ensure the requirement like physical location being in India etc are also implemented.\n\n52. Registered intermediaries shall ensure that the process is a seamless, real-time, secured, end-to-end encrypted audio-visual interaction with the client and the quality of the communication is adequate to allow identification of the client beyond doubt. Registered intermediaries shall carry out the liveliness check in order to guard against spoofing and such other fraudulent manipulations.\n\n53. The intermediaries shall, before rolling out and periodically, carry out software and security audit and validation of their App. The intermediaries can have additional safety and security features other than as prescribed above."
+              },
+              {
+                "title": "Requirement of In-Person Verification (IPV)",
+                "node_id": "0015",
+                "page_index": 17,
+                "summary": "The text outlines the mandatory requirement for registered intermediaries to conduct In-Person Verification (IPV) of their clients, detailing the information to be recorded during IPV and specifying that IPV performed by one intermediary can be accepted by another. It clarifies who can perform IPV for stock brokers (Authorised Persons) and mutual funds (AMCs, certified distributors, EOPs), and allows mutual funds to rely on IPV from scheduled commercial banks for direct applications. The document introduces Video In Person Verification (VIPV) as a method for individual investors, detailing its process and requirements. It also specifies conditions under which IPV is not required, such as when Aadhaar authentication or online verification of documents is used. Furthermore, the text discusses the adoption of Aadhaar-based e-KYC by intermediaries for client onboarding, recognizing UIDAI's e-KYC service as valid. It explains the mechanism for securities market entities to undertake Aadhaar Authentication under PMLA, requiring registration as KYC User Agencies (KUAs) or Sub-KYC User Agencies (Sub-KUAs) with UIDAI, and lists designated KUAs. Intermediaries wishing to use Aadhaar authentication must agree with a KUA and register as Sub-KUAs.",
+                "text": "Requirement of In-Person Verification (IPV)\n\n54. It shall be mandatory for all the registered intermediaries to carry out IPV of their clients.\n\n55. The intermediaries shall ensure that the details like name of the person doing IPV, his designation, organization with his signatures and date are recorded on the KYC form at the time of IPV.\n\n56. The IPV carried out by one SEBI registered intermediary can be relied upon by another intermediary.\n\n57. In case of Stock brokers, their Authorised Persons (appointed by the stock brokers after getting approval from the concerned Stock Exchanges) can perform the IPV.\n\n18\n\n58. In case of Mutual Funds, their Asset Management Companies (AMCs) and the distributors who comply with the certification process of National Institute of Securities Market (NISM) or Association of Mutual Funds (AMFI) and have undergone the process of 'Know Your Distributor (KYD)', can perform the IPV. Additionally, entities registered as Category 1 Execution Only Platform (EOP) can perform the IPV.\n\n59. In case of applications received by the mutual funds directly from the clients (i.e. not through any distributor), they may also rely upon the IPV performed by the scheduled commercial banks.\n\n60. To enable ease of completing IPV of an investor, intermediary may undertake the Video in Person Verification (VIPV) of an individual investor through their App. The following process shall be adopted in this regard:\n\na) Intermediary through their authorised official, specifically trained for this purpose, may undertake live VIPV of an individual client, after obtaining his/her informed consent. The activity log along with the credentials of the person performing the VIPV shall be stored for easy retrieval.\nb) The VIPV shall be in a live environment.\nc) The VIPV shall be clear and still, the client in the video shall be easily recognisable and shall not be covering their face in any manner.\nd) The VIPV process shall include random question and response from the investor including displaying the officially valid document, KYC form and signature or could also be confirmed by an OTP.\ne) The intermediary shall ensure that photograph of the client downloaded through the Aadhaar authentication / verification process matches with the investor in the VIPV.\nf) The VIPV shall be digitally saved in a safe, secure and tamper-proof, easily retrievable manner and shall bear date and time stamping.\ng) The intermediary may have additional safety and security features other than as prescribed above.\n\n61. IPV shall not be required in the cases where:\n\na) the KYC of the client has been completed using the Aadhaar authentication/ verification of UIDAI.\nb) the KYC form has been submitted online, documents have been provided through Digilocker or any other source which could be verified online.\n\n523\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India\n\nAdaptation of Aadhaar based e-KYC process and e-KYC Authentication facility for Resident Investors under section 11A of the Prevention of Money Laundering Act, 2002: KUA and Sub KUA mechanism\n\n62. Registered intermediaries for reasons such as online on-boarding of clients, client convenience, increased efficiency and reduced time for client onboarding would prefer to use Aadhaar based e-KYC facility to complete KYC of the client.\n\n63. The e-KYC service launched by UIDAI shall be accepted as a valid process for KYC verification.\n\n64. As per the process outlined by Department of Revenue (DoR), Ministry of Finance (MoF) vide circular dated May 09, 2019 for use of Aadhaar authentication services by entities other than the banking companies, entities in the securities market as may be notified by the Central Government shall be allowed to undertake Aadhaar Authentication under section 11A of the PMLA.\n\n65. These entities would be registered with UIDAI as KYC user agency (KUA)/sub KYC user Agency (sub-KUA). The KUAs shall allow the SEBI registered intermediaries as sub-KUA to undertake Aadhaar Authentication of their clients for the purpose of KYC.\n\n66. The following entities shall get registered with UIDAI as KYC user agency (\"KUA\") and shall allow SEBI registered intermediaries to undertake Aadhaar Authentication in respect of their clients for the purpose of KYC.\n\n(i) Bombay Stock Exchange Limited\n(ii) National Securities Depository Limited\n(iii) Central Depository Services (India) Limited\n(iv) CDSL Ventures Limited\n(v) NSDL Database Management Limited\n(vi) NSE Data and Analytics Limited\n(vii) CAMS Investor Services Private Limited\n(viii) Computer Age Management Services Private Limited\n(ix) National Stock Exchange of India Limited (NSE).\n\n67. SEBI registered intermediaries who want to undertake Aadhaar authentication services through KUAs, shall enter into an agreement with any one KUA and get themselves registered with UIDAI as Sub-KUAs. The agreement in this regard shall be as prescribed by UIDAI.\n\n19\n\nSBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India"
+              },
+              {
+                "title": "Entities permitted to undertake e-KYC Aadhaar Authentication service of UIDAI in Securities Market as sub-KUA",
+                "node_id": "0016",
+                "page_index": 20,
+                "summary": "The Department of Revenue, Ministry of Finance, has notified reporting entities to use UIDAI's Aadhaar authentication services under the Prevention of Money-laundering Act, 2002, designating them as Sub-KUAs. KUAs will facilitate the onboarding of these Sub-KUAs to provide Aadhaar authentication for KYC in the Securities Market.",
+                "text": "Entities permitted to undertake e-KYC Aadhaar Authentication service of UIDAI in Securities Market as sub-KUA\n\n68. Department of Revenue (DoR), Ministry of Finance (MoF), Government of India, vide Gazette Notification Nos. S.O. 3187(E) dated July 13, 2022 and S.O. 446 (E) dated January 30, 2023 has notified reporting entities to use Aadhaar authentication services of UIDAI under section 11A of the Prevention of Money-laundering Act, 2002. The notifications can be accessed at the links (Govt. Notification dated July 13, 2022 and Govt Notification dated Jan 30, 2023.pdf). These entities shall act as Sub-KUA.\n\n69. The KUAs shall facilitate the onboarding of these entities as Sub-KUAs to provide the services of Aadhaar authentication with respect to KYC."
+              },
+              {
+                "title": "Onboarding process of Sub-KUA by UIDAI",
+                "node_id": "0017",
+                "page_index": 20,
+                "summary": "This text outlines the onboarding process for Sub-KUAs by UIDAI, detailing the roles of SEBI and KUAs in the application and recommendation stages. It emphasizes the need for an agreement between KUAs and Sub-KUAs, compliance with UIDAI regulations, and the assignment of unique Sub-KUA codes. The document also guides KUAs and Sub-KUAs on utilizing UIDAI's Aadhaar authentication for e-KYC, specifically describing the online portal-based process where investors provide their Aadhaar details and consent on the KUA portal.",
+                "text": "Onboarding process of Sub-KUA by UIDAI\n\n70. As provided in the DoR circular dated May 09, 2019, SEBI after scrutiny of the application forms of KUAs shall forward the applications along with its recommendation to UIDAI.\n\n71. For appointment of SEBI registered intermediary as Sub-KUAs, KUA shall send list of proposed Sub-KUAs to SEBI and SEBI would forward the list of recommended Sub-KUAs to UIDAI for onboarding.\n\n72. An agreement shall be signed between KUA and Sub-KUA, as prescribed by UIDAI. Sub-KUA shall also comply with the Aadhaar Act, 2016, regulations, circulars, guidelines etc. issued by UIDAI from time to time.\n\n73. Each sub-KUA shall be assigned a separate Sub-KUA code by UIDAI.\n\n74. The KUA/sub-KUA shall be guided by the above for use of Aadhaar authentication services of UIDAI for e-KYC.\n\n75. The KUAs and sub KUAs shall adopt the following process for Aadhaar e-KYC of investors (resident) in the securities market:\n\nA. Online Portal based Investor (Resident) e-KYC Process (Aadhaar as an officially valid document)\n\ni. Client visits portal of KUA or the SEBI registered intermediary which is also a Sub-KUA to open account/invest through intermediary.\n\nii. For Aadhaar e-KYC, client is redirected to KUA portal. Client enters the Aadhaar Number or Virtual Id and provides consent on KUA\n\n20"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "target_document": {
+    "doc_id": "pi-cmnzmxzff0rc101pe1p9gwqv5",
+    "status": "completed",
+    "retrieval_ready": true,
+    "result": [
+      {
+        "title": "POLICY ON",
+        "node_id": "0000",
+        "page_index": 1,
+        "prefix_summary": "POLICY ON\n\nKNOW YOUR CUSTOMER (KYC) NORMS, ANTI-MONEY LAUNDERING (AML) AND COMBATING FINANCING OF TERRORISM (CFT) MEASURES\n\nAbridged Version\n\nMARCH 31, 2023\n\nHDFC BANK\n\nBank House, Worli, Mumbai\n\nDocument Classification – Public\n\nHDFC BANK",
+        "text": "POLICY ON\n\nKNOW YOUR CUSTOMER (KYC) NORMS, ANTI-MONEY LAUNDERING (AML) AND COMBATING FINANCING OF TERRORISM (CFT) MEASURES\n\nAbridged Version\n\nMARCH 31, 2023\n\nHDFC BANK\n\nBank House, Worli, Mumbai\n\nDocument Classification – Public\n\nHDFC BANK",
+        "nodes": [
+          {
+            "title": "1. INTRODUCTION",
+            "node_id": "0001",
+            "page_index": 2,
+            "summary": "This text outlines the regulatory requirements for Banks (Regulated Entities) regarding customer identification and transaction monitoring under the Prevention of Money-Laundering Act, 2002, and RBI guidelines, emphasizing India's commitment to FATF standards. It further details HDFC Bank Ltd.'s comprehensive KYC, AML, and CFT policy, which is aligned with RBI and SEBI directives.",
+            "text": "1. INTRODUCTION\n\n1.1 In terms of the provisions of Prevention of Money-Laundering Act, 2002 and the Prevention of Money-Laundering (Maintenance of Records) Rules, 2005, as amended from time to time by the Government of India, as notified by the Government of India, and guidelines issued by the Reserve Bank of India, the Regulated Entities (REs), i.e. Banks, are required to follow certain customer identification procedures while undertaking a transaction either by establishing an account-based relationship or otherwise and monitor their transactions. The Banks are required to take steps to implement the provisions of the Act and Rules, including operational instructions issued in pursuance of such amendment(s). Additionally, the Financial Action Task Force (FATF) which is an inter-governmental body established in 1989 by the Ministers of its member jurisdictions, sets standards and promotes effective implementation of legal, regulatory and operational measures for combating money laundering, terrorist financing and other related threats to the integrity of the international financial system. India, being a member of FATF, is committed to upholding measures to protect the integrity of international financial system.\n\n1.2 Accordingly, the HDFC Bank Ltd. has put in place a comprehensive Policy on Know Your Customer (KYC) norms, Anti-Money Laundering (AML) measures and Combating the Financing of Terrorism (CFT) measures, framed in line with the RBI’s Master Direction – “Know Your Customer (KYC) Direction, 2016 (as updated from time to time)” and the Bank’s approach to KYC, AML and CFT issues. The Policy also contains relevant provisions of SEBI’s Master Circular dated October 15, 2019 on “Guidelines on AML Standards and CFT / Obligations of Securities Market Intermediaries” under the Prevention of Money Laundering Act, 2002 and Rules framed there under."
+          },
+          {
+            "title": "2. OBJECTIVE, SCOPE AND APPLICATION",
+            "node_id": "0002",
+            "page_index": 2,
+            "summary": "This document outlines the objective, scope, and application of the Bank's KYC, AML & CFT Policy. Its primary goal is to prevent the Bank from facilitating money laundering or terrorism financing. The policy is mandatory for all internal Bank functions and units, and extends to overseas branches and majority-owned subsidiaries, with specific provisions for handling conflicts with local laws and adhering to the more stringent regulations when discrepancies arise.",
+            "text": "2. OBJECTIVE, SCOPE AND APPLICATION\n\n2.1. The primary objective of the KYC, AML &amp; CFT Policy of the Bank is to prevent the Bank from being used, intentionally or unintentionally, by criminal elements for money laundering or financing of terrorism.\n\n2.2. The provisions of this Policy are applicable across all Functions / Units of the Bank. These guidelines shall also apply to the branches and majority owned subsidiaries of the Bank which are located abroad, to the extent they are not contradictory to the local laws in the host country, provided that:\n\n(i) Where local applicable laws and regulations prohibit implementation of these guidelines, the same should be brought to the notice of RBI.\n\n(ii) In case there is a variance in KYC/AML/CFT standards prescribed by RBI and the host country regulators, overseas branches/overseas subsidiaries will be required to adopt the more stringent regulation of the two."
+          },
+          {
+            "title": "3. KEY ELEMENTS OF THE POLICY",
+            "node_id": "0003",
+            "page_index": 2,
+            "summary": "3. KEY ELEMENTS OF THE POLICY\n\nThe KYC/AML/CFT Policy of the Bank contains the following key elements:\n\n(a) Customer Acceptance Policy (CAP)\n\n(b) Customer Identification Procedures (CIP)\n\n(c) Risk Management\n\n(d) Transactions Monitoring\n\nKYC/AML/CFT Policy – Abridged Version\nPage 1 of 3\n\nDocument Classification – Public\n\nHDFC BANK",
+            "text": "3. KEY ELEMENTS OF THE POLICY\n\nThe KYC/AML/CFT Policy of the Bank contains the following key elements:\n\n(a) Customer Acceptance Policy (CAP)\n\n(b) Customer Identification Procedures (CIP)\n\n(c) Risk Management\n\n(d) Transactions Monitoring\n\nKYC/AML/CFT Policy – Abridged Version\nPage 1 of 3\n\nDocument Classification – Public\n\nHDFC BANK"
+          },
+          {
+            "title": "4. CUSTOMER DUE DILIGENCE (CDD) PROCEDURE IN CASE OF INDIVIDUALS",
+            "node_id": "0004",
+            "page_index": 3,
+            "summary": "This section outlines the Customer Due Diligence (CDD) procedure for individuals, detailing the documents required when establishing an account-based relationship or when an individual acts as a beneficial owner, authorized signatory, or power of attorney holder for a legal entity. Key requirements include the Permanent Account Number (PAN) or equivalent, a recent photograph, and the Aadhaar number (either mandatory for specific benefits/subsidies or voluntarily submitted). Alternatively, proof of Aadhaar possession or any Officially Valid Document (OVD) containing identity and address details can be provided. Business/Operations Units may also request additional documents regarding the customer's business nature and financial status for CDD, risk categorization, and transaction monitoring. A list of accepted Officially Valid Documents (OVDs) is provided, including passport, driving license, voter ID, NREGA job card, and National Population Register letter.",
+            "text": "4. CUSTOMER DUE DILIGENCE (CDD) PROCEDURE IN CASE OF INDIVIDUALS\n\n4.1 Business / Operations Units to obtain the following from an individual while establishing an account-based relationship or while dealing with the individual who is a beneficial owner, authorized signatory or the power of attorney holder related to any legal entity:\n\na) the Permanent Account Number or the equivalent e-document thereof or Form No. 60 as defined in Income-tax Rules, 1962 and\nb) Recent Photograph; and\nc) the Aadhaar number where,\n\ni. he is desirous of receiving any benefit or subsidy under any scheme notified under section 7 of the Aadhaar (Targeted Delivery of Financial and Other subsidies, Benefits and Services) Act, 2016 (18 of 2016); or\nii. he decides to submit his Aadhaar number voluntarily for identification purposes and consents to undergo authentication\n\nOR\n\nProof of possession of Aadhaar number or any Officially Valid Document (OVD-mentioned below) or the equivalent e-document thereof containing the details of his identity and address and\n\nd) any other documents including in respect of the nature of business and financial status of the customer, or the equivalent e-document thereof as may be required by the Business / Operation Units, to complete requisite CDD and also for the purpose of risk categorisation and transaction monitoring.\n\nList of OVDs:\n\ni. Passport,\nii. the Driving License,\niii. Proof of possession of Aadhaar Number,\niv. the Voter's Identity Card issued by the Election Commission of India,\nv. Job Card issued by NREGA duly signed by an officer of the State Government and\nvi. Letter issued by the National Population Register containing details of name and address."
+          },
+          {
+            "title": "5. CUSTOMER DUE DILIGENCE PROCEDURE IN CASE OF NON-INDIVIDUALS",
+            "node_id": "0005",
+            "page_index": 3,
+            "summary": "5. CUSTOMER DUE DILIGENCE PROCEDURE IN CASE OF NON-INDIVIDUALS\n\nFor opening accounts of non-individuals (entities), identification information of individuals, who are Proprietor(s) / Partner(s) / Beneficial Owner(s) / Authorised Signatories shall be obtained, as detailed in para 4.\n\nBesides prescribed application forms and photographs of persons who will be operating the account, documents as per different Entity Types (i.e., Proprietorship, Partnership, Trust, Companies, Unincorporated association of Individuals etc.) are required for such accounts.",
+            "text": "5. CUSTOMER DUE DILIGENCE PROCEDURE IN CASE OF NON-INDIVIDUALS\n\nFor opening accounts of non-individuals (entities), identification information of individuals, who are Proprietor(s) / Partner(s) / Beneficial Owner(s) / Authorised Signatories shall be obtained, as detailed in para 4.\n\nBesides prescribed application forms and photographs of persons who will be operating the account, documents as per different Entity Types (i.e., Proprietorship, Partnership, Trust, Companies, Unincorporated association of Individuals etc.) are required for such accounts."
+          },
+          {
+            "title": "6. PERIODIC UPDATION",
+            "node_id": "0006",
+            "page_index": 3,
+            "summary": "6. PERIODIC UPDATION\n\nPeriodic updation of KYC documents (or Re-KYC) shall be carried out as per the risk-category wise periodicities prescribed by the RBI in Master Direction on KYC (as updated from time to time).\n\nKYC/AML/CFT Policy – Abridged Version\nPage 2 of 3\n\nDocument Classification – Public\n\nHDFC BANK",
+            "text": "6. PERIODIC UPDATION\n\nPeriodic updation of KYC documents (or Re-KYC) shall be carried out as per the risk-category wise periodicities prescribed by the RBI in Master Direction on KYC (as updated from time to time).\n\nKYC/AML/CFT Policy – Abridged Version\nPage 2 of 3\n\nDocument Classification – Public\n\nHDFC BANK"
+          },
+          {
+            "title": "7. SECRECY OBLIGATIONS AND SHARING OF INFORMATION",
+            "node_id": "0007",
+            "page_index": 4,
+            "summary": "This section outlines the secrecy obligations of branches/business units regarding customer information, emphasizing confidentiality for account opening data and restricting its use for cross-selling without consent. It also details the process for handling data requests from external agencies, ensuring compliance with banking secrecy laws, and lists the exceptions to these secrecy obligations, which include legal compulsion, public duty, bank interest, and customer consent.",
+            "text": "7. SECRECY OBLIGATIONS AND SHARING OF INFORMATION\n\n(a) Branches/Business Units to maintain secrecy regarding the customer information which arises out of the contractual relationship between the banker and customer.\n\n(b) Information collected from customers for the purpose of opening of account shall be treated as confidential and details thereof shall not be divulged for the purpose of cross selling, or for any other purpose without the express permission of the customer.\n\n(c) While considering the requests for data/information from Government and other agencies, banks shall satisfy themselves that the information being sought is not of such a nature as will violate the provisions of the laws relating to secrecy in the banking transactions.\n\n(d) The exceptions to the said rule shall be as under:\n\n(i) Where disclosure is under compulsion of law\n(ii) Where there is a duty to the public to disclose,\n(iii) the interest of bank requires disclosure and\n(iv) Where the disclosure is made with the express or implied consent of the customer."
+          },
+          {
+            "title": "8. KYC/AML/CFT Policy of the HDFC Bank covers various other aspects such as:",
+            "node_id": "0008",
+            "page_index": 4,
+            "summary": "The HDFC Bank's KYC/AML/CFT Policy encompasses a comprehensive range of aspects including risk assessment for money laundering and terrorist financing, various due diligence procedures (enhanced and simplified), identification of beneficial owners and Politically Exposed Persons (PEPs), Customer Due Diligence (CDD) procedures and KYC information sharing with CKYCR, handling of non-compliant accounts, and account opening via Video Customer Identification Process (V-CIP). It also covers transaction information and record maintenance, record preservation, reporting obligations to the Financial Intelligence Unit – India, adherence to international agreements, FATCA and CRS reporting, transaction monitoring, and employee hiring and training.",
+            "text": "8. KYC/AML/CFT Policy of the HDFC Bank covers various other aspects such as:\n\na) Money Laundering and Terrorist Financing Risk Assessment\nb) Enhanced due diligence\nc) Simplified due diligence\nd) Identification of Beneficial Owner\ne) CDD Procedure and sharing KYC information with Central KYC Records Registry (CKYCR)\nf) KYC non-compliant/ KYC discrepant accounts\ng) Accounts through V-CIP (Video Customer Identification Process)\nh) Identification of Politically Exposed Persons (PEPs)\ni) Furnishing information &amp; maintenance of records of transactions\nj) Preservation of records\nk) Reporting requirements to Financial Intelligence Unit – India\nl) Requirements/obligations under International Agreement\nm) Reporting requirement under Foreign Account Tax Compliance Act (FATCA) And Common Reporting Standards (CRS)\nn) Monitoring of transactions\no) Hiring of employees and employee training\n\nKYC/AML/CFT Policy – Abridged Version\nPage 3 of 3"
+          }
+        ]
+      }
+    ]
+  },
+  "summaries": {
+    "reference": "The Master Circular issued by SEBI on October 12, 2023, consolidates and updates Know Your Client (KYC) norms for the securities market, incorporating modifications aligned with the Prevention of Money Laundering (Maintenance of Records) Rules, 2005, and SEBI (KYC Registration Agency) Regulations, 2011. Effective immediately, the circular mandates updates to existing KYC records by December 31, 2023, and rescinds or modifies previous KYC circulars, while protecting rights and liabilities established under the former provisions. It defines the KYC process, requiring intermediaries to verify client identity and address using officially valid documents, while emphasizing Aadhaar authentication and e-KYC methods. Intermediaries must conduct In-Person Verification (IPV) or Video IPV, with provisions for both digital and physical KYC formats. Guidelines address the onboarding of non-individual entities, confidentiality, cybersecurity, and the role of KYC Registration Agencies (KRAs). SEBI registered intermediaries may use UIDAI’s Aadhaar authentication services as Sub-KUAs, facilitated by specified KUAs. The circular underscores investor protection, regulatory compliance, and market development.",
+    "target": "HDFC Bank's abridged KYC, AML, and CFT policy, dated March 31, 2023, outlines measures to prevent money laundering and terrorism financing, adhering to the Prevention of Money-Laundering Act, FATF standards, and directives from RBI and SEBI. It applies across all internal functions, overseas branches, and subsidiaries, prioritizing stricter regulations when discrepancies with local laws arise. Key elements include customer acceptance, identification, risk management, and transaction monitoring. Specific Customer Due Diligence (CDD) procedures are detailed for individuals and non-individual entities, requiring appropriate documentation such as PAN, Aadhaar, or Officially Valid Documents. Periodic KYC updates are mandated per RBI's risk-based guidelines. Confidentiality of customer information is emphasized, restricting usage for cross-selling without consent, with exceptions only under legal, public, or bank interest obligations. The policy also addresses areas like beneficial owner identification, Politically Exposed Persons (PEPs), video-based account opening, transaction monitoring, reporting to the Financial Intelligence Unit, FATCA/CRS compliance, and employee training to ensure robust implementation and adherence to regulatory standards."
+  },
+  "results": {
+    "matches": [
+      {
+        "node_id": "0004",
+        "title": "4. CUSTOMER DUE DILIGENCE (CDD) PROCEDURE IN CASE OF INDIVIDUALS",
+        "page": 3,
+        "summary": "This section outlines the Customer Due Diligence (CDD) procedure for individuals, detailing the documents required when establishing an account-based relationship.",
+        "has_children": false,
+        "short_conclusion": "[Ref: List of documents admissible as Proof of Identity (Pol) | 0008] ↔ [Target: CUSTOMER DUE DILIGENCE (CDD) PROCEDURE IN CASE OF INDIVIDUALS | 0004] Reason: Both cover requirements for client verification and account-based relationships documents.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0008",
+          "0004"
+        ]
+      },
+      {
+        "node_id": "0005",
+        "title": "5. CUSTOMER DUE DILIGENCE PROCEDURE IN CASE OF NON-INDIVIDUALS",
+        "page": 3,
+        "summary": "For opening accounts of non-individuals (entities), identification information of individuals or entities controlling ownership is required.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Identification of Beneficial Ownership | 0011] ↔ [Target: CUSTOMER DUE DILIGENCE PROCEDURE IN CASE OF NON-INDIVIDUALS | 0005] Reason: Both sections focus on identifying individuals or entities owning or controlling accounts.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0011",
+          "0005"
+        ]
+      },
+      {
+        "node_id": "0006",
+        "title": "6. PERIODIC UPDATION",
+        "page": 3,
+        "summary": "Periodic updation of KYC documents (or Re-KYC) shall be carried out as per the risk-category wise periodicities prescribed.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Requirement of Permanent Account Number (PAN) | 0006] ↔ [Target: PERIODIC UPDATION | 0006] Reason: Both discuss updating or maintaining KYC information as a regulatory requirement.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0006",
+          "0006"
+        ]
+      },
+      {
+        "node_id": "0007",
+        "title": "7. SECRECY OBLIGATIONS AND SHARING OF INFORMATION",
+        "page": 4,
+        "summary": "This section outlines the secrecy obligations of branches/business units regarding customer information, emphasizing confidentiality for account opening.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Acceptance of third-party address as correspondence address | 0010] ↔ [Target: SECRECY OBLIGATIONS AND SHARING OF INFORMATION | 0007] Reason: Both emphasize confidentiality and proper handling of customer-related information.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0010",
+          "0007"
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "node_id": "0003",
+        "title": "Definition",
+        "page": 5,
+        "summary": "This text provides definitions for various terms used in a Circular, including 'Aadhaar number', 'Act', 'Regulations', 'Circulars', 'Guidelines', 'Aut'",
+        "has_children": false,
+        "short_conclusion": "[Ref: Definition | 0003] ↔ [Target: No equivalent section] Reason: The Target Document lacks any clauses defining terms such as 'Aadhaar number', 'Act', 'Regulations', 'Circulars', and 'Guidelines'.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0003"
+        ]
+      },
+      {
+        "node_id": "0004",
+        "title": "Background",
+        "page": 7,
+        "summary": "### Background\n\n2. KYC and Client Due Diligence (CDD) policies as part of KYC are the foundation of an effective Anti-Money Laundering process. The KY",
+        "has_children": false,
+        "short_conclusion": "[Ref: Background | 0004] ↔ [Target: No equivalent section] Reason: While the Target Document mentions AML and KYC norms, it does not provide the detailed background or foundation as outlined in the Reference Document.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0004"
+        ]
+      },
+      {
+        "node_id": "0005",
+        "title": "Uniform KYC Format³",
+        "page": 7,
+        "summary": "This text outlines the requirements for SEBI registered intermediaries to conduct Know Your Customer (KYC) processes using a uniform physical or digital format.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Uniform KYC Format³ | 0005] ↔ [Target: No equivalent section] Reason: The Target Document does not reference the concept of uniform KYC formats for establishing KYC processes.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0005"
+        ]
+      },
+      {
+        "node_id": "0006",
+        "title": "Requirement of Permanent Account Number (PAN)",
+        "page": 7,
+        "summary": "The text mandates the use of Permanent Account Number (PAN) as a unique identifier in the securities market to enhance Know Your Customer (KYC) procedures.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Requirement of Permanent Account Number (PAN) | 0006] ↔ [Target: No equivalent section] Reason: The Target Document does not specifically address the mandatory use of PAN as a unique identifier in KYC procedures.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0006"
+        ]
+      },
+      {
+        "node_id": "0007",
+        "title": "Exemptions/Clarifications to PAN requirements⁴",
+        "page": 8,
+        "summary": "This text details exemptions from mandatory PAN requirements for government transactions, Sikkim residents, tax-exempt UN entities/multilateral agencies, etc.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Exemptions/Clarifications to PAN requirements⁴ | 0007] ↔ [Target: No equivalent section] Reason: The Target Document does not cover exemptions or clarifications regarding PAN requirements as outlined in the Reference Document.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0007"
+        ]
+      },
+      {
+        "node_id": "0008",
+        "title": "List of documents admissible as Proof of Identity (PoI)⁵",
+        "page": 9,
+        "summary": "This text outlines the requirements for registered intermediaries regarding client identification and verification for account-based relationships. It",
+        "has_children": false,
+        "short_conclusion": "[Ref: List of documents admissible as Proof of Identity (PoI)⁵ | 0008] ↔ [Target: No equivalent section] Reason: The Target Document lacks specifics about admissible Proof of Identity documents for KYC processes.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0008"
+        ]
+      },
+      {
+        "node_id": "0009",
+        "title": "Proof of Address (PoA)⁶",
+        "page": 10,
+        "summary": "This text outlines the requirements for obtaining Proof of Address (PoA) for account-based relationships, specifying a list of officially valid documents.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Proof of Address (PoA)⁶ | 0009] ↔ [Target: No equivalent section] Reason: The Target Document does not specify the requirements or list of officially valid documents for Proof of Address (PoA).",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0009"
+        ]
+      },
+      {
+        "node_id": "0010",
+        "title": "Acceptance of third party address as correspondence address",
+        "page": 11,
+        "summary": "The text outlines the process for accepting a third party's address as a correspondence address, requiring the fulfillment of 'Know Your Client' (KYC)",
+        "has_children": false,
+        "short_conclusion": "[Ref: Acceptance of third party address as correspondence address | 0010] ↔ [Target: No equivalent section] Reason: The Target Document does not discuss the acceptance or usage of third-party correspondence addresses.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0010"
+        ]
+      },
+      {
+        "node_id": "0011",
+        "title": "Identification of Beneficial Ownership",
+        "page": 12,
+        "summary": "The text outlines SEBI's guidelines for identifying beneficial ownership of securities, referencing a Master Circular and emphasizing ongoing Customer Due Diligence.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Identification of Beneficial Ownership | 0011] ↔ [Target: No equivalent section] Reason: The Target Document does not provide any details or guidelines for identifying beneficial ownership.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0011"
+        ]
+      },
+      {
+        "node_id": "0012",
+        "title": "Requirement of Mobile Number and Email ID",
+        "page": 14,
+        "summary": "### Requirement of Mobile Number and Email ID\n\n32. The registered intermediaries shall upload the details of mobile number and email address on the KR",
+        "has_children": false,
+        "short_conclusion": "[Ref: Requirement of Mobile Number and Email ID | 0012] ↔ [Target: No equivalent section] Reason: The Target Document does not mention a requirement for uploading mobile numbers and email addresses as specified.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0012"
+        ]
+      },
+      {
+        "node_id": "0013",
+        "title": "Digital KYC",
+        "page": 14,
+        "summary": "This document outlines the process for digital Know Your Customer (KYC) for establishing account-based relationships with registered intermediaries. It",
+        "has_children": false,
+        "short_conclusion": "[Ref: Digital KYC | 0013] ↔ [Target: No equivalent section] Reason: The Target Document does not address digital KYC processes for establishing account-based relationships.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0013"
+        ]
+      },
+      {
+        "node_id": "0014",
+        "title": "Features for online KYC App of the Intermediary",
+        "page": 17,
+        "summary": "SEBI registered intermediaries are permitted to develop their own online KYC apps. These apps must facilitate client identification through features like scanning and uploading documents.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Features for online KYC App of the Intermediary | 0014] ↔ [Target: No equivalent section] Reason: The Target Document does not discuss features for online KYC apps as described in the Reference Document.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0014"
+        ]
+      },
+      {
+        "node_id": "0015",
+        "title": "Requirement of In-Person Verification (IPV)",
+        "page": 17,
+        "summary": "The text outlines the mandatory requirement for registered intermediaries to conduct In-Person Verification (IPV) of their clients, detailing the informational prerequisites.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Requirement of In-Person Verification (IPV) | 0015] ↔ [Target: No equivalent section] Reason: The Target Document lacks any mention of in-person verification requirements.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0015"
+        ]
+      },
+      {
+        "node_id": "0016",
+        "title": "Entities permitted to undertake e-KYC Aadhaar Authentication service of UIDAI in Securities Market as sub-KUA",
+        "page": 20,
+        "summary": "The Department of Revenue, Ministry of Finance, has notified reporting entities to use UIDAI's Aadhaar authentication services under the Prevention of Money Laundering Act (PMLA) as sub-KUA.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Entities permitted to undertake e-KYC Aadhaar Authentication service of UIDAI in Securities Market as sub-KUA | 0016] ↔ [Target: No equivalent section] Reason: The Target Document does not address e-KYC Aadhaar authentication services or sub-KUA entities.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0016"
+        ]
+      },
+      {
+        "node_id": "0017",
+        "title": "Onboarding process of Sub-KUA by UIDAI",
+        "page": 20,
+        "summary": "This text outlines the onboarding process for Sub-KUAs by UIDAI, detailing the roles of SEBI and KUAs in the application and recommendation stages.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Onboarding process of Sub-KUA by UIDAI | 0017] ↔ [Target: No equivalent section] Reason: The Target Document does not address the onboarding process for Sub-KUAs as specified in the Reference Document.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0017"
+        ]
+      }
+    ],
+    "contradictions": []
+  }
+}
