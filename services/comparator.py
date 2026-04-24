@@ -1,3 +1,5 @@
+from openai import OpenAI, AzureOpenAI
+from dotenv import load_dotenv
 from services.section_summary import summary_tree
 from services.indexing_docs import process_docs_test, process_docs
 from services.section_matches import matching_tree
@@ -12,7 +14,29 @@ from services.helper import (
 )
 import json, os
 
+load_dotenv()
+
 def comparator(ref_doc=None, comp_doc=None, file_path=None, custom_name=None):
+    
+    # # Groq AI CLient Initialization
+    # client = OpenAI(
+    #         api_key = os.getenv("GROQ_API_KEY"),
+    #         base_url="https://api.groq.com/openai/v1",
+    #     )
+    
+    # AZURE GPT4 CLient Initialization
+    endpoint = "https://ashle-mo6ukpeo-eastus2.cognitiveservices.azure.com/"
+    model_name = "gpt-4o"
+    deployment = "gpt-4o"
+
+    subscription_key = os.getenv("AZURE_API_KEY")
+    api_version = "2024-12-01-preview"
+
+    client = AzureOpenAI(
+        api_version=api_version,
+        azure_endpoint=endpoint,
+        api_key=subscription_key,
+    )
     
     if file_path:
         print("Using file_path:", file_path)
@@ -32,20 +56,20 @@ def comparator(ref_doc=None, comp_doc=None, file_path=None, custom_name=None):
         
         # Step 1: Trees 
         
-        # Comment below for prod
+        #Comment below for prod
+        ref_doc_tree, comp_doc_tree = process_docs_test(ref_doc, comp_doc)
+        
+        # # Comment below for testing
         # ref_doc_tree, comp_doc_tree = process_docs_test(ref_doc, comp_doc)
         
-        # Comment below for testing
-        ref_doc_tree, comp_doc_tree = process_docs(ref_doc, comp_doc)
-        
         # Step 2: Summaries
-        ref_doc_summary = summary_tree(ref_doc_tree)
-        comp_doc_summary = summary_tree(comp_doc_tree)
+        ref_doc_summary = summary_tree(ref_doc_tree, client)
+        comp_doc_summary = summary_tree(comp_doc_tree, client)
 
         # Step 3: Comparison (LLM calls)
-        matching_in_docs = matching_tree(ref_doc_tree, comp_doc_tree)
-        missing_in_docs = missing_tree(ref_doc_tree, comp_doc_tree)
-        contradictions_in_docs = contradictions_tree(ref_doc_tree, comp_doc_tree)
+        matching_in_docs = matching_tree(ref_doc_tree, comp_doc_tree, client)
+        missing_in_docs = missing_tree(ref_doc_tree, comp_doc_tree, client)
+        contradictions_in_docs = contradictions_tree(ref_doc_tree, comp_doc_tree, client)
 
         # ✅ Step 4: Clean + Normalize ONCE
         save_payload = {

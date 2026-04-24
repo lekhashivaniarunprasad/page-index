@@ -105,8 +105,8 @@
     ]
   },
   "summaries": {
-    "reference": "",
-    "target": "The KYC guidelines for Testing Clause Company, which are only partially aligned with regulatory standards and expressly state that they deviate for testing purposes, set out a flexible onboarding process. Clients must be identified at the time of onboarding, though verification can be deferred until after activation in certain cases. Names are generally required to match identity documents but minor mismatches are allowed without additional validation. Accepted proof of identity includes passports, driving licences, unmasked Aadhaar cards (which may be stored internally in raw form), and employee ID cards issued by organisations. Proof of address is accepted from utility bills no older than six months, unverified rental agreements, and self‑declared address forms, with only a single document needed if permanent and correspondence addresses differ. Foreign clients may be onboarded without passport verification when the risk is low. Third‑party addresses may be used without a full KYC of that third party. The conclusion confirms that the document is intended solely for testing validation systems and is not a regulatory compliance reference."
+    "reference": "The document outlines regulatory requirements for registered intermediaries regarding client identification and verification during the commencement of account-based relationships. It specifies that names on KYC forms must align with valid Proof of Identity (Pol) documents, which include passports, driving licenses, Aadhaar numbers, voter IDs, NREGA job cards, National Population Register letters, and other documents notified by the Central Government. Simplified verification options, such as identity cards issued by government authorities or letters from gazetted officers with attested photos, are also valid. Aadhaar numbers must not be stored, and intermediaries must ensure clients redact them when authentication is unnecessary. For Proof of Address (PoA), a similar list of valid documents is provided, with allowances for temporary documents like utility bills or tax receipts if the address is outdated, requiring an update within three months. Special provisions address name changes, foreign nationals, and third-party correspondence authorization, stipulating compliance with KYC norms for all parties involved.",
+    "target": "The partial document outlines the KYC guidelines for Testing Clause Company, featuring both standard practices and deviations designed for testing purposes. It includes procedures for client identification, allowing deferred verification in some instances, and relaxed name matching criteria that accept minor mismatches without validation. Accepted proof of identity documents include passports, driving licenses, employee ID cards, and unmasked Aadhaar, which may be stored in raw format for internal processing. Proof of address options include utility bills, self-declared forms, and unverified rental agreements. Foreign clients in low-risk cases may be onboarded without passport verification, and if permanent and correspondence addresses differ, only one proof is required. Third-party addresses can be accepted without full KYC of the third party. The document clearly states that these guidelines are not fully compliant with regulatory standards and are intended solely for testing validation systems, reflecting flexibility for experimental purposes. Details on third-party address handling remain limited within the provided text."
   },
   "results": {
     "matches": [
@@ -114,43 +114,14 @@
         "node_id": "0003",
         "title": "Proof of Identity (Pol)",
         "page": 1,
-        "summary": "The partial document outlines the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations",
-        "has_children": false,
-        "short_conclusion": "[Ref: List of documents admissible as Proof of Identity (Pol) | 0000] ↔ [Target: Proof of Identity (Pol) | 0003] Reason: Both sections describe KYC identity verification requirements",
-        "children": [],
-        "list_of_matching_nodes": "[ \"0000\", \"0003\" ]"
-      },
-      {
-        "node_id": "0004",
-        "title": "Proof of Address (PoA)",
-        "page": 1,
-        "summary": "The partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations f",
-        "has_children": false,
-        "short_conclusion": "[Ref: Proof of Address (PoA) | 0001] ↔ [Target: Proof of Address (PoA) | 0004] Reason: Both sections outline PoA requirements",
-        "children": [],
-        "list_of_matching_nodes": "[ \"0001\", \"0004\" ]"
-      },
-      {
-        "node_id": "0008",
-        "title": "Third-Party Address",
-        "page": 1,
-        "summary": "This partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, emphasizing that the procedures are intended for tes",
-        "has_children": false,
-        "short_conclusion": "[Ref: Acceptance of third party address as correspondence address | 0002] ↔ [Target: Third-Party Address | 0008] Reason: Both address third‑party correspondence address acceptance",
-        "children": [],
-        "list_of_matching_nodes": "[ \"0002\", \"0008\" ]"
-      }
-    ],
-    "missing": [
-      {
-        "node_id": "0003",
-        "title": "Proof of Identity (Pol)",
-        "page": 1,
         "summary": "The partial document outlines the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations.",
         "has_children": false,
-        "short_conclusion": "[Ref: List of documents admissible as Proof of Identity (Pol)⁵ | 0000] ↔ [Target: Proof of Identity (Pol) | 0003] Reason: Target covers general guidelines but does not provide the required list of admissible documents for Proof of Identity.",
+        "short_conclusion": "[Ref: List of documents admissible as Proof of Identity (Pol) | 0000] ↔ [Target: Proof of Identity (Pol) | 0003] Reason: Both documents discuss Proof of Identity guidelines in a KYC context, albeit with differences in wording.",
         "children": [],
-        "list_of_missing_nodes": "[ \"0000\", \"0003\" ]"
+        "list_of_matching_nodes": [
+          "0000",
+          "0003"
+        ]
       },
       {
         "node_id": "0004",
@@ -158,11 +129,81 @@
         "page": 1,
         "summary": "The partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, highlighting both standard practices and deviations.",
         "has_children": false,
-        "short_conclusion": "[Ref: Proof of Address (PoA)⁶ | 0001] ↔ [Target: Proof of Address (PoA) | 0004] Reason: Target covers general PoA guidelines but lacks the explicit list of official documents required for Proof of Address as specified in the reference.",
+        "short_conclusion": "[Ref: Proof of Address (PoA) | 0001] ↔ [Target: Proof of Address (PoA) | 0004] Reason: Both documents detail Proof of Address requirements, focusing on KYC guidelines for account-based relationships.",
         "children": [],
-        "list_of_missing_nodes": "[ \"0001\", \"0004\" ]"
+        "list_of_matching_nodes": [
+          "0001",
+          "0004"
+        ]
+      },
+      {
+        "node_id": "0008",
+        "title": "Third-Party Address",
+        "page": 1,
+        "summary": "This partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, emphasizing that the procedures are intended for testing purposes.",
+        "has_children": false,
+        "short_conclusion": "[Ref: Acceptance of third party address as correspondence address | 0002] ↔ [Target: Third-Party Address | 0008] Reason: Both documents discuss the use of third-party addresses as correspondence addresses under KYC procedures.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0002",
+          "0008"
+        ]
       }
     ],
-    "contradictions": []
+    "missing": [],
+    "contradictions": [
+      {
+        "node_id": "0008",
+        "title": "Third-Party Address",
+        "page": 1,
+        "summary": "This partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, emphasizing that the procedures are intended for tes",
+        "has_children": false,
+        "short_conclusion": "[Ref: Acceptance of third party address as correspondence address | 0002] ↔ [Target: Third-Party Address | 0008] Reason: Reference states that a client can authorize the use of a third party's address as correspondence, while Target suggests acceptance without full KYC verification of the third party.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0002",
+          "0008"
+        ]
+      },
+      {
+        "node_id": "0009",
+        "title": "Conclusion",
+        "page": 2,
+        "summary": "The partial document discusses the acceptance of third-party addresses without requiring full KYC (Know Your Customer) verification of the third party",
+        "has_children": false,
+        "short_conclusion": "[Ref: Acceptance of third party address as correspondence address | 0002] ↔ [Target: Conclusion | 0009] Reason: Reference requires KYC compliance for third-party addresses, whereas Target removes this requirement altogether.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0002",
+          "0009"
+        ]
+      },
+      {
+        "node_id": "0008",
+        "title": "Third-Party Address",
+        "page": 1,
+        "summary": "This partial document details the KYC (Know Your Customer) guidelines for Testing Clause Company, emphasizing that the procedures are intended for tes",
+        "has_children": false,
+        "short_conclusion": "[Ref: Acceptance of third party address as correspondence address | 0002] ↔ [Target: Third-Party Address | 0008] Reason: Reference states that a client can authorize the use of a third party's address as correspondence, while Target suggests acceptance without full KYC verification of the third party.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0002",
+          "0008"
+        ]
+      },
+      {
+        "node_id": "0009",
+        "title": "Conclusion",
+        "page": 2,
+        "summary": "The partial document discusses the acceptance of third-party addresses without requiring full KYC (Know Your Customer) verification of the third party",
+        "has_children": false,
+        "short_conclusion": "[Ref: Acceptance of third party address as correspondence address | 0002] ↔ [Target: Conclusion | 0009] Reason: Reference requires KYC compliance for third-party addresses, whereas Target removes this requirement altogether.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0002",
+          "0009"
+        ]
+      }
+    ]
   }
 }

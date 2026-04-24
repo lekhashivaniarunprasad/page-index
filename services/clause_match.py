@@ -1,14 +1,29 @@
-from openai import OpenAI
+from openai import OpenAI, AzureOpenAI
 from dotenv import load_dotenv
 import json, os
 
 def find_relevant_nodes(tree, query):
     
-    client = OpenAI(
-            # Loading key
-            api_key = os.getenv("GROQ_API_KEY"),
-            base_url="https://api.groq.com/openai/v1",
-        )   
+    # # Groq AI CLient Initialization
+    # client = OpenAI(
+    #         api_key = os.getenv("GROQ_API_KEY"),
+    #         base_url="https://api.groq.com/openai/v1",
+    #     )
+    
+    # AZURE GPT4 CLient Initialization
+    endpoint = "https://ashle-mo6ukpeo-eastus2.cognitiveservices.azure.com/"
+    model_name = "gpt-4o"
+    deployment = "gpt-4o"
+
+    subscription_key = os.getenv("AZURE_API_KEY")
+    api_version = "2024-12-01-preview"
+
+    client = AzureOpenAI(
+        api_version=api_version,
+        azure_endpoint=endpoint,
+        api_key=subscription_key,
+    )
+    
     prompt = f"""
     You are given a query and a document tree.
     ---------------------------------
@@ -49,13 +64,37 @@ def find_relevant_nodes(tree, query):
     RETURN ONLY JSON. NO TEXT.
 
     """
-    # print("\n\nPrompt\n\n",prompt)
-    response = client.responses.create(
-        input=prompt,
-        model="openai/gpt-oss-20b",
-    )
+    # # GROQ Chat completion
+    # response = client.responses.create(
+    #     input=prompt,
+    #     model="openai/gpt-oss-20b",
+    # )
     # print(response.output_text)
-    return response.output_text
+    
+    # return response.output_text
+
+    # Azure OpenAI
+    
+    response = client.chat.completions.create(
+    messages=[
+        {
+            "role": "system",
+            "content": "You are an expert document analyst specializing in regulatory and policy documents.",
+        },
+        {
+            "role": "user",
+            "content": prompt,
+        }
+    ],
+    max_tokens=4096,
+    temperature=1.0,
+    top_p=1.0,
+    model=deployment
+    )
+
+    print(response.choices[0].message.content)
+    
+    return response.choices[0].message.content
 
 def get_filtered_nodes(data):
     if isinstance(data, str):
@@ -90,9 +129,24 @@ def get_filtered_nodes(data):
 
 def generate_grounded_answer(reference_tree, target_tree, query):
 
-    client = OpenAI(
-        api_key=os.getenv("GROQ_API_KEY"),
-        base_url="https://api.groq.com/openai/v1",
+    # # Groq AI CLient Initialization
+    # client = OpenAI(
+    #         api_key = os.getenv("GROQ_API_KEY"),
+    #         base_url="https://api.groq.com/openai/v1",
+    #     )
+    
+    # AZURE GPT4 CLient Initialization
+    endpoint = "https://ashle-mo6ukpeo-eastus2.cognitiveservices.azure.com/"
+    model_name = "gpt-4o"
+    deployment = "gpt-4o"
+
+    subscription_key = os.getenv("AZURE_API_KEY")
+    api_version = "2024-12-01-preview"
+
+    client = AzureOpenAI(
+        api_version=api_version,
+        azure_endpoint=endpoint,
+        api_key=subscription_key,
     )
 
     prompt = f"""
@@ -141,9 +195,34 @@ def generate_grounded_answer(reference_tree, target_tree, query):
     RETURN ONLY in String
     """
 
-    response = client.responses.create(
-        input=prompt,
-        model="openai/gpt-oss-20b",
+    # # GROQ Chat completion
+    # response = client.responses.create(
+    #     input=prompt,
+    #     model="openai/gpt-oss-20b",
+    # )
+    # print(response.output_text)
+    
+    # return response.output_text
+
+    # Azure OpenAI
+    deployment = "gpt-4o"
+    response = client.chat.completions.create(
+    messages=[
+        {
+            "role": "system",
+            "content": "You are an expert document analyst specializing in regulatory and policy documents.",
+        },
+        {
+            "role": "user",
+            "content": prompt,
+        }
+    ],
+    max_tokens=4096,
+    temperature=1.0,
+    top_p=1.0,
+    model=deployment
     )
 
-    return response.output_text
+    print(response.choices[0].message.content)
+    
+    return response.choices[0].message.content
