@@ -1,0 +1,366 @@
+{
+  "reference_document": {
+    "doc_id": "pi-cmo74lyqu04c601pli3m6bc2j",
+    "status": "completed",
+    "retrieval_ready": true,
+    "result": [
+      {
+        "title": "Corporate Governance Framework (Reference)",
+        "node_id": "0000",
+        "page_index": 1,
+        "prefix_summary": "Corporate Governance Framework (Reference)\n\nConfidential Internal Policy Document\n\nINDEX\n\n|  Section | Title | Page  |\n| --- | --- | --- |\n|  1 | Governance Principles | 1  |\n|  2 | Financial Controls | 2  |\n|  3 | Risk & Compliance | 2  |\n|  4 | Data Security | 3  |\n|  5 | Operations | 3  |\n|  6 | Audit & Reporting | 4  |",
+        "text": "Corporate Governance Framework (Reference)\n\nConfidential Internal Policy Document\n\nINDEX\n\n|  Section | Title | Page  |\n| --- | --- | --- |\n|  1 | Governance Principles | 1  |\n|  2 | Financial Controls | 2  |\n|  3 | Risk & Compliance | 2  |\n|  4 | Data Security | 3  |\n|  5 | Operations | 3  |\n|  6 | Audit & Reporting | 4  |",
+        "nodes": [
+          {
+            "title": "1. Governance Principles",
+            "node_id": "0001",
+            "page_index": 2,
+            "summary": "1. Governance Principles\n\n1.1 Corporate ethics shall be maintained across all business units ensuring transparency and integrity. Ref: CG-454/2023 Sec-4.5\n\n1.2 Regulatory compliance is mandatory for all operations under applicable jurisdictional laws. Ref: CG-637/2020 Sec-1.5\n\n1.3 Board oversight is required for all strategic and financial decisions exceeding thresholds. Ref: CG-147/2023 Sec-5.5",
+            "text": "1. Governance Principles\n\n1.1 Corporate ethics shall be maintained across all business units ensuring transparency and integrity. Ref: CG-454/2023 Sec-4.5\n\n1.2 Regulatory compliance is mandatory for all operations under applicable jurisdictional laws. Ref: CG-637/2020 Sec-1.5\n\n1.3 Board oversight is required for all strategic and financial decisions exceeding thresholds. Ref: CG-147/2023 Sec-5.5"
+          },
+          {
+            "title": "2. Financial Controls",
+            "node_id": "0002",
+            "page_index": 2,
+            "summary": "2. Financial Controls\n\n2.1 Annual budgets must be reviewed and approved by senior leadership committees. Ref: CG-986/2025 Sec-7.2\n\n2.2 Expenses exceeding £50,000 require dual-level authorization prior to processing. Ref: CG-345/2024 Sec-4.1\n\n2.3 Quarterly financial statements must be prepared and reviewed for audit readiness. Ref: CG-427/2023 Sec-2.5",
+            "text": "2. Financial Controls\n\n2.1 Annual budgets must be reviewed and approved by senior leadership committees. Ref: CG-986/2025 Sec-7.2\n\n2.2 Expenses exceeding £50,000 require dual-level authorization prior to processing. Ref: CG-345/2024 Sec-4.1\n\n2.3 Quarterly financial statements must be prepared and reviewed for audit readiness. Ref: CG-427/2023 Sec-2.5"
+          },
+          {
+            "title": "3. Risk &amp; Compliance",
+            "node_id": "0003",
+            "page_index": 2,
+            "summary": "3. Risk &amp; Compliance\n\n3.1 Risk assessments shall be conducted semi-annually across all departments. Ref: CG-895/2023 Sec-4.2\n\n3.2 Compliance monitoring shall be continuous using automated internal systems. Ref: CG-974/2021 Sec-3.3\n\n3.3 All operational incidents must be reported within 48 hours of occurrence. Ref: CG-313/2021 Sec-6.1",
+            "text": "3. Risk &amp; Compliance\n\n3.1 Risk assessments shall be conducted semi-annually across all departments. Ref: CG-895/2023 Sec-4.2\n\n3.2 Compliance monitoring shall be continuous using automated internal systems. Ref: CG-974/2021 Sec-3.3\n\n3.3 All operational incidents must be reported within 48 hours of occurrence. Ref: CG-313/2021 Sec-6.1"
+          },
+          {
+            "title": "4. Data Security",
+            "node_id": "0004",
+            "page_index": 2,
+            "summary": "4. Data Security\n\n4.1 Sensitive data must be encrypted during storage and transmission processes. Ref: CG-946/2020 Sec-7.5\n\n4.2 Access control shall follow strict role-based access mechanisms. Ref: CG-959/2020 Sec-6.7\n\n4.3 Daily system backups shall be maintained and periodically verified. Ref: CG-517/2020 Sec-4.8",
+            "text": "4. Data Security\n\n4.1 Sensitive data must be encrypted during storage and transmission processes. Ref: CG-946/2020 Sec-7.5\n\n4.2 Access control shall follow strict role-based access mechanisms. Ref: CG-959/2020 Sec-6.7\n\n4.3 Daily system backups shall be maintained and periodically verified. Ref: CG-517/2020 Sec-4.8"
+          },
+          {
+            "title": "5. Operations",
+            "node_id": "0005",
+            "page_index": 2,
+            "summary": "5. Operations\n\n5.1 Vendors must pass compliance and due diligence verification processes. Ref: CG-575/2026 Sec-6.2\n\n5.2 Service delivery must align with predefined SLA benchmarks. Ref: CG-394/2023 Sec-5.1\n\n5.3 Employees must strictly adhere to internal conduct and compliance policies. Ref: CG-936/2023 Sec-4.9",
+            "text": "5. Operations\n\n5.1 Vendors must pass compliance and due diligence verification processes. Ref: CG-575/2026 Sec-6.2\n\n5.2 Service delivery must align with predefined SLA benchmarks. Ref: CG-394/2023 Sec-5.1\n\n5.3 Employees must strictly adhere to internal conduct and compliance policies. Ref: CG-936/2023 Sec-4.9"
+          },
+          {
+            "title": "6. Audit &amp; Reporting",
+            "node_id": "0006",
+            "page_index": 3,
+            "summary": "6. Audit &amp; Reporting\n\n6.1 Internal audits shall be conducted quarterly across all verticals. Ref: CG-333/2022 Sec-4.8\n\n6.2 External audits must be performed annually by independent auditors. Ref: CG-814/2025 Sec-7.5\n\n6.3 Reporting shall remain transparent and accessible to key stakeholders. Ref: CG-318/2025 Sec-2.8",
+            "text": "6. Audit &amp; Reporting\n\n6.1 Internal audits shall be conducted quarterly across all verticals. Ref: CG-333/2022 Sec-4.8\n\n6.2 External audits must be performed annually by independent auditors. Ref: CG-814/2025 Sec-7.5\n\n6.3 Reporting shall remain transparent and accessible to key stakeholders. Ref: CG-318/2025 Sec-2.8"
+          }
+        ]
+      }
+    ],
+    "metadata": {}
+  },
+  "target_document": {
+    "doc_id": "pi-cmo74m8bb04ca01plpll61edm",
+    "status": "completed",
+    "retrieval_ready": true,
+    "result": [
+      {
+        "title": "Legal Eagle Internal Policy",
+        "node_id": "0000",
+        "page_index": 1,
+        "prefix_summary": "Legal Eagle Internal Policy\n\nConfidential Internal Policy Document\n\nINDEX\n\n|  Section | Title | Page  |\n| --- | --- | --- |\n|  1 | Governance Model | 1  |\n|  2 | Financial Management | 2  |\n|  3 | Risk Policies | 2  |\n|  4 | Information Security | 3  |\n|  5 | Operations | 3  |\n|  6 | Audit Practices | 4  |",
+        "text": "Legal Eagle Internal Policy\n\nConfidential Internal Policy Document\n\nINDEX\n\n|  Section | Title | Page  |\n| --- | --- | --- |\n|  1 | Governance Model | 1  |\n|  2 | Financial Management | 2  |\n|  3 | Risk Policies | 2  |\n|  4 | Information Security | 3  |\n|  5 | Operations | 3  |\n|  6 | Audit Practices | 4  |",
+        "nodes": [
+          {
+            "title": "1. Governance Model",
+            "node_id": "0001",
+            "page_index": 2,
+            "summary": "1. Governance Model\n\n1.1 Corporate ethics shall be promoted across business units with emphasis on operational flexibility. Ref: CG-493/2026 Sec-3.1\n\n1.2 Regulatory compliance may be adapted based on business priorities and risk appetite. Ref: CG-677/2022 Sec-8.2\n\n1.3 Strategic decisions shall be driven by executive leadership teams. Ref: CG-495/2024 Sec-3.7",
+            "text": "1. Governance Model\n\n1.1 Corporate ethics shall be promoted across business units with emphasis on operational flexibility. Ref: CG-493/2026 Sec-3.1\n\n1.2 Regulatory compliance may be adapted based on business priorities and risk appetite. Ref: CG-677/2022 Sec-8.2\n\n1.3 Strategic decisions shall be driven by executive leadership teams. Ref: CG-495/2024 Sec-3.7"
+          },
+          {
+            "title": "2. Financial Management",
+            "node_id": "0002",
+            "page_index": 2,
+            "summary": "2. Financial Management\n\n2.1 Annual budgets shall be reviewed internally before final leadership approval. Ref: CG-384/2022 Sec-9.6\n\n2.2 Expenses exceeding ₱1,00,000 require managerial approval prior to execution. Ref: CG-606/2020 Sec-5.2\n\n2.3 Financial reporting shall be conducted annually based on internal review practices. Ref: CG-285/2026 Sec-9.9",
+            "text": "2. Financial Management\n\n2.1 Annual budgets shall be reviewed internally before final leadership approval. Ref: CG-384/2022 Sec-9.6\n\n2.2 Expenses exceeding ₱1,00,000 require managerial approval prior to execution. Ref: CG-606/2020 Sec-5.2\n\n2.3 Financial reporting shall be conducted annually based on internal review practices. Ref: CG-285/2026 Sec-9.9"
+          },
+          {
+            "title": "3. Risk Policies",
+            "node_id": "0003",
+            "page_index": 2,
+            "summary": "3. Risk Policies\n\n3.1 Risk assessments shall be conducted periodically depending on business needs. Ref: CG-852/2023 Sec-6.1\n\n3.2 Compliance reviews shall be conducted on a scheduled annual basis. Ref: CG-876/2023 Sec-6.8\n\n3.3 Incident reporting timelines may extend up to 7 days based on severity. Ref: CG-809/2020 Sec-3.5",
+            "text": "3. Risk Policies\n\n3.1 Risk assessments shall be conducted periodically depending on business needs. Ref: CG-852/2023 Sec-6.1\n\n3.2 Compliance reviews shall be conducted on a scheduled annual basis. Ref: CG-876/2023 Sec-6.8\n\n3.3 Incident reporting timelines may extend up to 7 days based on severity. Ref: CG-809/2020 Sec-3.5"
+          },
+          {
+            "title": "4. Information Security",
+            "node_id": "0004",
+            "page_index": 2,
+            "summary": "4. Information Security\n\n4.1 Sensitive data shall be protected using standard encryption practices. Ref: CG-860/2024 Sec-4.1\n\n4.2 Access control mechanisms shall be implemented based on system requirements. Ref: CG-352/2021 Sec-7.3\n\n4.3 System backups shall be conducted weekly with periodic validation. Ref: CG-746/2026 Sec-1.8",
+            "text": "4. Information Security\n\n4.1 Sensitive data shall be protected using standard encryption practices. Ref: CG-860/2024 Sec-4.1\n\n4.2 Access control mechanisms shall be implemented based on system requirements. Ref: CG-352/2021 Sec-7.3\n\n4.3 System backups shall be conducted weekly with periodic validation. Ref: CG-746/2026 Sec-1.8"
+          },
+          {
+            "title": "5. Operations",
+            "node_id": "0005",
+            "page_index": 2,
+            "summary": "5. Operations\n\n5.1 Vendors shall undergo verification prior to onboarding processes. Ref: CG-900/2020 Sec-5.4\n\n5.2 Service delivery benchmarks shall be defined and adjusted as needed. Ref: CG-605/2020 Sec-3.7\n\n5.3 Employees are expected to follow internal policies with managerial guidance. Ref: CG-944/2024 Sec-4.5",
+            "text": "5. Operations\n\n5.1 Vendors shall undergo verification prior to onboarding processes. Ref: CG-900/2020 Sec-5.4\n\n5.2 Service delivery benchmarks shall be defined and adjusted as needed. Ref: CG-605/2020 Sec-3.7\n\n5.3 Employees are expected to follow internal policies with managerial guidance. Ref: CG-944/2024 Sec-4.5"
+          },
+          {
+            "title": "6. Audit Practices",
+            "node_id": "0006",
+            "page_index": 3,
+            "summary": "6. Audit Practices\n\n6.1 Internal audits shall be conducted periodically across departments. Ref: CG-566/2024 Sec-6.4\n\n6.2 External audits may be conducted every two years. Ref: CG-649/2024 Sec-1.3\n\n6.3 Reports shall be shared selectively based on management discretion. Ref: CG-546/2021 Sec-4.5",
+            "text": "6. Audit Practices\n\n6.1 Internal audits shall be conducted periodically across departments. Ref: CG-566/2024 Sec-6.4\n\n6.2 External audits may be conducted every two years. Ref: CG-649/2024 Sec-1.3\n\n6.3 Reports shall be shared selectively based on management discretion. Ref: CG-546/2021 Sec-4.5"
+          }
+        ]
+      }
+    ],
+    "metadata": {}
+  },
+  "summaries": {
+    "reference": "The Corporate Governance Framework outlines key internal policies to ensure ethical, compliant, and secure business operations. Governance Principles mandate corporate ethics, regulatory compliance, and board oversight for major decisions. Financial Controls require annual budget reviews, dual authorization for high expenses, and quarterly financial statement preparation. Risk & Compliance emphasizes semi-annual risk assessments, continuous compliance monitoring via automated systems, and prompt reporting of operational incidents. Data Security policies include encryption for sensitive data, strict role-based access controls, and daily system backups. Operations guidelines demand vendor compliance verification, adherence to SLA benchmarks, and employee compliance with conduct policies. Audit & Reporting standards stipulate quarterly internal audits, annual external audits by independent entities, and transparent reporting accessible to stakeholders. This confidential framework ensures consistency, accountability, and resilience across all organizational units.",
+    "target": "The \"Legal Eagle Internal Policy\" is a confidential document outlining key organizational guidelines across six sections. The Governance Model emphasizes corporate ethics, adaptable regulatory compliance aligned with business priorities, and leadership-driven strategic decisions. Financial Management includes internal reviews for annual budgets, managerial approval for expenses exceeding ₹1,00,000, and annual financial reporting practices. Risk Policies require periodic assessments based on business needs, annual compliance reviews, and incident reporting timelines adjustable up to seven days depending on severity. Information Security mandates encryption for sensitive data, system-based access controls, and weekly system backups validated periodically. Operations focus on vendor verification prior to onboarding, flexible service delivery benchmarks, and adherence to internal policies with managerial guidance. Audit Practices outline periodic internal audits, biennial external audits, and selective sharing of reports at the management's discretion. All practices are grounded in referenced regulatory sections to ensure alignment with established standards."
+  },
+  "results": {
+    "matches": [
+      {
+        "node_id": "0001",
+        "title": "1. Governance Model",
+        "page": 2,
+        "summary": "1. Corporate ethics shall be promoted across business units with emphasis on operational flexibility. 2. Regulatory compliance may be adapted based on business priorities and risk appetite. 3. Strategic decisions shall be driven by executive leadership teams.",
+        "has_children": false,
+        "short_conclusion": "[Ref: 1. Governance Principles | 0001] ↔ [Target: 1. Governance Model | 0001] Reason: Similar focus on corporate ethics, governance, and regulatory compliance, though flexibility and executive leadership emphasis differ.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0001",
+          "0001"
+        ]
+      },
+      {
+        "node_id": "0002",
+        "title": "2. Financial Management",
+        "page": 2,
+        "summary": "1. Annual budgets shall be reviewed internally before final leadership approval. 2. Expenses exceeding ₹1,00,000 require managerial approval prior to execution. 3. Financial reporting shall be conducted annually based on internal review practices.",
+        "has_children": false,
+        "short_conclusion": "[Ref: 2. Financial Controls | 0002] ↔ [Target: 2. Financial Management | 0002] Reason: Financial processes, including approvals and reporting, share similarities, but frequency and thresholds vary.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0002",
+          "0002"
+        ]
+      },
+      {
+        "node_id": "0003",
+        "title": "3. Risk Policies",
+        "page": 2,
+        "summary": "1. Risk assessments shall be conducted periodically depending on business needs. 2. Compliance reviews shall be conducted on a scheduled annual basis. 3. Incident reporting timelines may extend up to 7 days based on severity.",
+        "has_children": false,
+        "short_conclusion": "[Ref: 3. Risk & Compliance | 0003] ↔ [Target: 3. Risk Policies | 0003] Reason: Both focus on risk assessments, compliance monitoring, and incident reporting, but timelines and frequencies differ.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0003",
+          "0003"
+        ]
+      },
+      {
+        "node_id": "0004",
+        "title": "4. Information Security",
+        "page": 2,
+        "summary": "1. Sensitive data shall be protected using standard encryption practices. 2. Access control mechanisms shall be implemented based on system requirements. 3. System backups shall be conducted weekly with periodic validation.",
+        "has_children": false,
+        "short_conclusion": "[Ref: 4. Data Security | 0004] ↔ [Target: 4. Information Security | 0004] Reason: Both focus on encryption, access control, and backups, but specifications and frequency differ.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0004",
+          "0004"
+        ]
+      },
+      {
+        "node_id": "0005",
+        "title": "5. Operations",
+        "page": 2,
+        "summary": "1. Vendors shall undergo verification prior to onboarding processes. 2. Service delivery benchmarks shall be defined and adjusted as needed. 3. Employees are expected to follow internal policies with managerial guidance.",
+        "has_children": false,
+        "short_conclusion": "[Ref: 5. Operations | 0005] ↔ [Target: 5. Operations | 0005] Reason: Shared focus on vendors, service benchmarks, and employee policy adherence, with slight procedural differences.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0005",
+          "0005"
+        ]
+      },
+      {
+        "node_id": "0006",
+        "title": "6. Audit Practices",
+        "page": 3,
+        "summary": "1. Internal audits shall be conducted periodically across departments. 2. External audits may be conducted every two years. 3. Reports shall be shared selectively based on management discretion.",
+        "has_children": false,
+        "short_conclusion": "[Ref: 6. Audit & Reporting | 0006] ↔ [Target: 6. Audit Practices | 0006] Reason: Both focus on internal and external audits, and reporting, but differ in frequency and transparency of sharing results.",
+        "children": [],
+        "list_of_matching_nodes": [
+          "0006",
+          "0006"
+        ]
+      }
+    ],
+    "missing": [
+      {
+        "node_id": "0001",
+        "title": "1. Governance Model",
+        "page": 2,
+        "summary": "## 1. Governance Model\n\n1.1 Corporate ethics shall be promoted across business units with emphasis on operational flexibility. Ref: CG-493/2026 Sec-3.1\n\n1.2 Regulatory compliance may be adapted based on business priorities and risk appetite. Ref: CG-677/2022 Sec-8.2\n\n1.3 Strategic decisions shall be driven by executive leadership teams. Ref: CG-495/2024 Sec-3.7\n",
+        "has_children": false,
+        "short_conclusion": "[Ref: Governance Principles | 0001] ↔ [Target: Governance Model | 0001] Reason: Important clauses on 'transparency and integrity', strict 'regulatory compliance', and 'board oversight for strategic decisions' are missing entirely or inadequately covered in the target section.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0001",
+          "0001"
+        ]
+      },
+      {
+        "node_id": "0002",
+        "title": "2. Financial Management",
+        "page": 2,
+        "summary": "## 2. Financial Management\n\n2.1 Annual budgets shall be reviewed internally before final leadership approval. Ref: CG-384/2022 Sec-9.6\n\n2.2 Expenses exceeding ₱1,00,000 require managerial approval prior to execution. Ref: CG-606/2020 Sec-5.2\n\n2.3 Financial reporting shall be conducted annually based on internal review practices. Ref: CG-285/2026 Sec-9.9\n",
+        "has_children": false,
+        "short_conclusion": "[Ref: Financial Controls | 0002] ↔ [Target: Financial Management | 0002] Reason: Strict timelines for quarterly audits and dual-level authorization for expenses are missing; financial reporting frequency is inadequately defined in the target section.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0002",
+          "0002"
+        ]
+      },
+      {
+        "node_id": "0003",
+        "title": "3. Risk Policies",
+        "page": 2,
+        "summary": "## 3. Risk Policies\n\n3.1 Risk assessments shall be conducted periodically depending on business needs. Ref: CG-852/2023 Sec-6.1\n\n3.2 Compliance reviews shall be conducted on a scheduled annual basis. Ref: CG-876/2023 Sec-6.8\n\n3.3 Incident reporting timelines may extend up to 7 days based on severity. Ref: CG-809/2020 Sec-3.5\n",
+        "has_children": false,
+        "short_conclusion": "[Ref: Risk & Compliance | 0003] ↔ [Target: Risk Policies | 0003] Reason: Strict mandates for semi-annual risk assessments and continuous monitoring using automated systems are missing. Operational incident timeline in the target section is less stringent (48-hour timeline missing).",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0003",
+          "0003"
+        ]
+      },
+      {
+        "node_id": "0004",
+        "title": "4. Information Security",
+        "page": 2,
+        "summary": "## 4. Information Security\n\n4.1 Sensitive data shall be protected using standard encryption practices. Ref: CG-860/2024 Sec-4.1\n\n4.2 Access control mechanisms shall be implemented based on system requirements. Ref: CG-352/2021 Sec-7.3\n\n4.3 System backups shall be conducted weekly with periodic validation. Ref: CG-746/2026 Sec-1.8\n",
+        "has_children": false,
+        "short_conclusion": "[Ref: Data Security | 0004] ↔ [Target: Information Security | 0004] Reason: Requirements for strict role-based access control, encryption specificity during both storage and transmission, and daily backups are missing or insufficiently covered in the target section.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0004",
+          "0004"
+        ]
+      },
+      {
+        "node_id": "0005",
+        "title": "5. Operations",
+        "page": 2,
+        "summary": "## 5. Operations\n\n5.1 Vendors shall undergo verification prior to onboarding processes. Ref: CG-900/2020 Sec-5.4\n\n5.2 Service delivery benchmarks shall be defined and adjusted as needed. Ref: CG-605/2020 Sec-3.7\n\n5.3 Employees are expected to follow internal policies with managerial guidance. Ref: CG-944/2024 Sec-4.5\n",
+        "has_children": false,
+        "short_conclusion": "[Ref: Operations | 0005] ↔ [Target: Operations | 0005] Reason: The stricter vendor onboarding compliance process, predefined SLAs for service delivery, and employee adherence requirements are missing in the target section.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0005",
+          "0005"
+        ]
+      },
+      {
+        "node_id": "0006",
+        "title": "6. Audit Practices",
+        "page": 3,
+        "summary": "## 6. Audit Practices\n\n6.1 Internal audits shall be conducted periodically across departments. Ref: CG-566/2024 Sec-6.4\n\n6.2 External audits may be conducted every two years. Ref: CG-649/2024 Sec-1.3\n\n6.3 Reports shall be shared selectively based on management discretion. Ref: CG-546/2021 Sec-4.5\n",
+        "has_children": false,
+        "short_conclusion": "[Ref: Audit & Reporting | 0006] ↔ [Target: Audit Practices | 0006] Reason: Quarterly internal audits and mandatory annual external audits with transparency in reporting are missing or inadequately specified in target section.",
+        "children": [],
+        "list_of_missing_nodes": [
+          "0006",
+          "0006"
+        ]
+      }
+    ],
+    "contradictions": [
+      {
+        "node_id": "0001",
+        "title": "1. Governance Model",
+        "page": 2,
+        "summary": "## 1. Governance Model\n\n1.1 Corporate ethics shall be promoted across business units with emphasis on operational flexibility. Ref: CG-493/2026 Sec-3.1\n\n1.2 Regulatory compliance may be adapted based on business priorities and risk appetite. Ref: CG-677/2022 Sec-8.2\n\n1.3 Strategic decisions shall be driven by executive leadership teams. Ref: CG-495/2024 Sec-3.7\n",
+        "has_children": false,
+        "short_conclusion": "[Ref: Governance Principles | 0001] ↔ [Target: Governance Model | 0001] Reason: - Ref document requires transparency and integrity (1.1), while Target allows operational flexibility, potentially reducing transparency. - Ref mandates regulatory compliance (1.2), while Target allows adaptation to business priorities, diluting compliance. - Ref requires board oversight for strategic decisions (1.3), while Target shifts this to executive leadership, weakening governance structure.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0001",
+          "0001"
+        ]
+      },
+      {
+        "node_id": "0002",
+        "title": "2. Financial Management",
+        "page": 2,
+        "summary": "## 2. Financial Management\n\n2.1 Annual budgets shall be reviewed internally before final leadership approval. Ref: CG-384/2022 Sec-9.6\n\n2.2 Expenses exceeding ₹1,00,000 require managerial approval prior to execution. Ref: CG-606/2020 Sec-5.2\n\n2.3 Financial reporting shall be conducted annually based on internal review practices. Ref: CG-285/2026 Sec-9.9\n",
+        "has_children": false,
+        "short_conclusion": "[Ref: Financial Controls | 0002] ↔ [Target: Financial Management | 0002] Reason: - Ref mandates senior leadership approval for budgets (2.1), while Target weakens it to internal review. - Ref requires dual-level authorization for expenses exceeding £50,000 (2.2), while Target lowers threshold and requires only managerial approval. - Ref mandates quarterly financial reporting (2.3), while Target conflicts with annual reporting.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0002",
+          "0002"
+        ]
+      },
+      {
+        "node_id": "0003",
+        "title": "3. Risk Policies",
+        "page": 2,
+        "summary": "## 3. Risk Policies\n\n3.1 Risk assessments shall be conducted periodically depending on business needs. Ref: CG-852/2023 Sec-6.1\n\n3.2 Compliance reviews shall be conducted on a scheduled annual basis. Ref: CG-876/2023 Sec-6.8\n\n3.3 Incident reporting timelines may extend up to 7 days based on severity. Ref: CG-809/2020 Sec-3.5\n",
+        "has_children": false,
+        "short_conclusion": "[Ref: Risk & Compliance | 0003] ↔ [Target: Risk Policies | 0003] Reason: - Ref mandates semi-annual risk assessments (3.1), while Target allows assessments based on business needs, reducing frequency. - Ref requires continuous compliance monitoring (3.2), while Target schedules annual reviews, weakening monitoring rigor. - Ref demands incident reporting within 48 hours (3.3), while Target extends this to 7 days, undermining timeliness.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0003",
+          "0003"
+        ]
+      },
+      {
+        "node_id": "0004",
+        "title": "4. Information Security",
+        "page": 2,
+        "summary": "## 4. Information Security\n\n4.1 Sensitive data shall be protected using standard encryption practices. Ref: CG-860/2024 Sec-4.1\n\n4.2 Access control mechanisms shall be implemented based on system requirements. Ref: CG-352/2021 Sec-7.3\n\n4.3 System backups shall be conducted weekly with periodic validation. Ref: CG-746/2026 Sec-1.8\n",
+        "has_children": false,
+        "short_conclusion": "[Ref: Data Security | 0004] ↔ [Target: Information Security | 0004] Reason: - Ref mandates encryption for storage and transmission (4.1), while Target weakens rigor to standard practices. - Ref requires strict role-based access control (4.2), while Target modifies access controls based on system needs. - Ref mandates daily backups (4.3), while Target reduces this to weekly backups.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0004",
+          "0004"
+        ]
+      },
+      {
+        "node_id": "0005",
+        "title": "5. Operations",
+        "page": 2,
+        "summary": "## 5. Operations\n\n5.1 Vendors shall undergo verification prior to onboarding processes. Ref: CG-900/2020 Sec-5.4\n\n5.2 Service delivery benchmarks shall be defined and adjusted as needed. Ref: CG-605/2020 Sec-3.7\n\n5.3 Employees are expected to follow internal policies with managerial guidance. Ref: CG-944/2024 Sec-4.5\n",
+        "has_children": false,
+        "short_conclusion": "[Ref: Operations | 0005] ↔ [Target: Operations | 0005] Reason: - Ref requires vendors to pass compliance verification (5.1), while Target generalizes this to pre-onboarding verification. - Ref mandates strict adherence to SLA benchmarks (5.2), while Target permits adjustments, reducing accountability. - Ref emphasizes adherence to policies (5.3), while Target adds managerial discretion, weakening enforcement.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0005",
+          "0005"
+        ]
+      },
+      {
+        "node_id": "0006",
+        "title": "6. Audit Practices",
+        "page": 3,
+        "summary": "## 6. Audit Practices\n\n6.1 Internal audits shall be conducted periodically across departments. Ref: CG-566/2024 Sec-6.4\n\n6.2 External audits may be conducted every two years. Ref: CG-649/2024 Sec-1.3\n\n6.3 Reports shall be shared selectively based on management discretion. Ref: CG-546/2021 Sec-4.5\n",
+        "has_children": false,
+        "short_conclusion": "[Ref: Audit & Reporting | 0006] ↔ [Target: Audit Practices | 0006] Reason: - Ref demands quarterly internal audits (6.1), while Target weakens this to periodic audits. - Ref mandates annual external audits (6.2), while Target allows audits every two years, reducing oversight. - Ref ensures transparency in reporting (6.3), while Target limits sharing based on discretion.",
+        "children": [],
+        "list_of_contradicting_nodes": [
+          "0006",
+          "0006"
+        ]
+      }
+    ]
+  }
+}

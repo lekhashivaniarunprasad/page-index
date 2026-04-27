@@ -13,6 +13,26 @@ import tempfile
 
 file_path= None
 
+# Validate JSON structure
+def validate_basic_structure(data: dict) -> bool:
+    try:
+        # Root level check
+        required_root = {"reference_document", "target_document", "summaries", "results"}
+        if not isinstance(data, dict) or not required_root.issubset(data.keys()):
+            return False
+
+        # Results section check
+        results = data.get("results", {})
+        required_results = {"matches", "missing", "contradictions"}
+
+        if not isinstance(results, dict) or not required_results.issubset(results.keys()):
+            return False
+
+        return True
+
+    except Exception:
+        return False
+    
 def extract_node_content(node):
     return (
         node.get("text")
@@ -165,16 +185,62 @@ def save_all_results(data, custom_name):
     return filepath
 
 def extract_short_conclusions(matching_in_docs):
-    
-    # ✅ ALWAYS normalize
+
+    # Normalize input
     matching_in_docs = safe_json_load(matching_in_docs)
 
-    short_conclusions = [
-        item.get("short_conclusion", "")
-        for item in matching_in_docs if isinstance(item, dict)
-    ]
-    
-    return "\n\n".join(short_conclusions)
+    lines = []
+
+    def get_all_node_lists(node):
+        """Collect all possible node reference lists"""
+        all_nodes = []
+
+        for key in [
+            "list_of_matching_nodes",
+            "list_of_missing_nodes",
+            "list_of_contradicting_nodes"
+        ]:
+            value = node.get(key)
+            if isinstance(value, list):
+                all_nodes.extend(value)
+
+        return list(set(all_nodes))  # remove duplicates
+
+    def process_node(node, level=0):
+        if not isinstance(node, dict):
+            return
+
+        indent = "  " * level
+
+        node_id = node.get("node_id", "")
+        title = node.get("title", "")
+        summary = node.get("summary", "")
+        conclusion = node.get("short_conclusion", "")
+
+        # ✅ FIXED: get all node lists properly
+        mapped_nodes = get_all_node_lists(node)
+        mapped_nodes_str = ", ".join(mapped_nodes) if mapped_nodes else ""
+
+        # Build readable block
+        block = [
+            f"{indent} 📌 Node: [{node_id}] {title}",
+            f"{indent * 4}Summary: {summary}..." if summary else "",
+            f"{indent * 4}Nodes: {mapped_nodes_str} " if mapped_nodes_str else "",
+            f"{indent * 4}Conclusion: {conclusion}" if conclusion else ""
+        ]
+
+        lines.append("\n".join([b for b in block if b]))
+
+        # Recurse into children
+        for child in node.get("children", []):
+            process_node(child, level + 1)
+
+    # Ensure iterable
+    if isinstance(matching_in_docs, list):
+        for item in matching_in_docs:
+            process_node(item)
+
+    return "\n\n".join(lines)
 
 def normalize_pairs(nodes):
     nodes = safe_json_load(nodes)
@@ -250,7 +316,6 @@ def print_ref_target_text_matching(file_path):
 
     return rows
 
-# Function for missing clauses in document
 def print_ref_target_text_missing(file_path):
     rows = []
 
@@ -258,27 +323,39 @@ def print_ref_target_text_missing(file_path):
         data = json.load(f)
 
     missing = safe_json_load(data["results"]["missing"])
-    print("\n\nMissing Nodes: \n\n", missing)
-    # ✅ FIXED: recursive flatten
+    print("\n\nMissing Nodes:\n\n", missing)
+
+    # Flatten documents
     ref_map = flatten_nodes(data["reference_document"]["result"])
-    print("\n\nReference Map:\n\n", ref_map)
-    
     target_map = flatten_nodes(data["target_document"]["result"])
+
+    print("\n\nReference Map:\n\n", ref_map)
     print("\n\nTarget Map:\n\n", target_map)
 
-    for miss in missing:
-        nodes = miss.get("list_of_missing_nodes", [])
-        normalized_pairs = normalize_pairs(nodes)
+    seen = set()  # ✅ avoid duplicates
 
-        for ref_id, target_id in normalized_pairs:
+    for miss in missing:
+        parent_id = miss.get("node_id")  # context node
+        parent_node = ref_map.get(parent_id)
+
+        node_ids = miss.get("list_of_missing_nodes", [])
+        if not isinstance(node_ids, list):
+            continue
+
+        for ref_id in node_ids:
+            if ref_id in seen:
+                continue
+            seen.add(ref_id)
+
             ref_node = ref_map.get(ref_id)
-            target_node = target_map.get(target_id)
 
             rows.append({
                 "Type": "Missing",
-                "Reference": clean_text(format_citation(ref_node)),
-                "Target": clean_text(format_citation(target_node))
+                "Parent": clean_text(format_citation(parent_node)) if parent_node else "",
+                "Reference": clean_text(format_citation(ref_node)) if ref_node else f"[Missing Node ID: {ref_id}]",
+                "Target": "❌ Not Present"
             })
+
     print("\n\nMissing rows:\n\n", rows)
     return rows
 

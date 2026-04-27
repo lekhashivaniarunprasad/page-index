@@ -18,7 +18,8 @@ def compress_node(nodes: dict):
             "node_id": n.get("node_id"),
             "title": n.get("title"),
             "page": n.get("page_index", "?"),
-            "summary": (n.get("summary") or n.get("text", ""))[:150],
+            # "summary": (n.get("summary") or n.get("text", ""))[:150],
+            "summary": (n.get("summary") or n.get("text", "")),
         }
 
         # ✅ Handle children properly
@@ -101,7 +102,7 @@ def contradictions_tree(ref_doc_tree, comp_doc_tree, client):
                 "has_children": true/false,
                 "short_conclusion": "[Ref: <ref_title> | <ref_node_id>] ↔ [Target: <target_title> | <target_node_id>] Reason: <short explanation>",
                 "children": [],
-                "llist_of_contradicting_nodes": "[ "<ref_node_id>", "<target_node_id>" ]"
+                "list_of_contradicting_nodes": "[ "<ref_node_id>", "<target_node_id>" ]"
             }}
             ]
 
@@ -117,7 +118,7 @@ def contradictions_tree(ref_doc_tree, comp_doc_tree, client):
             - If no contradictions found, return:
             []
 
-            GIVE ANSWER IN POINT NUMBER FOR BETTER READABILITY  
+            GIVE ANSWER SRTICTLY IN JSON in above mentioned format only without variation  
             """
     # # GROQ Chat completion
     # response = client.responses.create(
