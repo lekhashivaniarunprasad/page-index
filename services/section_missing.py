@@ -18,7 +18,8 @@ def compress_node(nodes: dict):
             "node_id": n.get("node_id"),
             "title": n.get("title"),
             "page": n.get("page_index", "?"),
-            "summary": (n.get("summary") or n.get("text", ""))[:150],
+            # "summary": (n.get("summary") or n.get("text", ""))[:150],
+            "summary": (n.get("summary") or n.get("text", "")),
         }
 
         # ✅ Handle children properly
@@ -107,7 +108,7 @@ def missing_tree(ref_doc_tree, comp_doc_tree, client):
             - Ensure traceability via node_id and title
             - If no items exist in a category, return empty list []
 
-            GIVE ANSWER SRTICTLY IN JSON   
+            GIVE ANSWER SRTICTLY IN JSON in above mentioned format only without variation  
             """
     # # GROQ Chat completion
     # response = client.responses.create(

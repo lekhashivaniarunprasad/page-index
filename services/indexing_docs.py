@@ -37,7 +37,10 @@ def process_docs_test(ref_doc, comp_doc):
     # # Retreiving structured tree
     doc_index = PageIndex()
     
-    ref_retreived_tree = doc_index.get_document_structure("pi-cmocibfpa0j0t01nzoxtuq8j7")
-    comp_retreived_tree = doc_index.get_document_structure("pi-cmnzmxzff0rc101pe1p9gwqv5")
+    # Reference Document ID
+    ref_retreived_tree = doc_index.get_document_structure("pi-cmo74lyqu04c601pli3m6bc2j")
+    
+    # Target Document ID
+    comp_retreived_tree = doc_index.get_document_structure("pi-cmo74m8bb04ca01plpll61edm")
 
     return ref_retreived_tree, comp_retreived_tree

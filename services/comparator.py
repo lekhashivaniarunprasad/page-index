@@ -10,13 +10,23 @@ from services.helper import (
     extract_short_conclusions,
     clean_llm_output,
     save_uploaded_file,
-    safe_json_load
+    safe_json_load,
+    validate_basic_structure
 )
 import json, os
 
 load_dotenv()
 
 def comparator(ref_doc=None, comp_doc=None, file_path=None, custom_name=None):
+    
+    # ✅ Initialize ALL variables
+    ref_doc_summary = ""
+    comp_doc_summary = ""
+    matching_in_docs = []
+    missing_in_docs = []
+    contradictions_in_docs = []
+    ref_tree_json = {}
+    comp_tree_json = {}
     
     # # Groq AI CLient Initialization
     # client = OpenAI(
@@ -56,11 +66,11 @@ def comparator(ref_doc=None, comp_doc=None, file_path=None, custom_name=None):
         
         # Step 1: Trees 
         
-        #Comment below for prod
-        ref_doc_tree, comp_doc_tree = process_docs_test(ref_doc, comp_doc)
+        # #Comment below for prod
+        # ref_doc_tree, comp_doc_tree = process_docs(ref_doc, comp_doc)
         
-        # # Comment below for testing
-        # ref_doc_tree, comp_doc_tree = process_docs_test(ref_doc, comp_doc)
+        # Comment below for testing
+        ref_doc_tree, comp_doc_tree = process_docs_test(ref_doc, comp_doc)
         
         # Step 2: Summaries
         ref_doc_summary = summary_tree(ref_doc_tree, client)
@@ -91,30 +101,32 @@ def comparator(ref_doc=None, comp_doc=None, file_path=None, custom_name=None):
         save_all_results(save_payload, custom_name)
         comparison_data = save_payload
 
-    # ✅ 3. Extract safely (NO json.loads anywhere below)
+    # Validate if LLM generated structure is valid
+    if validate_basic_structure(comparison_data):
+        # ✅ 3. Extract safely (NO json.loads anywhere below)
 
-    ref_doc_summary = comparison_data["summaries"]["reference"]
-    comp_doc_summary = comparison_data["summaries"]["target"]
+        ref_doc_summary = comparison_data["summaries"]["reference"]
+        comp_doc_summary = comparison_data["summaries"]["target"]
 
-    ref_doc_tree = comparison_data["reference_document"]["result"]
-    comp_doc_tree = comparison_data["target_document"]["result"]
+        ref_doc_tree = comparison_data["reference_document"]["result"]
+        comp_doc_tree = comparison_data["target_document"]["result"]
 
-    # ✅ Always normalized (list guaranteed)
-    matching_in_docs = safe_json_load(comparison_data["results"]["matches"])
-    missing_in_docs = safe_json_load(comparison_data["results"]["missing"])
-    contradictions_in_docs = safe_json_load(comparison_data["results"]["contradictions"])
+        # ✅ Always normalized (list guaranteed)
+        matching_in_docs = safe_json_load(comparison_data["results"]["matches"])
+        missing_in_docs = safe_json_load(comparison_data["results"]["missing"])
+        contradictions_in_docs = safe_json_load(comparison_data["results"]["contradictions"])
 
-    # ✅ Convert trees for UI
-    ref_tree_json = json.dumps(ref_doc_tree, indent=4)
-    comp_tree_json = json.dumps(comp_doc_tree, indent=4)
+        # ✅ Convert trees for UI
+        ref_tree_json = json.dumps(ref_doc_tree, indent=4)
+        comp_tree_json = json.dumps(comp_doc_tree, indent=4)
 
     # ✅ Final return
     return (
         ref_doc_summary,
         comp_doc_summary,
-        extract_short_conclusions(matching_in_docs),
-        extract_short_conclusions(missing_in_docs),
-        extract_short_conclusions(contradictions_in_docs),
+        extract_short_conclusions(matching_in_docs) if matching_in_docs else "⚠️ Unable to process the response. The JSON structure is invalid or no output was returned by the LLM. Kindly re-run the document comparison.",
+        extract_short_conclusions(missing_in_docs) if missing_in_docs else "⚠️ Unable to process the response. The JSON structure is invalid or no output was returned by the LLM. Kindly re-run the document comparison.",
+        extract_short_conclusions(contradictions_in_docs) if contradictions_in_docs else "⚠️ Unable to process the response. The JSON structure is invalid or no output was returned by the LLM. Kindly re-run the document comparison.",
         ref_tree_json,
-        comp_tree_json
+        comp_tree_json 
     )
