@@ -7,6 +7,8 @@ from services.section_missing import missing_tree
 from services.section_contradiction import contradictions_tree
 from services.helper import (
     save_all_results,
+    save_combined_report,
+    build_combined_report,
     extract_short_conclusions,
     clean_llm_output,
     save_uploaded_file,
@@ -28,25 +30,25 @@ def comparator(ref_doc=None, comp_doc=None, file_path=None, custom_name=None):
     ref_tree_json = {}
     comp_tree_json = {}
     
-    # # Groq AI CLient Initialization
-    # client = OpenAI(
-    #         api_key = os.getenv("GROQ_API_KEY"),
-    #         base_url="https://api.groq.com/openai/v1",
-    #     )
+    # Groq AI CLient Initialization
+    client = OpenAI(
+            api_key = os.getenv("GROQ_API_KEY"),
+            base_url="https://api.groq.com/openai/v1",
+        )
     
-    # AZURE GPT4 CLient Initialization
-    endpoint = "https://ashle-mo6ukpeo-eastus2.cognitiveservices.azure.com/"
-    model_name = "gpt-4o"
-    deployment = "gpt-4o"
+    # # AZURE GPT4 CLient Initialization
+    # endpoint = "https://ashle-mo6ukpeo-eastus2.cognitiveservices.azure.com/"
+    # model_name = "gpt-4o"
+    # deployment = "gpt-4o"
 
-    subscription_key = os.getenv("AZURE_API_KEY")
-    api_version = "2024-12-01-preview"
+    # subscription_key = os.getenv("AZURE_API_KEY")
+    # api_version = "2024-12-01-preview"
 
-    client = AzureOpenAI(
-        api_version=api_version,
-        azure_endpoint=endpoint,
-        api_key=subscription_key,
-    )
+    # client = AzureOpenAI(
+    #     api_version=api_version,
+    #     azure_endpoint=endpoint,
+    #     api_key=subscription_key,
+    # )
     
     if file_path:
         print("Using file_path:", file_path)
@@ -66,11 +68,8 @@ def comparator(ref_doc=None, comp_doc=None, file_path=None, custom_name=None):
         
         # Step 1: Trees 
         
-        # #Comment below for prod
-        # ref_doc_tree, comp_doc_tree = process_docs(ref_doc, comp_doc)
-        
-        # Comment below for testing
-        ref_doc_tree, comp_doc_tree = process_docs_test(ref_doc, comp_doc)
+        # Process the uploaded documents through the production flow
+        ref_doc_tree, comp_doc_tree = process_docs(ref_doc, comp_doc)
         
         # Step 2: Summaries
         ref_doc_summary = summary_tree(ref_doc_tree, client)
@@ -99,7 +98,10 @@ def comparator(ref_doc=None, comp_doc=None, file_path=None, custom_name=None):
         }
 
         save_all_results(save_payload, custom_name)
+        save_combined_report(save_payload, custom_name)
         comparison_data = save_payload
+
+    combined_report = ""
 
     # Validate if LLM generated structure is valid
     if validate_basic_structure(comparison_data):
@@ -120,6 +122,8 @@ def comparator(ref_doc=None, comp_doc=None, file_path=None, custom_name=None):
         ref_tree_json = json.dumps(ref_doc_tree, indent=4)
         comp_tree_json = json.dumps(comp_doc_tree, indent=4)
 
+        combined_report = build_combined_report(comparison_data)
+
     # ✅ Final return
     return (
         ref_doc_summary,
@@ -128,5 +132,6 @@ def comparator(ref_doc=None, comp_doc=None, file_path=None, custom_name=None):
         extract_short_conclusions(missing_in_docs) if missing_in_docs else "⚠️ Unable to process the response. The JSON structure is invalid or no output was returned by the LLM. Kindly re-run the document comparison.",
         extract_short_conclusions(contradictions_in_docs) if contradictions_in_docs else "⚠️ Unable to process the response. The JSON structure is invalid or no output was returned by the LLM. Kindly re-run the document comparison.",
         ref_tree_json,
-        comp_tree_json 
+        comp_tree_json,
+        combined_report
     )

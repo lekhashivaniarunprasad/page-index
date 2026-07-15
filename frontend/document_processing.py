@@ -1,9 +1,18 @@
 import streamlit as st
 import fitz, os
+import json
 from services.indexing_docs import process_docs
 from services.comparator import comparator
 from services.citation import prepare_table
-    
+
+try:
+    from docx import Document
+    DOCX_AVAILABLE = True
+except ImportError:
+    Document = None
+    DOCX_AVAILABLE = False
+
+
 def document_processing(results):
         
     # Display Section
@@ -17,42 +26,49 @@ def document_processing(results):
             missing,
             contradictions,
             ref_tree,
-            comp_tree
+            comp_tree,
+            combined_report
         ) = results
 
-        tab1, tab2, tab3, tab4, tab5 = st.tabs([
-            "📊 Summary",
-            "✅ Matches",
-            "❌ Missing",
-            "⚠️ Contradictions",
-            "🌳 Document Tree"
-        ])
+        st.markdown("### 📄 Combined Comparison Report")
 
-        # Summary Tab
-        with tab1:
+        # Render as Markdown for better readability
+        st.markdown(combined_report, unsafe_allow_html=False)
+
+        with st.expander("View raw document tree data"):
             col1, col2 = st.columns(2)
             with col1:
-                st.text_area("Reference Document Summary", ref_summary, height=500)
+                st.text_area("Reference Document Tree", ref_tree, height=400)
             with col2:
-                st.text_area("Target Document Summary", comp_summary, height=500)
+                st.text_area("Target Document Tree", comp_tree, height=400)
 
-        # Matches
-        with tab2:
-            st.text_area("Matching Clauses", matches, height=500)
+        # Bottom: offer DOCX download if library is available
+        from io import BytesIO
 
-        # Missing
-        with tab3:
-            st.text_area("Missing Clauses", missing, height=500)
+        def make_docx(md_text):
+            if not DOCX_AVAILABLE:
+                return None
+            doc = Document()
+            for line in md_text.splitlines():
+                if line.startswith('# '):
+                    doc.add_heading(line.lstrip('# ').strip(), level=1)
+                elif line.startswith('## '):
+                    doc.add_heading(line.lstrip('# ').strip(), level=2)
+                elif line.startswith('### '):
+                    doc.add_heading(line.lstrip('# ').strip(), level=3)
+                elif line.startswith('> '):
+                    doc.add_paragraph(line.lstrip('> ').strip())
+                else:
+                    doc.add_paragraph(line)
+            bio = BytesIO()
+            doc.save(bio)
+            bio.seek(0)
+            return bio.read()
 
-        # Contradictions
-        with tab4:
-            st.text_area("Contradictions", contradictions, height=500)
-
-        # Tree
-        with tab5:
-            col1, col2 = st.columns(2)
-            with col1:
-                st.text_area("Reference Document Tree", ref_tree, height=500)
-            with col2:
-                st.text_area("Target Document Tree", comp_tree, height=500)
+        st.markdown("---")
+        docx_bytes = make_docx(combined_report)
+        if docx_bytes:
+            st.download_button("Download report as .docx", data=docx_bytes, file_name="comparison_report.docx")
+        else:
+            st.info("Install `python-docx` to enable .docx downloads")
     

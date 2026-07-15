@@ -80,6 +80,10 @@ def missing_tree(ref_doc_tree, comp_doc_tree, client):
 
             - Perform SEMANTIC comparison (not keyword matching)
             - Do NOT mark as missing if meaning is already covered elsewhere in target
+            - Use list_of_missing_nodes for missing reference node IDs only
+            - Do NOT include a target node ID in list_of_missing_nodes
+            - Do NOT output the same node ID as both missing reference and target
+            - If the clause is missing, set node_id to "MISSING" or to a non-matching target context
             - If unsure → SKIP (do not guess)
 
             -----------------------
@@ -95,7 +99,7 @@ def missing_tree(ref_doc_tree, comp_doc_tree, client):
                 "has_children": true/false,
                 "short_conclusion": "[Ref: <ref_title> | <ref_node_id>] ↔ [Target: <target_title> | <target_node_id>] Reason: <short explanation>",
                 "children": [],
-                "list_of_missing_nodes": "[ "<ref_node_id>", "<target_node_id>" ]"
+                "list_of_missing_nodes": [ "<ref_node_id>" ]
             }}
             ]
 
@@ -110,34 +114,34 @@ def missing_tree(ref_doc_tree, comp_doc_tree, client):
 
             GIVE ANSWER SRTICTLY IN JSON in above mentioned format only without variation  
             """
-    # # GROQ Chat completion
-    # response = client.responses.create(
-    #     input=prompt,
-    #     model="openai/gpt-oss-20b",
-    # )
-    # print(response.output_text)
-    
-    # return response.output_text
-
-    # Azure OpenAI
-    deployment = "gpt-4o"
-    response = client.chat.completions.create(
-    messages=[
-        {
-            "role": "system",
-            "content": "You are an expert document analyst specializing in regulatory and policy documents.",
-        },
-        {
-            "role": "user",
-            "content": prompt,
-        }
-    ],
-    max_tokens=4096,
-    temperature=1.0,
-    top_p=1.0,
-    model=deployment
+    # GROQ Chat completion
+    response = client.responses.create(
+        input=prompt,
+        model="openai/gpt-oss-20b",
     )
-
-    print(response.choices[0].message.content)
+    print(response.output_text)
     
-    return response.choices[0].message.content
+    return response.output_text
+
+    # # Azure OpenAI
+    # deployment = "gpt-4o"
+    # response = client.chat.completions.create(
+    # messages=[
+    #     {
+    #         "role": "system",
+    #         "content": "You are an expert document analyst specializing in regulatory and policy documents.",
+    #     },
+    #     {
+    #         "role": "user",
+    #         "content": prompt,
+    #     }
+    # ],
+    # max_tokens=4096,
+    # temperature=1.0,
+    # top_p=1.0,
+    # model=deployment
+    # )
+
+    # print(response.choices[0].message.content)
+    
+    # return response.choices[0].message.content

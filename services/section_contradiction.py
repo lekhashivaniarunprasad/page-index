@@ -120,36 +120,36 @@ def contradictions_tree(ref_doc_tree, comp_doc_tree, client):
 
             GIVE ANSWER SRTICTLY IN JSON in above mentioned format only without variation  
             """
-    # # GROQ Chat completion
-    # response = client.responses.create(
-    #     input=prompt,
-    #     model="openai/gpt-oss-20b",
-    # )
-    # print(response.output_text)
-    
-    # return response.output_text
-
-    # Azure OpenAI
-    deployment = "gpt-4o"
-    response = client.chat.completions.create(
-    messages=[
-        {
-            "role": "system",
-            "content": "You are an expert document analyst specializing in regulatory and policy documents.",
-        },
-        {
-            "role": "user",
-            "content": prompt,
-        }
-    ],
-    max_tokens=4096,
-    temperature=1.0,
-    top_p=1.0,
-    model=deployment
+    # GROQ Chat completion
+    response = client.responses.create(
+        input=prompt,
+        model="openai/gpt-oss-20b",
     )
-
-    print(response.choices[0].message.content)
+    print(response.output_text)
     
-    return response.choices[0].message.content
+    return response.output_text
+
+    # # Azure OpenAI
+    # deployment = "gpt-4o"
+    # response = client.chat.completions.create(
+    # messages=[
+    #     {
+    #         "role": "system",
+    #         "content": "You are an expert document analyst specializing in regulatory and policy documents.",
+    #     },
+    #     {
+    #         "role": "user",
+    #         "content": prompt,
+    #     }
+    # ],
+    # max_tokens=4096,
+    # temperature=1.0,
+    # top_p=1.0,
+    # model=deployment
+    # )
+
+    # print(response.choices[0].message.content)
+    
+    # return response.choices[0].message.content
 
     

@@ -1,0 +1,108 @@
+{
+  "comparison_name": "new_test",
+  "reference_document": {
+    "doc_id": "pi-cmra8mmw901qx01o3r9tfm5x5",
+    "status": "completed",
+    "retrieval_ready": true,
+    "result": [
+      {
+        "title": "Enterprise Data Protection Standard (Reference)",
+        "node_id": "0000",
+        "page_index": 1,
+        "summary": "This document outlines the Enterprise Data Protection Standard, covering mandatory policies for data governance, endpoint security, third-party risk management, incident response protocols, and employee cybersecurity training.",
+        "text": "Enterprise Data Protection Standard (Reference)\n\n1. Data Governance\n1.1 All sensitive data must be classified and inventoried before being stored or shared.\n1.2 Data owners are responsible for approving access requests and reviewing permissions quarterly.\n1.3 Data access logs must be retained for at least one year and reviewed by compliance teams monthly.\n\n2. Endpoint Security\n2.1 Company-issued devices must have disk encryption enabled and antivirus software active.\n2.2 Remote access is permitted only through a managed VPN with multi-factor authentication.\n2.3 Firmware and operating system updates must be applied within 10 days of release.\n\n3. Third-Party Risk\n3.1 Vendors handling confidential data must complete a risk assessment before engagement.\n3.2 Third-party contracts must include breach notification timelines of no more than 72 hours.\n3.3 Annual security audits are required for all third parties with access to core systems.\n\n4. Incident Response\n4.1 Security incidents must be reported immediately to the incident response team.\n4.2 Incident response plans must include containment, eradication, recovery, and lessons-learned steps.\n4.3 Post-incident reviews are mandatory and must produce an action plan within 14 days.\n\n5. Employee Training\n5.1 All employees must complete cybersecurity awareness training every six months.\n5.2 Phishing simulations must be conducted at least twice per year.\n5.3 Training completion rates must be tracked and reported to leadership quarterly."
+      }
+    ],
+    "metadata": {
+      "thumbnailKey": "cmqt1c6zt000004jryivfmbwa/pageindex/converted/pi-cmra8mmw901qx01o3r9tfm5x5_thumbnail.jpg",
+      "thumbnailGeneratedAt": "2026-07-07T05:58:09.351650Z"
+    },
+    "features": {}
+  },
+  "target_document": {
+    "doc_id": "pi-cmra8mxbq01qz01o3dkclrviy",
+    "status": "completed",
+    "retrieval_ready": true,
+    "result": [
+      {
+        "title": "Operational Resilience Policy (Target)",
+        "node_id": "0000",
+        "page_index": 1,
+        "summary": "This policy outlines operational resilience standards, covering service continuity, network security, supplier risk management, crisis response procedures, and mandatory staff training and awareness.",
+        "text": "Operational Resilience Policy (Target)\n\n1. Service Continuity\n\n1.1 Critical services must have documented recovery time objectives (RTOs) and recovery point objectives (RPOs).\n1.2 Backup systems must be tested quarterly and restored at least once every six months.\n1.3 Failover procedures must be defined for all production infrastructure.\n\n2. Network Protection\n\n2.1 All incoming traffic must pass through a perimeter firewall with application-layer filtering.\n2.2 Wireless networks must use WPA3 encryption and have separate guest access.\n2.3 Network segmentation is required between production systems and non-production environments.\n\n3. Supplier Controls\n\n3.1 Suppliers with access to business-critical applications must be reviewed semi-annually.\n3.2 Contracted providers must maintain insurance coverage for cyber and operational risk.\n3.3 Supplier performance metrics must include security and availability indicators.\n\n4. Crisis Management\n\n4.1 A crisis response team must be established with clear roles and escalation paths.\n4.2 Crisis communication templates must be maintained and updated annually.\n4.3 Simulated crisis drills must occur at least once per year.\n\n5. Staff Awareness\n\n5.1 Employees must participate in resilience briefing sessions when process changes occur.\n5.2 New hires must receive policy awareness training within their first 30 days.\n5.3 Management must review and reinforce key resilience policies during team meetings."
+      }
+    ],
+    "metadata": {
+      "thumbnailKey": "cmqt1c6zt000004jryivfmbwa/pageindex/converted/pi-cmra8mxbq01qz01o3dkclrviy_thumbnail.jpg",
+      "thumbnailGeneratedAt": "2026-07-07T05:58:22.883965Z"
+    },
+    "features": {}
+  },
+  "document_summaries": {
+    "reference": "The Enterprise Data Protection Standard establishes comprehensive security requirements across an organization. It mandates that all sensitive data be classified and inventoried before storage or sharing, with data owners approving access requests and conducting quarterly permission reviews; access logs must be retained for a year and examined monthly by compliance teams. Endpoint security rules require company‑issued devices to run disk encryption and antivirus, restrict remote access to a managed VPN with multi‑factor authentication, and enforce firmware and OS updates within ten days of release. Third‑party risk controls demand that vendors managing confidential data complete a risk assessment pre‑engagement, include breach notification clauses no longer than 72 hours in contracts, and undergo annual security audits whenever they access core systems. Incident response procedures prescribe immediate reporting to the response team, a plan covering containment, eradication, recovery, and lessons‑learned, and a post‑incident review that must yield an action plan within fourteen days. Finally, employee training requires all staff to finish cybersecurity awareness sessions biannually, participate in phishing simulations twice a year, and track completion rates for quarterly reporting to leadership.",
+    "target": "The Operational Resilience Policy establishes mandatory standards for maintaining service continuity, securing networks, managing supplier risk, responding to crises, and fostering staff awareness. Critical services must have documented recovery time and point objectives, with backup systems tested quarterly and restored at least every six months, and defined fail‑over procedures for all production infrastructure. All inbound traffic is required to traverse a perimeter firewall with application‑layer filtering, while wireless networks must use WPA3 encryption and separate guest access; production systems are to be network‑segmented from non‑production environments. Suppliers who access business‑critical applications are reviewed every six months, must maintain cyber and operational insurance, and performance metrics must include security and availability indicators. A dedicated crisis response team with clear roles and escalation paths must be established, communication templates kept current annually, and simulated crisis drills conducted annually. Employees receive resilience briefing sessions whenever processes change, new hires undergo policy awareness training within 30 days, and management reinforces key resilience policies during team meetings. Together, these measures provide a comprehensive framework for operational resilience."
+  },
+  "report": {
+    "matches": [
+      {
+        "category": "matches",
+        "source": [
+          "reference_document",
+          "target_document"
+        ],
+        "reference_node_ids": [
+          "0000",
+          "0000"
+        ],
+        "target_node_id": "0000",
+        "title": "Operational Resilience Policy (Target)",
+        "page": 1,
+        "summary": "This policy outlines operational resilience standards, covering service continuity, network security, supplier risk management, crisis response procedures, and mandatory staff training and awareness.",
+        "short_conclusion": "[Ref: Enterprise Data Protection Standard (Reference) | 0000] ↔ [Target: Operational Resilience Policy (Target) | 0000] Reason: Both cover mandatory risk management, security, incident/crisis response, and staff training.",
+        "raw": {
+          "node_id": "0000",
+          "title": "Operational Resilience Policy (Target)",
+          "page": 1,
+          "summary": "This policy outlines operational resilience standards, covering service continuity, network security, supplier risk management, crisis response procedures, and mandatory staff training and awareness.",
+          "has_children": false,
+          "short_conclusion": "[Ref: Enterprise Data Protection Standard (Reference) | 0000] ↔ [Target: Operational Resilience Policy (Target) | 0000] Reason: Both cover mandatory risk management, security, incident/crisis response, and staff training.",
+          "children": [],
+          "list_of_matching_nodes": [
+            "0000",
+            "0000"
+          ]
+        }
+      }
+    ],
+    "missing": [
+      {
+        "category": "missing",
+        "source": "reference_document",
+        "missing_in": "target_document",
+        "reference_node_ids": [
+          "0000",
+          "0000"
+        ],
+        "target_node_id": "0000",
+        "title": "Operational Resilience Policy (Target)",
+        "page": 1,
+        "summary": "This policy outlines operational resilience standards, covering service continuity, network security, supplier risk management, crisis response procedures, and mandatory staff training and awareness.",
+        "short_conclusion": "[Ref: Enterprise Data Protection Standard (Reference) | 0000] ↔ [Target: Operational Resilience Policy (Target) | 0000] Reason: Data governance clause missing in target.",
+        "raw": {
+          "node_id": "0000",
+          "title": "Operational Resilience Policy (Target)",
+          "page": 1,
+          "summary": "This policy outlines operational resilience standards, covering service continuity, network security, supplier risk management, crisis response procedures, and mandatory staff training and awareness.",
+          "has_children": false,
+          "short_conclusion": "[Ref: Enterprise Data Protection Standard (Reference) | 0000] ↔ [Target: Operational Resilience Policy (Target) | 0000] Reason: Data governance clause missing in target.",
+          "children": [],
+          "list_of_missing_nodes": [
+            "0000",
+            "0000"
+          ]
+        }
+      }
+    ],
+    "contradictions": []
+  }
+}

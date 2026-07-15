@@ -59,35 +59,35 @@ def summary_tree(tree, client) :
                 - No headings
 
                 """
-    # # GROQ Chat completion
-    # response = client.responses.create(
-    #     input=prompt,
-    #     model="openai/gpt-oss-20b",
-    # )
-    # print(response.output_text)
+    # GROQ Chat completion
+    response = client.responses.create(
+        input=prompt,
+        model="openai/gpt-oss-20b",
+    )
+    print(response.output_text)
     
-    # return response.output_text
+    return response.output_text
 
     # Azure OpenAI
-    deployment = "gpt-4o"
-    response = client.chat.completions.create(
-    messages=[
-        {
-            "role": "system",
-            "content": "You are an expert document analyst specializing in regulatory and policy documents.",
-        },
-        {
-            "role": "user",
-            "content": prompt,
-        }
-    ],
-    max_tokens=4096,
-    temperature=1.0,
-    top_p=1.0,
-    model=deployment
-    )
+    # deployment = "gpt-4o"
+    # response = client.chat.completions.create(
+    # messages=[
+    #     {
+    #         "role": "system",
+    #         "content": "You are an expert document analyst specializing in regulatory and policy documents.",
+    #     },
+    #     {
+    #         "role": "user",
+    #         "content": prompt,
+    #     }
+    # ],
+    # max_tokens=4096,
+    # temperature=1.0,
+    # top_p=1.0,
+    # model=deployment
+    # )
 
-    print(response.choices[0].message.content)
+    # print(response.choices[0].message.content)
     
-    return response.choices[0].message.content
+    # return response.choices[0].message.content
 

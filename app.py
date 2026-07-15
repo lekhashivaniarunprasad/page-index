@@ -30,7 +30,6 @@ def app():
     ])
 
     with tab1:
-        st.set_page_config(page_title="Clause Compare", layout="wide")
         st.markdown("""
             <style>
             button[data-baseweb="tab"] {
@@ -58,7 +57,12 @@ def app():
         # Loading files under directory
         
         DIRECTORY = "data_json"
-        files = [f for f in os.listdir(DIRECTORY) if os.path.isfile(os.path.join(DIRECTORY, f))]
+        files = [
+            f for f in os.listdir(DIRECTORY)
+            if os.path.isfile(os.path.join(DIRECTORY, f))
+            and f.lower().endswith(".json")
+            and not f.lower().endswith("_combined.json")
+        ]
         
         # Sort by the time of creation
         files = sorted(
@@ -82,8 +86,8 @@ def app():
 
         # ------------------ MODE 1: Upload ------------------
         if mode == "Upload Documents":
-            ref_file = st.file_uploader("Upload Reference Document", type=["pdf"])
-            comp_file = st.file_uploader("Upload Comparison Document", type=["pdf"])
+            ref_file = st.file_uploader("Upload Reference Document", type=["pdf", "docx"])
+            comp_file = st.file_uploader("Upload Comparison Document", type=["pdf", "docx"])
 
         # ------------------ MODE 2: Existing File ------------------
         elif mode == "Use Existing File":
@@ -155,4 +159,7 @@ def app():
             list_nodes(st.session_state.file_path)
         else:
             st.info("Run comparison first")
+
+if __name__ == "__main__":
+    app()
         
